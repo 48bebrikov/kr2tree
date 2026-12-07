@@ -1,0 +1,49 @@
+{
+ "issues": [
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0295_4/scenarios/acute_attack/root/branches/2/target/branches/1/target/next/branches/3/target",
+   "rule": "R033.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0295_4/scenarios/acute_attack/root/branches/2/target/branches/1/target/next/branches/3/target/next/branches/1/target",
+   "rule": "R032.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0295_4/scenarios/acute_attack/root/branches/2/target/branches/1/target/next/branches/3/target/next/branches/1/target",
+   "rule": "R032.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0295_4/scenarios/acute_attack/root/branches/2/target/branches/1/target/next/branches/3/target/next/branches/1/target",
+   "rule": "R032.03",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0295_4/scenarios/acute_attack/root/branches/2/target/branches/1/target/next/branches/3/target/next/branches/1/target",
+   "rule": "R032.04",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0295_4/scenarios/non_drug_and_rehab/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R020.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0295_4/scenarios/prophylaxis/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R051.05",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0295_4/scenarios/prophylaxis/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R051.06",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0295_4/scenarios/prophylaxis/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R051.07",
+   "issue": "rule_not_entailed"
+  }
+ ]
+}

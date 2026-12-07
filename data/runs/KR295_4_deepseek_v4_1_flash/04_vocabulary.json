@@ -1,0 +1,1581 @@
+{
+ "variables": [
+  {
+   "name": "headache_complaint",
+   "label": "Жалоба на головную боль",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "head_or_facial_pain",
+   "label": "Головная или лицевая боль",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_complications_or_episodic_syndromes",
+   "label": "Осложнения мигрени или эпизодические синдромы, сочетающиеся с мигренью",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_diagnosis",
+   "label": "Диагноз мигрени",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_subtypes",
+   "label": "Подтипы мигрени",
+   "type": "set",
+   "values": [
+    {
+     "code": "without_aura",
+     "label": "мигрень без ауры",
+     "ontology_uri": null
+    },
+    {
+     "code": "with_aura",
+     "label": "мигрень с аурой",
+     "ontology_uri": null
+    },
+    {
+     "code": "brainstem_aura",
+     "label": "мигрень со стволовой аурой",
+     "ontology_uri": null
+    },
+    {
+     "code": "hemiplegic",
+     "label": "гемиплегическая мигрень",
+     "ontology_uri": null
+    },
+    {
+     "code": "migraine_infarction",
+     "label": "мигренозный инфаркт",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "мигрень без ауры; мигрень с аурой (МА); мигрень со стволовой аурой; гемиплегическая М; мигренозный инфаркт",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_attacks_count",
+   "label": "Число приступов мигрени",
+   "type": "number",
+   "values": [],
+   "unit": "приступов",
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "attack_duration_hours",
+   "label": "Продолжительность приступа",
+   "type": "number",
+   "values": [],
+   "unit": "ч",
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "attack_severity",
+   "label": "Тяжесть приступа",
+   "type": "enum",
+   "values": [
+    {
+     "code": "mild",
+     "label": "лёгкий",
+     "ontology_uri": null
+    },
+    {
+     "code": "moderate",
+     "label": "средней тяжести",
+     "ontology_uri": null
+    },
+    {
+     "code": "severe",
+     "label": "тяжёлый",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "pain_vas_score",
+   "label": "Интенсивность боли по ВАШ",
+   "type": "number",
+   "values": [],
+   "unit": "баллы",
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "headache_characteristics",
+   "label": "Характеристики головной боли",
+   "type": "set",
+   "values": [
+    {
+     "code": "unilateral",
+     "label": "односторонняя локализация",
+     "ontology_uri": null
+    },
+    {
+     "code": "pulsating",
+     "label": "пульсирующий характер",
+     "ontology_uri": null
+    },
+    {
+     "code": "moderate_or_severe_intensity",
+     "label": "средняя или выраженная интенсивность боли",
+     "ontology_uri": null
+    },
+    {
+     "code": "activity_aggravation",
+     "label": "усиление от обычной физической активности или требование прекращения обычной физической активности",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
+   "ontology_uri": null
+  },
+  {
+   "name": "associated_symptoms",
+   "label": "Сопутствующие симптомы",
+   "type": "set",
+   "values": [
+    {
+     "code": "nausea",
+     "label": "тошнота",
+     "ontology_uri": null
+    },
+    {
+     "code": "vomiting",
+     "label": "рвота",
+     "ontology_uri": null
+    },
+    {
+     "code": "photophobia",
+     "label": "фотофобия",
+     "ontology_uri": null
+    },
+    {
+     "code": "phonophobia",
+     "label": "фонофобия",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "ГБ сопровождается как минимум одним из следующих симптомов: тошнота и/или рвота; фотофобия и фонофобия",
+   "ontology_uri": null
+  },
+  {
+   "name": "no_better_alternative_diagnosis",
+   "label": "ГБ не соответствует в большей степени другому диагнозу из МКГБ-3",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "ГБ не соответствует в большей степени другому диагнозу из МКГБ-3",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_aura_present",
+   "label": "Выявлена мигренозная аура",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_attack_count",
+   "label": "Число приступов с аурой",
+   "type": "number",
+   "values": [],
+   "unit": "приступов",
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_characteristics_count",
+   "label": "Число характеристик ауры",
+   "type": "number",
+   "values": [],
+   "unit": "характеристик",
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_characteristics",
+   "label": "Характеристики ауры",
+   "type": "set",
+   "values": [
+    {
+     "code": "visual",
+     "label": "зрительные симптомы",
+     "ontology_uri": null
+    },
+    {
+     "code": "sensory",
+     "label": "сенсорные симптомы",
+     "ontology_uri": null
+    },
+    {
+     "code": "speech_language",
+     "label": "речевые и/или связанные с языком симптомы",
+     "ontology_uri": null
+    },
+    {
+     "code": "motor",
+     "label": "двигательные симптомы",
+     "ontology_uri": null
+    },
+    {
+     "code": "brainstem",
+     "label": "стволовые симптомы",
+     "ontology_uri": null
+    },
+    {
+     "code": "retinal",
+     "label": "ретинальные симптомы",
+     "ontology_uri": null
+    },
+    {
+     "code": "gradual_5_20_min",
+     "label": "постепенное нарастание в течение 5 - 20 минут",
+     "ontology_uri": null
+    },
+    {
+     "code": "duration_le_60_min",
+     "label": "длительность обычно не более 60 минут (двигательные нарушения до 72 часов)",
+     "ontology_uri": null
+    },
+    {
+     "code": "fully_reversible",
+     "label": "полностью исчезают",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_phase",
+   "label": "Фаза ауры при мигрени с аурой",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "headache_with_aura_timing",
+   "label": "Головная боль возникает одновременно с аурой или в конце ауры",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "headache_days_per_month",
+   "label": "Число дней с головной болью в месяц",
+   "type": "number",
+   "values": [],
+   "unit": "дней/мес",
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "headache_days_duration_months",
+   "label": "Длительность периода с головной болью",
+   "type": "number",
+   "values": [],
+   "unit": "мес",
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "chronic_migraine",
+   "label": "Хроническая мигрень",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "ГБ, которая возникает >15 и более дней в месяц в течение >3 месяцев, при этом приступы ГБ имеют признаки М и наблюдаются не менее 8 дней в месяц",
+   "ontology_uri": null
+  },
+  {
+   "name": "frequent_episodic_migraine",
+   "label": "Частая эпизодическая мигрень",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "episodic_migraine",
+   "label": "Эпизодическая мигрень",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "frequent_or_disabling_attacks",
+   "label": "Частые или дезадаптирующие приступы мигрени",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "severe_disabling_attacks_per_month",
+   "label": "Число тяжёлых дезадаптирующих приступов в месяц",
+   "type": "number",
+   "values": [],
+   "unit": "приступов/мес",
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "prolonged_aura",
+   "label": "Пролонгированная аура",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "medication_overuse",
+   "label": "Лекарственный абузус",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "избыточное применение любых препаратов, обладающих обезболивающим действием, для купирования ГБ",
+   "ontology_uri": null
+  },
+  {
+   "name": "medication_overuse_duration_months",
+   "label": "Длительность злоупотребления препаратами",
+   "type": "number",
+   "values": [],
+   "unit": "мес",
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "overuse_criteria_met",
+   "label": "Критерии злоупотребления препаратами",
+   "type": "set",
+   "values": [
+    {
+     "code": "ergotamine_10d",
+     "label": "эрготамин ≥ 10 дней в месяц",
+     "ontology_uri": null
+    },
+    {
+     "code": "triptan_10d",
+     "label": "триптаны ≥ 10 дней в месяц",
+     "ontology_uri": null
+    },
+    {
+     "code": "paracetamol_15d",
+     "label": "парацетамол ≥ 15 дней в месяц",
+     "ontology_uri": null
+    },
+    {
+     "code": "nsaid_15d",
+     "label": "НПВП ≥ 15 дней в месяц",
+     "ontology_uri": null
+    },
+    {
+     "code": "aspirin_15d",
+     "label": "ацетилсалициловая кислота ≥ 15 дней в месяц",
+     "ontology_uri": null
+    },
+    {
+     "code": "analgesic_antipyretic_15d",
+     "label": "анальгетики и антипиретики ≥ 15 дней в месяц",
+     "ontology_uri": null
+    },
+    {
+     "code": "opioid_10d",
+     "label": "опиоиды ≥ 10 дней в месяц",
+     "ontology_uri": null
+    },
+    {
+     "code": "combination_analgesic_10d",
+     "label": "анальгетики, содержащие компоненты из разных классов, ≥ 10 дней в месяц",
+     "ontology_uri": null
+    },
+    {
+     "code": "mixed_combination_10d",
+     "label": "комбинации эрготамина, триптанов, анальгетиков и НПВП ≥ 10 дней в месяц",
+     "ontology_uri": null
+    },
+    {
+     "code": "other_10d",
+     "label": "другие лекарственные средства ≥ 10 дней в месяц",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+   "ontology_uri": null
+  },
+  {
+   "name": "overused_drug_classes",
+   "label": "Классы препаратов злоупотребления",
+   "type": "set",
+   "values": [
+    {
+     "code": "ergotamine",
+     "label": "эрготамин",
+     "ontology_uri": null
+    },
+    {
+     "code": "triptan",
+     "label": "триптаны",
+     "ontology_uri": null
+    },
+    {
+     "code": "paracetamol",
+     "label": "парацетамол",
+     "ontology_uri": null
+    },
+    {
+     "code": "nsaid",
+     "label": "НПВП",
+     "ontology_uri": null
+    },
+    {
+     "code": "aspirin",
+     "label": "ацетилсалициловая кислота",
+     "ontology_uri": null
+    },
+    {
+     "code": "analgesic_antipyretic",
+     "label": "анальгетики и антипиретики",
+     "ontology_uri": null
+    },
+    {
+     "code": "opioid",
+     "label": "опиоиды",
+     "ontology_uri": null
+    },
+    {
+     "code": "combination_analgesic",
+     "label": "анальгетики, содержащие компоненты из разных классов",
+     "ontology_uri": null
+    },
+    {
+     "code": "mixed_combination",
+     "label": "комбинации эрготамина, триптанов, анальгетиков и НПВП",
+     "ontology_uri": null
+    },
+    {
+     "code": "other",
+     "label": "другие лекарственные средства",
+     "ontology_uri": null
+    },
+    {
+     "code": "benzodiazepine",
+     "label": "производные бензодиазепина",
+     "ontology_uri": null
+    },
+    {
+     "code": "barbiturate",
+     "label": "барбитураты",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
+   "ontology_uri": null
+  },
+  {
+   "name": "medication_induced_headache",
+   "label": "Лекарственно-индуцированная головная боль",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "клиническая разновидность вторичной хронической ГБ, развивающаяся у пациентов с первичными цефалгиями при избыточном применении препаратов для купирования ГБ",
+   "ontology_uri": null
+  },
+  {
+   "name": "ligb_risk_group",
+   "label": "Группа риска по развитию ЛИГБ",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "multiple_analgesic_classes_overuse",
+   "label": "Злоупотребление несколькими классами обезболивающих препаратов одновременно",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "failed_withdrawal_attempts",
+   "label": "Неудачные попытки отмены препаратов злоупотребления в анамнезе",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "medication_withdrawal_period",
+   "label": "Период отмены препарата(ов) злоупотребления",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "withdrawal_symptoms",
+   "label": "Симптомы отмены",
+   "type": "set",
+   "values": [
+    {
+     "code": "headache",
+     "label": "головная боль отмены",
+     "ontology_uri": null
+    },
+    {
+     "code": "other_symptoms",
+     "label": "другие симптомы отмены",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "acute_treatment_history",
+   "label": "История купирования приступов",
+   "type": "set",
+   "values": [
+    {
+     "code": "other_analgesics_ineffective",
+     "label": "неэффективность других анальгетиков, антипиретиков и НПВП",
+     "ontology_uri": null
+    },
+    {
+     "code": "triptan_ineffective",
+     "label": "неэффективность одного селективного агониста серотониновых 5HT1-рецепторов",
+     "ontology_uri": null
+    },
+    {
+     "code": "triptan_intolerance",
+     "label": "плохая переносимость одного триптана",
+     "ontology_uri": null
+    },
+    {
+     "code": "triptan_naive",
+     "label": "ранее не принимал триптаны для купирования приступа мигрени",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "неэффективность других анальгетиков, антипиретиков и НПВП; неэффективность одного селективного агониста серотониновых 5HT1-рецепторов; плохая переносимость одного триптана; ранее не принимал триптаны для купирования приступа мигрени",
+   "ontology_uri": null
+  },
+  {
+   "name": "triptan_use_issues",
+   "label": "Особенности использования триптанов",
+   "type": "set",
+   "values": [
+    {
+     "code": "persists_after_first_dose",
+     "label": "сохранение приступа после приёма первой дозы триптана",
+     "ontology_uri": null
+    },
+    {
+     "code": "more_than_2_doses_per_day",
+     "label": "применение более 2 доз триптана в сутки",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "acute_treatment_need",
+   "label": "Потребность в купировании приступа",
+   "type": "set",
+   "values": [
+    {
+     "code": "rapid_effect",
+     "label": "необходимость быстрого эффекта препарата",
+     "ontology_uri": null
+    },
+    {
+     "code": "severe_nausea_vomiting",
+     "label": "выраженная тошнота и рвота",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "prophylaxis_history",
+   "label": "История профилактической терапии",
+   "type": "set",
+   "values": [
+    {
+     "code": "ineffective_3_months",
+     "label": "отсутствие эффекта профилактической терапии в течение 3 месяцев",
+     "ontology_uri": null
+    },
+    {
+     "code": "insufficient_due_wrong_drug_or_dose",
+     "label": "недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза)",
+     "ontology_uri": null
+    },
+    {
+     "code": "effect_achieved",
+     "label": "достигнут эффект профилактической терапии",
+     "ontology_uri": null
+    },
+    {
+     "code": "effect_and_long_use",
+     "label": "достигнут эффект профилактической терапии и выполнено продолжительное использование препарата",
+     "ontology_uri": null
+    },
+    {
+     "code": "ongoing",
+     "label": "получает профилактическую терапию",
+     "ontology_uri": null
+    },
+    {
+     "code": "botulinum_toxin",
+     "label": "проводится профилактическая терапия ботулиническим токсином типа А",
+     "ontology_uri": null
+    },
+    {
+     "code": "cgrp_mab",
+     "label": "проведение профилактической терапии фреманезумабом или эренумабом",
+     "ontology_uri": null
+    },
+    {
+     "code": "refractory_3_4_classes",
+     "label": "рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии",
+     "ontology_uri": null
+    },
+    {
+     "code": "pharmacotherapy_resistant",
+     "label": "резистентность к фармакологическому лечению",
+     "ontology_uri": null
+    },
+    {
+     "code": "refractory_chronic_migraine",
+     "label": "рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии)",
+     "ontology_uri": null
+    },
+    {
+     "code": "patient_prefers",
+     "label": "пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+   "ontology_uri": null
+  },
+  {
+   "name": "prophylaxis_line",
+   "label": "Линия профилактической терапии",
+   "type": "enum",
+   "values": [
+    {
+     "code": "first_choice",
+     "label": "средство первого выбора",
+     "ontology_uri": null
+    },
+    {
+     "code": "second_choice",
+     "label": "средство второго выбора",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "prophylaxis_therapy_indicated",
+   "label": "Показана профилактическая терапия мигрени",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "prophylaxis_efficacy_assessment",
+   "label": "Оценка эффективности профилактической терапии мигрени",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "headache_relieved",
+   "label": "Купирование головной боли",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "headache_days_reduction_percent",
+   "label": "Сокращение числа дней с головной болью",
+   "type": "number",
+   "values": [],
+   "unit": "%",
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "overused_drug_replaced_with_adequate_analgesia",
+   "label": "Успешная замена препарата злоупотребления на адекватную обезболивающую терапию",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "no_improvement_or_severe_migraine",
+   "label": "Не достигнуто улучшение состояния или тяжёлое течение мигрени",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "mental_comorbidities",
+   "label": "Психические коморбидные нарушения",
+   "type": "set",
+   "values": [
+    {
+     "code": "depression",
+     "label": "депрессия",
+     "ontology_uri": null
+    },
+    {
+     "code": "anxiety",
+     "label": "тревога",
+     "ontology_uri": null
+    },
+    {
+     "code": "phobia",
+     "label": "фобии",
+     "ontology_uri": null
+    },
+    {
+     "code": "dyssomnia",
+     "label": "диссомния",
+     "ontology_uri": null
+    },
+    {
+     "code": "somatoform",
+     "label": "соматоформные расстройства",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "коморбидные нарушения (депрессия, тревожные расстройства, диссомния); сопутствующие психические (тревожно-депрессивные и соматоформные) расстройства",
+   "ontology_uri": null
+  },
+  {
+   "name": "cardiovascular_comorbidities",
+   "label": "Сердечно-сосудистые коморбидные состояния",
+   "type": "set",
+   "values": [
+    {
+     "code": "ischemic_heart_disease",
+     "label": "ишемическая болезнь сердца",
+     "ontology_uri": null
+    },
+    {
+     "code": "peripheral_arterial_occlusive_disease",
+     "label": "окклюзионные заболевания периферических сосудов",
+     "ontology_uri": null
+    },
+    {
+     "code": "uncontrolled_arterial_hypertension",
+     "label": "неконтролируемая артериальная гипертензия",
+     "ontology_uri": null
+    },
+    {
+     "code": "arterial_hypotension",
+     "label": "артериальная гипотензия",
+     "ontology_uri": null
+    },
+    {
+     "code": "prolonged_qt",
+     "label": "удлиненный интервал QT",
+     "ontology_uri": null
+    },
+    {
+     "code": "cardiovascular_risk",
+     "label": "возможный риск сердечно-сосудистых заболеваний",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "ишемическая болезнь сердца; окклюзионные заболевания периферических сосудов; неконтролируемая артериальная гипертензия; артериальная гипотензия; удлиненный интервал QT; возможный риск сердечно-сосудистых заболеваний",
+   "ontology_uri": null
+  },
+  {
+   "name": "reproductive_factors",
+   "label": "Репродуктивные факторы",
+   "type": "set",
+   "values": [
+    {
+     "code": "pregnancy",
+     "label": "беременность",
+     "ontology_uri": null
+    },
+    {
+     "code": "menopause",
+     "label": "менопауза",
+     "ontology_uri": null
+    },
+    {
+     "code": "premenopause",
+     "label": "период преклимакса",
+     "ontology_uri": null
+    },
+    {
+     "code": "childbearing_age",
+     "label": "женщина детородного возраста",
+     "ontology_uri": null
+    },
+    {
+     "code": "oral_contraceptives",
+     "label": "применение гормональных пероральных контрацептивов",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "беременность или менопауза; период преклимакса у женщин; женщины детородного возраста; применение гормональных пероральных контрацептивов",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_triggers",
+   "label": "Триггеры приступа мигрени",
+   "type": "set",
+   "values": [
+    {
+     "code": "stress",
+     "label": "стресс",
+     "ontology_uri": null
+    },
+    {
+     "code": "relaxation_after_stress",
+     "label": "расслабление после стресса",
+     "ontology_uri": null
+    },
+    {
+     "code": "sleep_deficit",
+     "label": "недостаток ночного сна",
+     "ontology_uri": null
+    },
+    {
+     "code": "sleep_excess",
+     "label": "избыток ночного сна",
+     "ontology_uri": null
+    },
+    {
+     "code": "weather_change",
+     "label": "изменение погоды",
+     "ontology_uri": null
+    },
+    {
+     "code": "menstruation",
+     "label": "менструация",
+     "ontology_uri": null
+    },
+    {
+     "code": "hunger",
+     "label": "голод",
+     "ontology_uri": null
+    },
+    {
+     "code": "stuffiness",
+     "label": "духота",
+     "ontology_uri": null
+    },
+    {
+     "code": "bright_flickering_light",
+     "label": "яркий или мерцающий свет",
+     "ontology_uri": null
+    },
+    {
+     "code": "noise",
+     "label": "шум",
+     "ontology_uri": null
+    },
+    {
+     "code": "physical_exertion",
+     "label": "физическая нагрузка",
+     "ontology_uri": null
+    },
+    {
+     "code": "alcohol",
+     "label": "прием алкоголя",
+     "ontology_uri": null
+    },
+    {
+     "code": "caffeine",
+     "label": "кофеин-содержащие напитки",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+   "ontology_uri": null
+  },
+  {
+   "name": "onset_before_20",
+   "label": "Возникновение первых приступов в возрасте до 20 лет",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "family_history_migraine",
+   "label": "Наличие аналогичных головных болей у родственников",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "neurological_organic_signs",
+   "label": "Органическая симптоматика в неврологическом статусе",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "neurological_exam_normal",
+   "label": "Нормальные данные неврологического осмотра",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "red_flags_present",
+   "label": "Наличие настораживающих симптомов",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "наличие хотя бы одного настораживающего симптома, указывающего на другое заболевание, которое может быть причиной головной боли и/или осложнений мигрени (симптомы опасности)",
+   "ontology_uri": null
+  },
+  {
+   "name": "red_flag_symptoms",
+   "label": "Настораживающие симптомы",
+   "type": "set",
+   "values": [
+    {
+     "code": "altered_consciousness",
+     "label": "головная боль, сопровождающаяся изменением сознания",
+     "ontology_uri": null
+    },
+    {
+     "code": "fever_meningeal_signs",
+     "label": "головная боль, сопровождающаяся лихорадкой и менингеальными симптомами",
+     "ontology_uri": null
+    },
+    {
+     "code": "progressive_focal_neuro_deficit",
+     "label": "головная боль с нарастающей очаговой неврологической симптоматикой",
+     "ontology_uri": null
+    },
+    {
+     "code": "progressive_general_cerebral_symptoms",
+     "label": "головная боль с нарастающей общемозговой симптоматикой",
+     "ontology_uri": null
+    },
+    {
+     "code": "thunderclap",
+     "label": "«громоподобная» головная боль",
+     "ontology_uri": null
+    },
+    {
+     "code": "progressive_headache",
+     "label": "прогрессирующая головная боль",
+     "ontology_uri": null
+    },
+    {
+     "code": "intractable_headache",
+     "label": "некупируемая головная боль",
+     "ontology_uri": null
+    },
+    {
+     "code": "atypical_aura_over_1_hour",
+     "label": "атипичная аура, длящаяся более 1 часа",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
+   "ontology_uri": null
+  },
+  {
+   "name": "mri_contraindicated_or_unavailable",
+   "label": "Отсутствие технической возможности или медицинские противопоказания для МРТ",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "atypical_migraine_course",
+   "label": "Атипичная клиническая картина мигрени",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "other_specialist_consultation_needed",
+   "label": "Необходимость консультации смежного специалиста",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "suspected_migraine",
+   "label": "Подозрение на мигрень",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "differential_diagnosis",
+   "label": "Проведение дифференциального диагноза",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "other_cephalalgia_present",
+   "label": "Мигрень сочетается с другими цефалгиями",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "tia_like_clinical_picture",
+   "label": "Схожесть клинической картины с ТИА",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "suspected_symptomatic_migraine",
+   "label": "Подозрение на симптоматический характер мигрени",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_attack_present",
+   "label": "Приступ мигрени",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_status",
+   "label": "Мигренозный статус",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_aura_status",
+   "label": "Статус мигренозной ауры",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "repeated_vomiting_dehydration",
+   "label": "Повторная рвота и дегидратация при мигренозном статусе",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "care_setting",
+   "label": "Условия оказания помощи",
+   "type": "enum",
+   "values": [
+    {
+     "code": "outpatient",
+     "label": "амбулаторно",
+     "ontology_uri": null
+    },
+    {
+     "code": "inpatient",
+     "label": "стационар",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "visit_type",
+   "label": "Тип приёма врача-невролога",
+   "type": "enum",
+   "values": [
+    {
+     "code": "primary",
+     "label": "первичный приём",
+     "ontology_uri": null
+    },
+    {
+     "code": "repeat",
+     "label": "повторный приём",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "medication_context",
+   "label": "Лекарственный контекст",
+   "type": "set",
+   "values": [
+    {
+     "code": "antipsychotic_use",
+     "label": "назначение антипсихотических средств",
+     "ontology_uri": null
+    },
+    {
+     "code": "systemic_corticosteroid_or_nsaid_use",
+     "label": "назначение кортикостероидов системного действия или НПВП",
+     "ontology_uri": null
+    },
+    {
+     "code": "celecoxib_naive",
+     "label": "ранее не злоупотреблял целекоксибом",
+     "ontology_uri": null
+    },
+    {
+     "code": "naproxen_naive",
+     "label": "ранее не злоупотреблял напроксеном",
+     "ontology_uri": null
+    }
+   ],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "pericranial_muscle_dysfunction",
+   "label": "Выраженная дисфункция перикраниальных мышц",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "Дисфункция перикраниальных мышц (ДПМ) – болезненное напряжение мышц головы, лица и шеи",
+   "ontology_uri": null
+  },
+  {
+   "name": "headache_characteristics_at_least_2",
+   "label": "ГБ имеет как минимум 2 из четырёх характеристик",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
+   "ontology_uri": null
+  },
+  {
+   "name": "associated_symptoms_criterion_met",
+   "label": "ГБ сопровождается как минимум одним из симптомов",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "ГБ сопровождается как минимум одним из следующих симптомов: тошнота и/или рвота; фотофобия и фонофобия",
+   "ontology_uri": null
+  },
+  {
+   "name": "primary_headache",
+   "label": "Исходно имеющаяся первичная головная боль",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "Пациент исходно имеет первичную головную боль",
+   "ontology_uri": null
+  },
+  {
+   "name": "emotional_stress_depression_anxiety",
+   "label": "Эмоциональный стресс, депрессия и/или тревога",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "Эмоциональный стресс, депрессия и/или тревога",
+   "ontology_uri": null
+  },
+  {
+   "name": "atypical_migraine_or_red_flags",
+   "label": "Нетипичное течение мигрени или наличие настораживающих симптомов",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "нетипичное течение мигрени или наличие хотя бы одного настораживающего симптома, указывающего на наличие другого заболевания, которое может быть причиной головной боли",
+   "ontology_uri": null
+  },
+  {
+   "name": "differential_diagnosis_chronic_migraine_ctth",
+   "label": "Дифференциальная диагностика хронической мигрени и хронической головной боли напряжения",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "дифференциальная диагностика хронической мигрени и хронической головной боли напряжения",
+   "ontology_uri": null
+  },
+  {
+   "name": "prophylaxis_criteria_met",
+   "label": "Критерии назначения профилактической терапии мигрени",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "3 и более тяжёлых дезадаптирующих приступа ГБ в месяц при адекватном купировании приступов М или ≥ 8 дней с ГБ в месяц, или пролонгированная аура даже при небольшой частоте приступов",
+   "ontology_uri": null
+  },
+  {
+   "name": "high_risk_migraine_subtype",
+   "label": "Подтип мигрени с риском повреждения мозга",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "подтипы М, представляющие риск в отношении повреждения мозга (инсульта): мигренозный инфаркт или мигренозный статус в анамнезе, М со стволовой аурой, гемиплегическая М",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_visual",
+   "label": "Зрительные симптомы ауры",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_sensory",
+   "label": "Сенсорные симптомы ауры",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_speech_language",
+   "label": "Речевые и/или связанные с языком симптомы ауры",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_motor",
+   "label": "Двигательные симптомы ауры",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_brainstem",
+   "label": "Стволовые симптомы ауры",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_retinal",
+   "label": "Ретинальные симптомы ауры",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_fully_reversible",
+   "label": "Полная обратимость симптомов ауры",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_gradual_over_5_min",
+   "label": "Как минимум один симптом ауры постепенно нарастает в течение >5 минут",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_symptoms_sequential",
+   "label": "Два или более симптома ауры возникают последовательно",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_symptom_duration_5_60_min",
+   "label": "Каждый отдельно взятый симптом ауры длится 5–60 минут",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_unilateral",
+   "label": "Как минимум один симптом ауры является односторонним",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "aura_positive",
+   "label": "Как минимум один симптом ауры является позитивным",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "headache_migrainous_or_tension_type",
+   "label": "Головная боль мигренеподобная и/или по типу головной боли напряжения",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "history_at_least_5_migraine_attacks_meeting_criteria",
+   "label": "В анамнезе не менее 5 приступов, удовлетворяющих критериям B–D 1.1 мигрени без ауры и/или критериям B–C 1.2 мигрени с аурой",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_without_aura_criteria_cd_met",
+   "label": "Головная боль соответствует критериям C и D мигрени без ауры (1.1)",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "migraine_with_aura_criteria_bc_met",
+   "label": "Головная боль соответствует критериям B и C мигрени с аурой (1.2)",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  },
+  {
+   "name": "attack_relieved_by_triptan_or_ergotamine",
+   "label": "По мнению пациента имелся приступ мигрени, купированный или облегчаемый приёмом триптанов или препаратов, содержащих эрготамин",
+   "type": "bool",
+   "values": [],
+   "unit": null,
+   "unit_uri": null,
+   "definition": "",
+   "ontology_uri": null
+  }
+ ],
+ "collections": []
+}

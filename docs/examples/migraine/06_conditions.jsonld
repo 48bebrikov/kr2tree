@@ -1,0 +1,693 @@
+{
+ "@context": {
+  "atc": "http://purl.bioontology.org/ontology/ATC/",
+  "brick": "https://brickschema.org/schema/Brick#",
+  "cr": "https://example.org/cr/vocab#",
+  "csvw": "http://www.w3.org/ns/csvw#",
+  "dc": "http://purl.org/dc/elements/1.1/",
+  "dcam": "http://purl.org/dc/dcam/",
+  "dcat": "http://www.w3.org/ns/dcat#",
+  "dcmitype": "http://purl.org/dc/dcmitype/",
+  "dcterms": "http://purl.org/dc/terms/",
+  "doap": "http://usefulinc.com/ns/doap#",
+  "foaf": "http://xmlns.com/foaf/0.1/",
+  "geo": "http://www.opengis.net/ont/geosparql#",
+  "nmu": "https://nsi.rosminzdrav.ru/dictionaries/1.2.643.5.1.13.13.11.1070#",
+  "odrl": "http://www.w3.org/ns/odrl/2/",
+  "org": "http://www.w3.org/ns/org#",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "prof": "http://www.w3.org/ns/dx/prof/",
+  "prov": "http://www.w3.org/ns/prov#",
+  "qb": "http://purl.org/linked-data/cube#",
+  "qudt": "http://qudt.org/vocab/unit/",
+  "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+  "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  "schema": "https://schema.org/",
+  "sct": "http://snomed.info/id/",
+  "sh": "http://www.w3.org/ns/shacl#",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "sosa": "http://www.w3.org/ns/sosa/",
+  "ssn": "http://www.w3.org/ns/ssn/",
+  "time": "http://www.w3.org/2006/time#",
+  "vann": "http://purl.org/vocab/vann/",
+  "void": "http://rdfs.org/ns/void#",
+  "wgs": "https://www.w3.org/2003/01/geo/wgs84_pos#",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "cr:attackSeverity",
+   "@type": "owl:ObjectProperty"
+  },
+  {
+   "@id": "cr:Filter",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:contraindicatedDrug",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "cr:Patient"
+   }
+  },
+  {
+   "@id": "cr:AuraObservation",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:property/activity_avoided",
+   "@type": [
+    "rdf:Property",
+    "owl:FunctionalProperty"
+   ]
+  },
+  {
+   "@id": "cr:var/use",
+   "@type": "cr:TemplateVariable"
+  },
+  {
+   "@id": "cr:hasAuraObservation",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "cr:AuraObservation"
+   }
+  },
+  {
+   "@id": "cr:durationHours",
+   "@type": [
+    "rdf:Property",
+    "owl:FunctionalProperty"
+   ],
+   "cr:unit": {
+    "@id": "qudt:HR"
+   }
+  },
+  {
+   "@id": "cr:var/attack",
+   "@type": "cr:TemplateVariable"
+  },
+  {
+   "@id": "cr:hasSymptom",
+   "@type": [
+    "owl:ObjectProperty",
+    "rdf:Property"
+   ]
+  },
+  {
+   "@id": "cr:priorTreatmentResult",
+   "@type": "owl:ObjectProperty"
+  },
+  {
+   "@id": "cr:ObservationCount",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:property/activity_aggravates",
+   "@type": [
+    "rdf:Property",
+    "owl:FunctionalProperty"
+   ]
+  },
+  {
+   "@id": "cr:var/aura",
+   "@type": "cr:TemplateVariable"
+  },
+  {
+   "@id": "cr:Or",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "https://example.org/cr/document/KR295_4-table-3a-example/scenarios/diagnosis/root/branches/1/target",
+   "@type": "cr:Node",
+   "cr:kind": "gap",
+   "rdfs:label": "Далее проверяется критерий A"
+  },
+  {
+   "@id": "cr:Not",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:recommendsAction",
+   "@type": "owl:ObjectProperty"
+  },
+  {
+   "@id": "cr:AttackEpisode",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:AtLeast",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:hasFinding",
+   "@type": "owl:ObjectProperty"
+  },
+  {
+   "@id": "cr:hasMedicationUse",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "cr:MedicationUse"
+   }
+  },
+  {
+   "@id": "cr:Node",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:HeadacheDay",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:avoidDrug",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "cr:Patient"
+   }
+  },
+  {
+   "@id": "cr:Rule",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:var/day",
+   "@type": "cr:TemplateVariable"
+  },
+  {
+   "@id": "cr:var/patient",
+   "@type": "cr:TemplateVariable"
+  },
+  {
+   "@id": "cr:hasHeadacheDay",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "cr:HeadacheDay"
+   }
+  },
+  {
+   "@id": "https://example.org/cr/document/KR295_4-table-3a-example/scenarios/diagnosis/root/branches/1",
+   "@type": "cr:Branch",
+   "cr:branchIndex": 1,
+   "cr:quote": "КР «Мигрень», КР295_4, с. 16, таблица 3а, критерии B–E",
+   "cr:target": {
+    "@id": "https://example.org/cr/document/KR295_4-table-3a-example/scenarios/diagnosis/root/branches/1/target"
+   },
+   "cr:when": {
+    "@id": "_:N63d76fdca1b847628077c13a4b7dc388"
+   },
+   "prov:wasDerivedFrom": {
+    "@id": "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/"
+   },
+   "rdfs:label": "Критерии B–E выполнены"
+  },
+  {
+   "@id": "_:N63d76fdca1b847628077c13a4b7dc388",
+   "@type": "cr:And",
+   "cr:operands": {
+    "@list": [
+     {
+      "@id": "_:Nde4cfe7f7313481f9331551d76f285f4"
+     },
+     {
+      "@id": "_:N2eff6c5104d64567b80e09fcf8994c7b"
+     },
+     {
+      "@id": "_:Ne37cd4036c0c4c3ab993e64a1fddb62c"
+     },
+     {
+      "@id": "_:Na18f909c4c7e4e378c191545464ebecf"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "_:Nde4cfe7f7313481f9331551d76f285f4",
+   "@type": "cr:And",
+   "cr:operands": {
+    "@list": [
+     {
+      "@id": "_:Ndaa47a8cf54f4007bb29d9b77d987e39"
+     },
+     {
+      "@id": "_:Na033946a4e4047d6b0e46613a2e8b11f"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "_:Ndaa47a8cf54f4007bb29d9b77d987e39",
+   "@type": "cr:Filter",
+   "cr:bound": {
+    "@type": "xsd:decimal",
+    "@value": "4.0"
+   },
+   "cr:operator": ">=",
+   "cr:pattern": {
+    "@id": "_:N157714424ef14870a0975461e6f415da"
+   }
+  },
+  {
+   "@id": "_:N157714424ef14870a0975461e6f415da",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": {
+    "@id": "cr:var/value"
+   },
+   "rdf:predicate": {
+    "@id": "cr:durationHours"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:Na033946a4e4047d6b0e46613a2e8b11f",
+   "@type": "cr:Filter",
+   "cr:bound": {
+    "@type": "xsd:decimal",
+    "@value": "72.0"
+   },
+   "cr:operator": "<=",
+   "cr:pattern": {
+    "@id": "_:N503426046760417fadc63f3af15021e7"
+   }
+  },
+  {
+   "@id": "_:N503426046760417fadc63f3af15021e7",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": {
+    "@id": "cr:var/value"
+   },
+   "rdf:predicate": {
+    "@id": "cr:durationHours"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:N2eff6c5104d64567b80e09fcf8994c7b",
+   "@type": "cr:AtLeast",
+   "cr:minimum": 2,
+   "cr:operands": {
+    "@list": [
+     {
+      "@id": "_:N6ee286b909da42469a261b628847dce4"
+     },
+     {
+      "@id": "_:N2a0a2d4d42e64e7bb6809413a640c515"
+     },
+     {
+      "@id": "_:N3d775758f41f4f8ea2540ecb9099f19f"
+     },
+     {
+      "@id": "_:N96483ef1d42a4305bbbcd0d11ab57c18"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "_:N6ee286b909da42469a261b628847dce4",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": {
+    "@id": "sct:162300006"
+   },
+   "rdf:predicate": {
+    "@id": "cr:hasSymptom"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:N2a0a2d4d42e64e7bb6809413a640c515",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": {
+    "@id": "sct:162308004"
+   },
+   "rdf:predicate": {
+    "@id": "cr:hasSymptom"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:N3d775758f41f4f8ea2540ecb9099f19f",
+   "@type": "cr:Or",
+   "cr:operands": {
+    "@list": [
+     {
+      "@id": "_:Ne8a65f25e2e1415db4d369e9420611ac"
+     },
+     {
+      "@id": "_:N4936922a9d9241f1af7dbc16fecb1b99"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "_:Ne8a65f25e2e1415db4d369e9420611ac",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": {
+    "@id": "sct:6736007"
+   },
+   "rdf:predicate": {
+    "@id": "cr:painIntensity"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:N4936922a9d9241f1af7dbc16fecb1b99",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": {
+    "@id": "sct:24484000"
+   },
+   "rdf:predicate": {
+    "@id": "cr:painIntensity"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:N96483ef1d42a4305bbbcd0d11ab57c18",
+   "@type": "cr:Or",
+   "cr:operands": {
+    "@list": [
+     {
+      "@id": "_:Na3a2416b810a48ea86869303a3b2a686"
+     },
+     {
+      "@id": "_:N579ebb5756a346a9a842a31d44201827"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "_:Na3a2416b810a48ea86869303a3b2a686",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": true,
+   "rdf:predicate": {
+    "@id": "cr:property/activity_aggravates"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:N579ebb5756a346a9a842a31d44201827",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": true,
+   "rdf:predicate": {
+    "@id": "cr:property/activity_avoided"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:Ne37cd4036c0c4c3ab993e64a1fddb62c",
+   "@type": "cr:Or",
+   "cr:operands": {
+    "@list": [
+     {
+      "@id": "_:N6ce1f8c6433b48e5b5e15b97deeba3a8"
+     },
+     {
+      "@id": "_:N76b789fddad343419d4addfe0cd284c1"
+     },
+     {
+      "@id": "_:N2bd490f48c144b0cb4d6237edecbaa82"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "_:N6ce1f8c6433b48e5b5e15b97deeba3a8",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": {
+    "@id": "sct:422587007"
+   },
+   "rdf:predicate": {
+    "@id": "cr:hasSymptom"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:N76b789fddad343419d4addfe0cd284c1",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": {
+    "@id": "sct:249497008"
+   },
+   "rdf:predicate": {
+    "@id": "cr:hasSymptom"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:N2bd490f48c144b0cb4d6237edecbaa82",
+   "@type": "cr:And",
+   "cr:operands": {
+    "@list": [
+     {
+      "@id": "_:Nb1521f033cd64166b7df07cf151bb3ac"
+     },
+     {
+      "@id": "_:N74340d3bf0d443ae9b1670ad817da70a"
+     }
+    ]
+   }
+  },
+  {
+   "@id": "_:Nb1521f033cd64166b7df07cf151bb3ac",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": {
+    "@id": "sct:409668002"
+   },
+   "rdf:predicate": {
+    "@id": "cr:hasSymptom"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:N74340d3bf0d443ae9b1670ad817da70a",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": {
+    "@id": "sct:313387002"
+   },
+   "rdf:predicate": {
+    "@id": "cr:hasSymptom"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "_:Na18f909c4c7e4e378c191545464ebecf",
+   "@type": "cr:Not",
+   "cr:operand": {
+    "@id": "_:N54f32f9aa2cd4d2ea3792886b020ffb5"
+   }
+  },
+  {
+   "@id": "_:N54f32f9aa2cd4d2ea3792886b020ffb5",
+   "@type": [
+    "rdf:Statement",
+    "cr:TriplePattern"
+   ],
+   "rdf:object": true,
+   "rdf:predicate": {
+    "@id": "cr:property/better_explained_by_other_diagnosis"
+   },
+   "rdf:subject": {
+    "@id": "cr:var/attack"
+   }
+  },
+  {
+   "@id": "cr:DiaryMonth",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "https://example.org/cr/document/KR295_4-table-3a-example/scenarios/diagnosis/root",
+   "@type": "cr:Node",
+   "cr:hasBranch": [
+    {
+     "@id": "https://example.org/cr/document/KR295_4-table-3a-example/scenarios/diagnosis/root/branches/1"
+    },
+    {
+     "@id": "https://example.org/cr/document/KR295_4-table-3a-example/scenarios/diagnosis/root/branches/2"
+    }
+   ],
+   "cr:kind": "decision",
+   "cr:scenarioId": "diagnosis",
+   "cr:scenarioTitle": "Проверка критериев B–E в примере со взрослым пациентом",
+   "rdfs:label": "Выполнен ли фрагмент B–E таблицы 3а?"
+  },
+  {
+   "@id": "cr:var/value",
+   "@type": "cr:TemplateVariable"
+  },
+  {
+   "@id": "cr:MedicationUse",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "https://example.org/cr/document/KR295_4-table-3a-example/scenarios/diagnosis/root/branches/2",
+   "@type": "cr:Branch",
+   "cr:branchIndex": 2,
+   "cr:target": {
+    "@id": "https://example.org/cr/document/KR295_4-table-3a-example/scenarios/diagnosis/root/branches/2/target"
+   },
+   "rdfs:label": "Есть невыполненный критерий B–E"
+  },
+  {
+   "@id": "cr:DecisionStatement",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:hasDiagnosis",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "cr:Patient"
+   }
+  },
+  {
+   "@id": "cr:Patient",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:avoidAction",
+   "@type": "owl:ObjectProperty"
+  },
+  {
+   "@id": "cr:hasCondition",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "cr:Patient"
+   }
+  },
+  {
+   "@id": "cr:hasLatestMonth",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "cr:DiaryMonth"
+   }
+  },
+  {
+   "@id": "cr:And",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:var/month",
+   "@type": "cr:TemplateVariable"
+  },
+  {
+   "@id": "cr:TriplePattern",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:contraindicatedCondition",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "cr:Rule"
+   }
+  },
+  {
+   "@id": "cr:hasAttack",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "cr:AttackEpisode"
+   }
+  },
+  {
+   "@id": "cr:prescribedDrug",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "cr:Patient"
+   }
+  },
+  {
+   "@id": "cr:hasDiaryMonth",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "cr:DiaryMonth"
+   }
+  },
+  {
+   "@id": "cr:Branch",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "https://example.org/cr/document/KR295_4-table-3a-example/scenarios/diagnosis/root/branches/2/target",
+   "@type": "cr:Node",
+   "cr:kind": "gap",
+   "rdfs:label": "Окончание демонстрационного фрагмента"
+  },
+  {
+   "@id": "cr:painIntensity",
+   "@type": [
+    "owl:ObjectProperty",
+    "rdf:Property",
+    "owl:FunctionalProperty"
+   ]
+  },
+  {
+   "@id": "cr:ObservationRecord",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:Criterion",
+   "@type": "owl:Class"
+  },
+  {
+   "@id": "cr:property/better_explained_by_other_diagnosis",
+   "@type": [
+    "rdf:Property",
+    "owl:FunctionalProperty"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "calls": 254,
+ "cache_hits": 3,
+ "prompt_tokens": 646304,
+ "completion_tokens": 1136371,
+ "cost": 0.6947292033100002,
+ "elapsed_s": 1683.1
+}

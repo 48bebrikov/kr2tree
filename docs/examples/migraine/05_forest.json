@@ -1,0 +1,64 @@
+{
+  "doc_id": "KR295_4-table-3a-example",
+  "title": "КР «Мигрень», пример формализации критериев B–E таблицы 3а",
+  "trees": [
+    {
+      "scenario_id": "diagnosis",
+      "title": "Проверка критериев B–E в примере со взрослым пациентом",
+      "root": {
+        "type": "decision",
+        "label": "Выполнен ли фрагмент B–E таблицы 3а?",
+        "branches": [
+          {
+            "label": "Критерии B–E выполнены",
+            "source_text": "КР «Мигрень», КР295_4, с. 16, таблица 3а, критерии B–E",
+            "source_uri": "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/",
+            "when": {
+              "kind": "and",
+              "operands": [
+                {
+                  "kind": "and",
+                  "operands": [
+                    {"var": "duration_hours", "op": ">=", "value": 4},
+                    {"var": "duration_hours", "op": "<=", "value": 72}
+                  ]
+                },
+                {
+                  "kind": "count",
+                  "min_count": 2,
+                  "criteria": [
+                    {"var": "unilateral", "op": "is_true"},
+                    {"var": "pulsating", "op": "is_true"},
+                    {"var": "pain_intensity", "op": "in", "value": ["moderate", "severe"]},
+                    {"kind": "or", "operands": [
+                      {"var": "activity_aggravates", "op": "is_true"},
+                      {"var": "activity_avoided", "op": "is_true"}
+                    ]}
+                  ]
+                },
+                {
+                  "kind": "or",
+                  "operands": [
+                    {"var": "nausea", "op": "is_true"},
+                    {"var": "vomiting", "op": "is_true"},
+                    {"kind": "and", "operands": [
+                      {"var": "photophobia", "op": "is_true"},
+                      {"var": "phonophobia", "op": "is_true"}
+                    ]}
+                  ]
+                },
+                {"kind": "not", "operand": {"var": "better_explained_by_other_diagnosis", "op": "is_true"}}
+              ]
+            },
+            "node": {"type": "gap", "label": "Далее проверяется критерий A"}
+          },
+          {
+            "label": "Есть невыполненный критерий B–E",
+            "when": "else",
+            "node": {"type": "gap", "label": "Окончание демонстрационного фрагмента"}
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+ "issues": [
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/combined_treatment/root/branches/2/target/branches/1/target",
+   "rule": "R063.07",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root",
+   "rule": "R003.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root",
+   "rule": "R003.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root",
+   "rule": "R003.03",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root",
+   "rule": "R003.04",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root",
+   "rule": "R016.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root",
+   "rule": "R018.04",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root",
+   "rule": "R018.05",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/1/target/next/branches/2/target",
+   "rule": "R008.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target",
+   "rule": "R003.07",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target",
+   "rule": "R003.08",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/branches/1/target/branches/2/target/branches/2/target",
+   "rule": "R017.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/branches/1/target/branches/2/target/branches/2/target",
+   "rule": "R017.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/branches/1/target/branches/2/target/branches/2/target",
+   "rule": "R017.03",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/branches/1/target/branches/2/target/branches/2/target",
+   "rule": "R017.04",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/branches/1/target/branches/2/target/branches/2/target",
+   "rule": "R017.05",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/branches/1/target/branches/2/target/branches/2/target",
+   "rule": "R017.06",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/branches/1/target/branches/2/target/branches/2/target",
+   "rule": "R017.07",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/branches/1/target/branches/2/target/branches/2/target",
+   "rule": "R017.08",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R001.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/diagnosis/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/next/branches/2/target/branches/3/target",
+   "rule": "R020.07",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/next/branches/2/target",
+   "rule": "R075.03",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R077.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R078.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R079.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R080.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R080.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R081.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R082.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R083.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R086.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R086.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R088.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R088.03",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R089.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R090.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R090.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R091.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R091.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R092.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R092.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R093.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R093.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R093.04",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R093.05",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R093.08",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R089.03",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R089.04",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R089.05",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R091.03",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/branches/2/target",
+   "rule": "R075.08",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/drug_therapy_advanced/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/next/branches/2/target",
+   "rule": "R075.08",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/organization/root",
+   "rule": "R149.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/organization/root",
+   "rule": "R149.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/organization/root",
+   "rule": "R150.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/organization/root",
+   "rule": "R149.03",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/organization/root",
+   "rule": "R149.15",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/organization/root",
+   "rule": "R149.16",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/organization/root",
+   "rule": "R149.17",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/organization/root",
+   "rule": "R149.18",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/organization/root/next/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target",
+   "rule": "R149.05",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/organization/root/next/branches/2/target",
+   "rule": "R149.23",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/palliative_care/root/branches/1/target/branches/1/target",
+   "rule": "R098.04",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/palliative_care/root/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target",
+   "rule": "R098.06",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/palliative_care/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/next/branches/2/target/branches/1/target/next/branches/1/target",
+   "rule": "R120.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/palliative_care/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/next/branches/2/target/branches/2/target/branches/1/target",
+   "rule": "R120.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/rehabilitation/root",
+   "rule": "R127.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/rehabilitation/root",
+   "rule": "R127.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/rehabilitation/root",
+   "rule": "R127.06",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/rehabilitation/root",
+   "rule": "R127.07",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/rehabilitation/root",
+   "rule": "R127.10",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/rehabilitation/root/next/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R132.06",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/1/target/branches/2/target/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target",
+   "rule": "R026.03",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/next/branches/1/target/next/branches/2/target",
+   "rule": "R031.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/next/branches/1/target/next/branches/2/target",
+   "rule": "R031.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/next/branches/2/target/branches/2/target",
+   "rule": "R031.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/next/branches/2/target/branches/2/target",
+   "rule": "R031.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/next/branches/1/target/next/branches/2/target",
+   "rule": "R031.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/next/branches/1/target/next/branches/2/target",
+   "rule": "R031.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/next/branches/2/target/branches/2/target",
+   "rule": "R031.01",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/next/branches/2/target/branches/2/target",
+   "rule": "R031.02",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/1/target/branches/2/target/branches/1/target/branches/2/target/branches/2/target/branches/1/target/next/branches/2/target",
+   "rule": "R023.05",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target",
+   "rule": "R023.06",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/branches/2/target/next/branches/2/target",
+   "rule": "R027.12",
+   "issue": "rule_not_entailed"
+  },
+  {
+   "node": "https://example.org/cr/document/%D0%9A%D0%A0_%D1%80%D0%B0%D0%BA_%D0%B6%D0%B5%D0%BB%D1%83%D0%B4%D0%BA%D0%B0/scenarios/surgical_treatment/root",
+   "rule": "R026.10",
+   "issue": "rule_not_entailed"
+  }
+ ]
+}

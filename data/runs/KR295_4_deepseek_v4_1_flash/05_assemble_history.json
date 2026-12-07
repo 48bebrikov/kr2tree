@@ -1,0 +1,65 @@
+{
+ "diagnosis": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "acute_attack": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "prophylaxis": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "non_drug_and_rehab": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "medication_overuse": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "follow_up": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "__router__": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ]
+}

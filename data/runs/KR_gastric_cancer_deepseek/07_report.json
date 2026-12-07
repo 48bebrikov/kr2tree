@@ -1,0 +1,770 @@
+{
+ "doc_id": "КР_рак_желудка",
+ "title": "Рак желудка",
+ "theses_total": 144,
+ "theses_with_rules": 143,
+ "theses_in_trees": 143,
+ "theses_without_rules": [
+  "T067"
+ ],
+ "rules_total": 668,
+ "rules_duplicates": 37,
+ "rules_in_trees": 668,
+ "rules_rejected_by_quote": 0,
+ "trees": {
+  "diagnosis": {
+   "nodes": 134,
+   "decisions": 56,
+   "leaves": 40,
+   "actions": 20,
+   "gaps": 18,
+   "refs": 0,
+   "depth": 16,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "surgical_treatment": {
+   "nodes": 221,
+   "decisions": 100,
+   "leaves": 84,
+   "actions": 19,
+   "gaps": 18,
+   "refs": 0,
+   "depth": 16,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "combined_treatment": {
+   "nodes": 45,
+   "decisions": 20,
+   "leaves": 16,
+   "actions": 4,
+   "gaps": 5,
+   "refs": 0,
+   "depth": 13,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "drug_therapy_advanced": {
+   "nodes": 93,
+   "decisions": 41,
+   "leaves": 33,
+   "actions": 9,
+   "gaps": 10,
+   "refs": 0,
+   "depth": 13,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "palliative_care": {
+   "nodes": 82,
+   "decisions": 36,
+   "leaves": 28,
+   "actions": 9,
+   "gaps": 9,
+   "refs": 0,
+   "depth": 12,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "rehabilitation": {
+   "nodes": 80,
+   "decisions": 34,
+   "leaves": 28,
+   "actions": 9,
+   "gaps": 9,
+   "refs": 0,
+   "depth": 14,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "prophylaxis": {
+   "nodes": 88,
+   "decisions": 39,
+   "leaves": 30,
+   "actions": 9,
+   "gaps": 10,
+   "refs": 0,
+   "depth": 14,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "organization": {
+   "nodes": 58,
+   "decisions": 25,
+   "leaves": 20,
+   "actions": 7,
+   "gaps": 6,
+   "refs": 0,
+   "depth": 13,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_c_0": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_c_i": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_c_iia": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_c_iib": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_c_iii": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_c_iva": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_c_ivb": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_p_0": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_p_ia": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_p_ib": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_p_iia": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_p_iib": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_p_iiia": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_p_iiib": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_p_iiic": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_p_iv": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_y_i": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_y_ii": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_y_iii": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_3_y_iv": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t12_primary_screening_positive": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t13_nutrition_score_3": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t13_nutrition_score_2": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t13_nutrition_score_1": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t13_nutrition_score_0": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t13_disease_severity_3": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t13_disease_severity_2": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t13_disease_severity_1": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t13_disease_severity_0": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t15_trg1": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t15_trg2": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t15_trg3": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t15_trg4": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t15_trg5": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t16_trg1a": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t16_trg1b": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t16_trg2": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  },
+  "tbl_t16_trg3": {
+   "nodes": 4,
+   "decisions": 1,
+   "leaves": 3,
+   "actions": 0,
+   "gaps": 0,
+   "refs": 0,
+   "depth": 2,
+   "errors": 0,
+   "warnings": 0,
+   "issues": []
+  }
+ },
+ "router_issues": [],
+ "quality_criteria": {
+  "total": 16,
+  "mapped_to_rules": 16,
+  "reachable_in_trees": 16,
+  "details": [
+   {
+    "num": 1,
+    "text": "Выполнена эзофагогастродуоденоскопия (при установлении диагноза)",
+    "rule_ids": [
+     "R006.01"
+    ],
+    "in_trees": [
+     "R006.01"
+    ]
+   },
+   {
+    "num": 2,
+    "text": "Выполнена рентгенография пищевода, рентгенография желудка и двенадцатиперстной кишки, с двойным контрастировнаием при распространении опухоли на пищевод и/или двенадцатиперстную кишку или при наличии симптомов опухолевого стеноза",
+    "rule_ids": [
+     "R011.01"
+    ],
+    "in_trees": [
+     "R011.01"
+    ]
+   },
+   {
+    "num": 3,
+    "text": "Выполнена биопсия желудка с помощью эндоскопии с целью получения морфологической верификации",
+    "rule_ids": [
+     "R006.01"
+    ],
+    "in_trees": [
+     "R006.01"
+    ]
+   },
+   {
+    "num": 4,
+    "text": "Выполнено патолого-анатомическое исследование биопсийного (операционного) материала желудка с целью морфологической верификации",
+    "rule_ids": [
+     "R007.01"
+    ],
+    "in_trees": [
+     "R007.01"
+    ]
+   },
+   {
+    "num": 5,
+    "text": "Выполнено патолого-анатомическое исследование белка к рецепторам HER2/neu с применением иммуногистохимических методов, определение экспрессии белка PD-L1 иммуногистохимическим методом (CPS), определение микросателлитной нестабильности в биопсийном (операционном) материале методом ПЦР или при патолого-анатомическом исследовании биопсийного (операционного) материала желудка с применением иммуногистохимических методов (при планировании периоперационной, адъювантной или паллиативной химиотерапии)",
+    "rule_ids": [
+     "R008.01",
+     "R008.03",
+     "R008.04"
+    ],
+    "in_trees": [
+     "R008.01",
+     "R008.03",
+     "R008.04"
+    ]
+   },
+   {
+    "num": 6,
+    "text": "Всем пациентам с диагнозом рак желудка выполнены общий (клинический) анализ крови развернутый, коагулограмма (ориентировочное исследование системы гемостаза), анализ крови биохимический общетерапевтический, общий (клинический) анализ мочи до начала специального лечения",
+    "rule_ids": [
+     "R003.01",
+     "R003.02",
+     "R003.03",
+     "R003.04"
+    ],
+    "in_trees": [
+     "R003.01",
+     "R003.02",
+     "R003.03",
+     "R003.04"
+    ]
+   },
+   {
+    "num": 7,
+    "text": "Выполнено ультразвуковое исследование (УЗИ) надключичных зон лимфатических узлов (ультразвуковое исследование лимфатических узлов (одна анатомическая зона))",
+    "rule_ids": [
+     "R012.01"
+    ],
+    "in_trees": [
+     "R012.01"
+    ]
+   },
+   {
+    "num": 8,
+    "text": "Выполнена компьютерная томография (КТ) органов грудной полости с внутривенным болюсным контрастированием, КТ органов брюшной полости с двойным контрастированием, КТ органов малого таза (КТ органов таза у мужчин с контрастированием, КТ органов таза у женщин с контрастированием) для оценки распространенности опухолевого процесса и планирования лечения",
+    "rule_ids": [
+     "R013.01",
+     "R023.05",
+     "R023.06"
+    ],
+    "in_trees": [
+     "R013.01",
+     "R023.05",
+     "R023.06"
+    ]
+   },
+   {
+    "num": 9,
+    "text": "При IIA-IV стадиях выполнена лапароскопия диагностическая с забором смывов с брюшины для цитологического исследования (цитологическое исследование перитонеальной жидкости) и биопсией брюшины при подозрении на перитонеальный канцероматоз",
+    "rule_ids": [
+     "R014.01",
+     "R014.02",
+     "R014.05"
+    ],
+    "in_trees": [
+     "R014.01",
+     "R014.02",
+     "R014.05"
+    ]
+   },
+   {
+    "num": 10,
+    "text": "Выполнено лечение «раннего» РЖ (сTis-T1аN0M0) с помощью эндоскопических методов (эндоскопическая хирургия при новообразованиях желудка)",
+    "rule_ids": [
+     "R026.01"
+    ],
+    "in_trees": [
+     "R026.01"
+    ]
+   },
+   {
+    "num": 11,
+    "text": "Выполнено хирургическое вмешательство при стадии сT1b-4N любое M0",
+    "rule_ids": [
+     "R029.01"
+    ],
+    "in_trees": [
+     "R029.01"
+    ]
+   },
+   {
+    "num": 12,
+    "text": "При стадии сT ≥2N любое M0 проведено комбинированное лечение с периоперационной химиотерапией",
+    "rule_ids": [
+     "R057.01"
+    ],
+    "in_trees": [
+     "R057.01"
+    ]
+   },
+   {
+    "num": 13,
+    "text": "При стадиях рT любое N1-3M0, pT4N0M0, pT3N0M0 или pT2N0M0 с наличием одного или нескольких негативных факторов прогноза проведена адъювантная химиотерапия",
+    "rule_ids": [
+     "R059.01",
+     "R059.02",
+     "R064.01",
+     "R064.02",
+     "R064.03"
+    ],
+    "in_trees": [
+     "R059.01",
+     "R059.02",
+     "R064.01",
+     "R064.02",
+     "R064.03"
+    ]
+   },
+   {
+    "num": 14,
+    "text": "Выполнена лимфаденэктомия в стандартном объеме D2 (лимфаденэктомия абдоминальная при злокачественных новообразованиях желудка расширенная II уровня) – при хирургическом лечении опухолей cT2-T4a или cN+, вне зависимости от глубины инвазии опухоли",
+    "rule_ids": [
+     "R044.01"
+    ],
+    "in_trees": [
+     "R044.01"
+    ]
+   },
+   {
+    "num": 15,
+    "text": "Выполнено патолого-анатомическое исследование операционного материала (патолого-анатомическое исследование биопсийного (операционного) материала пищевода, патолого-анатомическое исследование биопсийного (операционного) материала желудка, патолого-анатомическое исследование биопсийного (операционного) материала двенадцатиперстной кишки, патолого-анатомическое исследование биопсийного (операционного) материала лимфоузла) после хирургического лечения",
+    "rule_ids": [
+     "R018.01"
+    ],
+    "in_trees": [
+     "R018.01"
+    ]
+   },
+   {
+    "num": 16,
+    "text": "Назначена химиотерапия и/или лучевая терапия при наличии морфологической верификации диагноза (при наличии показаний к проведению химио- и/или лучевой терапии)",
+    "rule_ids": [
+     "R056.01",
+     "R060.01",
+     "R060.02",
+     "R060.03",
+     "R068.01"
+    ],
+    "in_trees": [
+     "R056.01",
+     "R060.01",
+     "R060.02",
+     "R060.03",
+     "R068.01"
+    ]
+   }
+  ]
+ }
+}

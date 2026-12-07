@@ -1,0 +1,41 @@
+llm:
+  provider: gigachat
+  base_url: https://api.giga.chat/v1
+  api_key_env: GIGACHAT_CREDENTIALS
+  temperature: 0
+  max_tokens: 16000
+  workers: 1
+  max_cost_usd: null
+
+# Модели по этапам
+models:
+  scenarios: GigaChat-3-Ultra
+  extract: GigaChat-3-Ultra
+  vocab_induce: GigaChat-3-Ultra
+  vocab_map: GigaChat-3-Ultra
+  assemble: GigaChat-3-Ultra
+  qc_map: GigaChat-3-Ultra
+
+blocks:
+  max_chars: 10000
+  narrative_min_chars: 300
+
+extract:
+  quote_threshold: 85
+
+vocab:
+  batch_size: 60
+
+grounding:
+  endpoint: https://tx.fhir.org/r4
+  version: http://snomed.info/sct/900000000000207008/version/20260701
+  workers: 4
+  use_model: true
+
+assemble:
+  mode: deterministic
+  repair_iterations: 2
+  workers: 1
+
+table_criteria:
+  enabled: true

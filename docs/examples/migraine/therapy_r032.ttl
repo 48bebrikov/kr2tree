@@ -1,0 +1,20 @@
+@prefix cr: <https://example.org/cr/vocab#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix case: <urn:cr:case:> .
+
+case:patient a cr:Patient ;
+    cr:hasCondition sct:414545008 ;
+    cr:closedProperty cr:hasCondition, cr:migraineSubtype .
+
+case:attack a cr:AttackEpisode ;
+    cr:attackSeverity sct:24484000 ;
+    cr:priorTreatmentResult cr:analgesicsAndNsaidsIneffective ;
+    cr:closedProperty cr:priorTreatmentResult, <https://example.org/cr/vocab#property/severe_accompanying_symptoms> .
+
+case:patient-clear a cr:Patient ;
+    cr:closedProperty cr:hasCondition, cr:migraineSubtype .
+
+case:patient-undocumented a cr:Patient .
+
+case:attack-moderate a cr:AttackEpisode ;
+    cr:attackSeverity sct:6736007 .

@@ -1,0 +1,5191 @@
+{
+ "atoms": 432,
+ "variables": 218,
+ "unmapped": [
+  {
+   "atom_id": "C006",
+   "text": "по показаниям",
+   "reason": "Условие «по показаниям» требует клинического суждения и не формализуется."
+  },
+  {
+   "atom_id": "C042",
+   "text": "отдельные клинические ситуации, требующие уточнения распространенности процесса",
+   "reason": "Условие «отдельные клинические ситуации» требует клинического суждения и не формализуется."
+  },
+  {
+   "atom_id": "C045",
+   "text": "сомнительные случаи для верификации диагноза",
+   "reason": "Условие «сомнительные случаи для верификации диагноза» требует клинического суждения и не формализуется."
+  },
+  {
+   "atom_id": "C046",
+   "text": "некоторые случаи для верификации диагноза",
+   "reason": "Условие «некоторые случаи для верификации диагноза» требует клинического суждения и не формализуется."
+  },
+  {
+   "atom_id": "C076",
+   "text": "размер может быть любой",
+   "reason": null
+  },
+  {
+   "atom_id": "C090",
+   "text": "стадирование",
+   "reason": "Стадирование является диагностическим этапом, а не условием пациента."
+  },
+  {
+   "atom_id": "C123",
+   "text": "уровень поражения пищевода",
+   "reason": "Не указано конкретное значение уровня поражения пищевода"
+  },
+  {
+   "atom_id": "C208",
+   "text": "по решению онкоконсилиума",
+   "reason": "Условие зависит от решения онкоконсилиума и не может быть формализовано."
+  },
+  {
+   "atom_id": "C287",
+   "text": "отдельные пациенты",
+   "reason": "Условие «отдельные пациенты» не содержит клинически формализуемого критерия."
+  },
+  {
+   "atom_id": "C315",
+   "text": "у отдельных пациентов",
+   "reason": "Условие не конкретизировано («у отдельных пациентов»)."
+  },
+  {
+   "atom_id": "C412",
+   "text": "медицинские показания, предусмотренные положением об организации оказания специализированной, в том числе высокотехнологичной, медицинской помощи",
+   "reason": "Условие ссылается на нормативные документы, невозможно формализовать"
+  },
+  {
+   "atom_id": "C413",
+   "text": "медицинские показания, предусмотренные порядком направления пациентов в медицинские организации, подведомственные федеральным органам исполнительной власти, для оказания специализированной (за исключением высокотехнологичной) медицинской помощи",
+   "reason": "Условие ссылается на порядок направления, невозможно формализовать"
+  },
+  {
+   "atom_id": "C414",
+   "text": "участие нескольких федеральных медицинских организаций в реализации Программы",
+   "reason": "Организационное условие, невозможно формализовать"
+  },
+  {
+   "atom_id": "C415",
+   "text": "ожидание оказания специализированной (за исключением высокотехнологичной) медицинской помощи",
+   "reason": "Организационное условие, невозможно формализовать"
+  }
+ ],
+ "invalid_exprs": [
+  {
+   "atom_id": "C289",
+   "text": "стеноз на уровне средней или нижней трети желудка",
+   "expr": {
+    "var": "tumor_location",
+    "op": "in",
+    "value": [
+     "middle_third",
+     "lower_third"
+    ]
+   },
+   "error": "оператор in недопустим для tumor_location (set)"
+  }
+ ],
+ "atom_table": {
+  "C001": {
+   "text": "предполагаемый диагноз рак желудка",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "suspected"
+    }
+   ]
+  },
+  "C002": {
+   "text": "диагноз рак желудка",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C003": {
+   "text": "до начала специального лечения и во время его проведения",
+   "exprs": [
+    {
+     "var": "special_treatment_phase",
+     "op": "in",
+     "value": [
+      "before_start",
+      "during_treatment"
+     ]
+    }
+   ]
+  },
+  "C004": {
+   "text": "у пациентов, получающих химиотерапию",
+   "exprs": [
+    {
+     "var": "current_treatment",
+     "op": "contains",
+     "value": "chemotherapy"
+    }
+   ]
+  },
+  "C005": {
+   "text": "перед каждым курсом",
+   "exprs": [
+    {
+     "var": "assessment_timing",
+     "op": "contains",
+     "value": "before_each_course"
+    }
+   ]
+  },
+  "C006": {
+   "text": "по показаниям",
+   "exprs": []
+  },
+  "C007": {
+   "text": "полипы фундальных желез желудка",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "fundic_gland_polyp"
+    }
+   ]
+  },
+  "C008": {
+   "text": "размер полипов более 1 см",
+   "exprs": [
+    {
+     "var": "tumor_size_mm",
+     "op": ">",
+     "value": 10
+    }
+   ]
+  },
+  "C009": {
+   "text": "гиперпластические полипы желудка",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "hyperplastic_polyp"
+    }
+   ]
+  },
+  "C010": {
+   "text": "размер полипа до 2 см",
+   "exprs": [
+    {
+     "var": "tumor_size_mm",
+     "op": "<=",
+     "value": 20
+    }
+   ]
+  },
+  "C011": {
+   "text": "бессимптомное течение",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "not_contains",
+     "value": [
+      "acute_bleeding",
+      "ongoing_bleeding",
+      "recurrent_bleeding",
+      "tumor_stenosis",
+      "dysphagia_iii_or_higher",
+      "perforation",
+      "chronic_pain",
+      "anorexia_cachexia"
+     ]
+    }
+   ]
+  },
+  "C012": {
+   "text": "подслизистый инфильтративный рост опухоли",
+   "exprs": [
+    {
+     "var": "submucosal_infiltrative_growth",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C013": {
+   "text": "пациент получает паллиативную лекарственную терапию",
+   "exprs": [
+    {
+     "var": "palliative_drug_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C014": {
+   "text": "пациенты – кандидаты для периоперационной или самостоятельной противоопухолевой лекарственной терапии",
+   "exprs": [
+    {
+     "var": "candidate_for_perioperative_or_standalone_drug_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C015": {
+   "text": "результат оценки гиперэкспрессии белка HER2/neu иммуногистохимическим методом 2+",
+   "exprs": [
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "equivocal_2plus"
+    }
+   ]
+  },
+  "C016": {
+   "text": "диссеминированный рак желудка",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm1"
+    }
+   ]
+  },
+  "C017": {
+   "text": "рефрактерность к проводимой лекарственной терапии",
+   "exprs": [
+    {
+     "var": "refractory_to_current_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C018": {
+   "text": "доступность соответствующих лекарственных препаратов",
+   "exprs": [
+    {
+     "var": "care_context_factors",
+     "op": "contains",
+     "value": "required_drug_available"
+    }
+   ]
+  },
+  "C019": {
+   "text": "ранний, локализованный или местнораспространенный рак желудка",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "not_contains",
+     "value": "cm1"
+    }
+   ]
+  },
+  "C020": {
+   "text": "«ранний» РЖ (сTis-T1N0-M0)",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ctis",
+      "ct1",
+      "ct1a",
+      "ct1b"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    }
+   ]
+  },
+  "C021": {
+   "text": "планируется выполнение EMR или ESD",
+   "exprs": [
+    {
+     "var": "surgery_timing",
+     "op": "==",
+     "value": "planned"
+    },
+    {
+     "var": "surgery_type",
+     "op": "in",
+     "value": [
+      "emr",
+      "esd"
+     ]
+    }
+   ]
+  },
+  "C022": {
+   "text": "распространение опухоли на пищевод для планирования доступа и объема операции или наличие симптомов опухолевого стеноза",
+   "exprs": [
+    {
+     "var": "esophageal_extension_or_tumor_stenosis",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C023": {
+   "text": "диффузно-инфильтративный рак, когда из-за подслизистого роста результаты биопсии могут быть отрицательными",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "diffuse"
+    }
+   ]
+  },
+  "C024": {
+   "text": "ранний рак желудка",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ctis",
+      "ct1",
+      "ct1a",
+      "ct1b"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    }
+   ]
+  },
+  "C025": {
+   "text": "невозможность своевременного выполнения КТ/МРТ",
+   "exprs": [
+    {
+     "var": "timely_ct_mri_unavailable",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C026": {
+   "text": "ситуации, когда выявление метастазов не имеет клинического значения (например, пациенты с отдаленными метастазами, получающие паллиативную химиотерапию)",
+   "exprs": [
+    {
+     "var": "metastasis_detection_not_clinically_relevant",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C027": {
+   "text": "рак желудка IIA-IV стадий (cT3-T4 или cN+, а также дискогезивная аденокарцинома или подозрение на внутрибрюшинное распространение при cT2N0M0 стадии, установленной с помощью эндосонографии)",
+   "exprs": [
+    {
+     "var": "gastric_cancer_stage_iia_iv",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C028": {
+   "text": "подозрение на перитонеальный канцероматоз",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "peritoneal_suspected"
+    }
+   ]
+  },
+  "C029": {
+   "text": "обнаружение подозрительных участков при диагностической лапароскопии",
+   "exprs": [
+    {
+     "var": "suspicious_lesions_on_diagnostic_laparoscopy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C030": {
+   "text": "диагностическая лапароскопия",
+   "exprs": [
+    {
+     "var": "diagnostic_laparoscopy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C031": {
+   "text": "выявление опухолевых клеток в смыве из брюшной полости",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "positive_peritoneal_washings"
+    }
+   ]
+  },
+  "C032": {
+   "text": "перитонеальная диссеминация и/или асцит",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": [
+      "peritoneal_confirmed",
+      "ascites"
+     ]
+    }
+   ]
+  },
+  "C033": {
+   "text": "перитонеальная диссеминация опухоли",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "peritoneal_confirmed"
+    }
+   ]
+  },
+  "C034": {
+   "text": "резектабельный рак желудка T≥2 или TлюбоеN+",
+   "exprs": [
+    {
+     "var": "resectability",
+     "op": "==",
+     "value": "resectable"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct2",
+      "ct3",
+      "ct4",
+      "ct4a",
+      "cn_positive"
+     ]
+    }
+   ]
+  },
+  "C035": {
+   "text": "подозрение на канцероматоз брюшины",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "peritoneal_suspected"
+    }
+   ]
+  },
+  "C036": {
+   "text": "планирование конверсионного лечения",
+   "exprs": [
+    {
+     "var": "conversion_treatment_planned",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C037": {
+   "text": "по данным КТ или МРТ выявлены очаги, подозрительные на метастатические",
+   "exprs": [
+    {
+     "var": "suspicious_metastatic_lesions_on_ct_mri",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C038": {
+   "text": "подтверждение метастазов принципиально меняет тактику лечения, например, переводит процесс из локализованного в диссеминированный или очаг является единственным проявлением болезни",
+   "exprs": [
+    {
+     "var": "care_context_factors",
+     "op": "contains",
+     "value": "metastasis_confirmation_changes_management"
+    }
+   ]
+  },
+  "C039": {
+   "text": "подозрение на метастазы рака желудка по данным КТ или МРТ",
+   "exprs": [
+    {
+     "var": "suspicious_metastatic_lesions_on_ct_mri",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C040": {
+   "text": "подтверждение метастазов принципиально меняет тактику лечения",
+   "exprs": [
+    {
+     "var": "care_context_factors",
+     "op": "contains",
+     "value": "metastasis_confirmation_changes_management"
+    }
+   ]
+  },
+  "C041": {
+   "text": "перстневидноклеточный рак",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "signet_ring_cell"
+    }
+   ]
+  },
+  "C042": {
+   "text": "отдельные клинические ситуации, требующие уточнения распространенности процесса",
+   "exprs": []
+  },
+  "C043": {
+   "text": "при подготовке к хирургическому лечению",
+   "exprs": [
+    {
+     "var": "surgery_timing",
+     "op": "==",
+     "value": "planned"
+    }
+   ]
+  },
+  "C044": {
+   "text": "после хирургического лечения",
+   "exprs": [
+    {
+     "var": "prior_treatment",
+     "op": "contains",
+     "value": "surgery"
+    }
+   ]
+  },
+  "C045": {
+   "text": "сомнительные случаи для верификации диагноза",
+   "exprs": []
+  },
+  "C046": {
+   "text": "некоторые случаи для верификации диагноза",
+   "exprs": []
+  },
+  "C047": {
+   "text": "недифференцированный (анапластический) рак",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "undifferentiated_adenocarcinoma"
+    }
+   ]
+  },
+  "C048": {
+   "text": "полное исключение аденогенной, плоскоклеточной, нейроэндокринной или иной специализированной дифференцировки опухоли",
+   "exprs": [
+    {
+     "var": "specialized_differentiation_excluded",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C049": {
+   "text": "гастробластома",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "gastroblastoma"
+    }
+   ]
+  },
+  "C050": {
+   "text": "новообразования смешанного строения (например, MiNEN)",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "mixed_minen"
+    }
+   ]
+  },
+  "C051": {
+   "text": "новообразование смешанного строения",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "mixed_minen"
+    }
+   ]
+  },
+  "C052": {
+   "text": "аденокарцинома желудка",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "adenocarcinoma"
+    }
+   ]
+  },
+  "C053": {
+   "text": "перед операцией проводили курсы химио- или лучевой терапии",
+   "exprs": [
+    {
+     "var": "prior_treatment",
+     "op": "contains",
+     "value": [
+      "chemotherapy",
+      "radiation_therapy"
+     ]
+    }
+   ]
+  },
+  "C054": {
+   "text": "операбельный, неоперабельный местно-распространенный и диссеминированный/метастатический рак желудка",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C055": {
+   "text": "локализованный рак желудка",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "not_contains",
+     "value": "cm1"
+    }
+   ]
+  },
+  "C056": {
+   "text": "планируется проведение предоперационной химиотерапии",
+   "exprs": [
+    {
+     "var": "preoperative_chemotherapy_planned",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C057": {
+   "text": "ИГХ3+",
+   "exprs": [
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "positive"
+    }
+   ]
+  },
+  "C058": {
+   "text": "ИГХ 1+ или 0",
+   "exprs": [
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "negative"
+    }
+   ]
+  },
+  "C059": {
+   "text": "ИГХ 2+ (пограничное значение)",
+   "exprs": [
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "equivocal_2plus"
+    }
+   ]
+  },
+  "C060": {
+   "text": "локализованный или диссеминированный процесс",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C061": {
+   "text": "CPS ≥1",
+   "exprs": [
+    {
+     "var": "pd_l1_cps",
+     "op": ">=",
+     "value": 1
+    }
+   ]
+  },
+  "C062": {
+   "text": "мужской пол",
+   "exprs": [
+    {
+     "var": "sex",
+     "op": "==",
+     "value": "male"
+    }
+   ]
+  },
+  "C063": {
+   "text": "женский пол",
+   "exprs": [
+    {
+     "var": "sex",
+     "op": "==",
+     "value": "female"
+    }
+   ]
+  },
+  "C064": {
+   "text": "полипы фундальных желез размером более 1 см",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "fundic_gland_polyp"
+    },
+    {
+     "var": "tumor_size_mm",
+     "op": ">",
+     "value": 10
+    }
+   ]
+  },
+  "C065": {
+   "text": "диагностирована аденома желудка",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "adenoma"
+    }
+   ]
+  },
+  "C066": {
+   "text": "аденома кишечного типа в желудке",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "intestinal_type_adenoma"
+    }
+   ]
+  },
+  "C067": {
+   "text": "новообразование размером до 1 см",
+   "exprs": [
+    {
+     "var": "tumor_size_mm",
+     "op": "<=",
+     "value": 10
+    }
+   ]
+  },
+  "C068": {
+   "text": "новообразование размером более 1 см (большие по размерам)",
+   "exprs": [
+    {
+     "var": "tumor_size_mm",
+     "op": ">",
+     "value": 10
+    }
+   ]
+  },
+  "C069": {
+   "text": "«ранний» РЖ (cTis-T1aN0M0)",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ctis",
+      "ct1a"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    }
+   ]
+  },
+  "C070": {
+   "text": "пациент отобран в соответствии с критериями для EMR/ESD",
+   "exprs": [
+    {
+     "var": "emr_esd_selection_criteria_met",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C071": {
+   "text": "«ранний» РЖ",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ctis",
+      "ct1",
+      "ct1a",
+      "ct1b"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    }
+   ]
+  },
+  "C072": {
+   "text": "аденокарцинома дифференцированного типа",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "differentiated_adenocarcinoma"
+    }
+   ]
+  },
+  "C073": {
+   "text": "без изъязвления",
+   "exprs": [
+    {
+     "var": "ulceration_present",
+     "op": "is_false",
+     "value": null
+    }
+   ]
+  },
+  "C074": {
+   "text": "глубина инвазии клинически диагностируется как Т1а",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "ct1a"
+    }
+   ]
+  },
+  "C075": {
+   "text": "размер <2 см",
+   "exprs": [
+    {
+     "var": "tumor_size_mm",
+     "op": "<",
+     "value": 20
+    }
+   ]
+  },
+  "C076": {
+   "text": "размер может быть любой",
+   "exprs": []
+  },
+  "C077": {
+   "text": "с изъязвлением",
+   "exprs": [
+    {
+     "var": "ulceration_present",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C078": {
+   "text": "диаметр ≤3 см",
+   "exprs": [
+    {
+     "var": "tumor_size_mm",
+     "op": "<=",
+     "value": 30
+    }
+   ]
+  },
+  "C079": {
+   "text": "аденокарцинома недифференцированного типа",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "undifferentiated_adenocarcinoma"
+    }
+   ]
+  },
+  "C080": {
+   "text": "без язвенных проявлений (UL0)",
+   "exprs": [
+    {
+     "var": "ulceration_present",
+     "op": "is_false",
+     "value": null
+    }
+   ]
+  },
+  "C081": {
+   "text": "глубина инвазии клинически диагностирована как T1a",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "ct1a"
+    }
+   ]
+  },
+  "C082": {
+   "text": "диаметр ≤2 см",
+   "exprs": [
+    {
+     "var": "tumor_size_mm",
+     "op": "<=",
+     "value": 20
+    }
+   ]
+  },
+  "C083": {
+   "text": "пожилой возраст или высокий операционный риск или тяжелые сопутствующие заболевания",
+   "exprs": [
+    {
+     "var": "elderly_or_high_risk_or_severe_comorbidity",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C084": {
+   "text": "наличие согласия пациента после объяснения риска сохранения резидуальной опухоли и риска возможного метастазирования в лимфатические узлы",
+   "exprs": [
+    {
+     "var": "care_context_factors",
+     "op": "contains",
+     "value": "informed_consent"
+    }
+   ]
+  },
+  "C085": {
+   "text": "опухоль, относящаяся к относительным показаниям",
+   "exprs": [
+    {
+     "var": "relative_indications",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C086": {
+   "text": "отсутствие данных за поражение мышечного и подслизистого слоя, т.е. Tis-T1",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ctis",
+      "ct1",
+      "ct1a",
+      "ct1b"
+     ]
+    }
+   ]
+  },
+  "C087": {
+   "text": "отсутствие клинически определяемых метастазов в регионарных лимфоузлах",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    }
+   ]
+  },
+  "C088": {
+   "text": "техническая возможность выполнения моноблочного удаления опухоли в пределах здоровых тканей",
+   "exprs": [
+    {
+     "var": "monobloc_resection_feasible",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C089": {
+   "text": "планирование эндоскопического лечения",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "in",
+     "value": [
+      "emr",
+      "esd"
+     ]
+    },
+    {
+     "var": "surgery_timing",
+     "op": "==",
+     "value": "planned"
+    }
+   ]
+  },
+  "C090": {
+   "text": "стадирование",
+   "exprs": []
+  },
+  "C091": {
+   "text": "обнаружение опухолевых клеток в вертикальном крае резекции или наличие лимфоваскулярной инвазии",
+   "exprs": [
+    {
+     "var": "positive_vertical_margin_or_lymphovascular_invasion",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C092": {
+   "text": "выявление опухолевых клеток в горизонтальном крае резекции",
+   "exprs": [
+    {
+     "var": "endoscopic_margin_status",
+     "op": "contains",
+     "value": "positive_horizontal_margin"
+    }
+   ]
+  },
+  "C093": {
+   "text": "высокий риск хирургического вмешательства",
+   "exprs": [
+    {
+     "var": "high_surgical_risk",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C094": {
+   "text": "злокачественное образование желудка, соответствующее отбору для эндоскопического лечения",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "emr_esd_selection_criteria_met",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C095": {
+   "text": "образование желудка 0-II типа размером до 10-15 мм",
+   "exprs": [
+    {
+     "var": "gastric_lesion_0_ii_type",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "tumor_size_mm",
+     "op": "<=",
+     "value": 15
+    }
+   ]
+  },
+  "C096": {
+   "text": "образование желудка размером более 10-15 мм или не 0-II типа",
+   "exprs": [
+    {
+     "var": "gastric_lesion_gt_15mm_or_not_0_ii_type",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C097": {
+   "text": "планируется эндоскопическая резекция слизистой желудка",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "in",
+     "value": [
+      "emr",
+      "esd"
+     ]
+    },
+    {
+     "var": "surgery_timing",
+     "op": "==",
+     "value": "planned"
+    }
+   ]
+  },
+  "C098": {
+   "text": "кровотечение после эндоскопического лечения",
+   "exprs": [
+    {
+     "var": "post_endoscopic_bleeding",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C099": {
+   "text": "состояние после эндоскопической операции по поводу образования желудка",
+   "exprs": [
+    {
+     "var": "post_endoscopic_operation",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C100": {
+   "text": "аденокарцинома дифференцированного типа, внутрислизистая (Tis-Т1а), без изъязвления (UL-), удалена единым блоком, с негативными горизонтальным (HM0) и вертикальным краями (VM0), без лимфоваскулярной инвазии (Ly0, V0)",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "differentiated_adenocarcinoma"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ctis",
+      "ct1a"
+     ]
+    },
+    {
+     "var": "ulceration_present",
+     "op": "is_false",
+     "value": null
+    },
+    {
+     "var": "en_bloc_resection",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "endoscopic_margin_status",
+     "op": "not_contains",
+     "value": [
+      "positive_vertical_margin",
+      "positive_horizontal_margin"
+     ]
+    },
+    {
+     "var": "lymphovascular_invasion",
+     "op": "is_false",
+     "value": null
+    }
+   ]
+  },
+  "C101": {
+   "text": "несоблюдение условий радикальности эндоскопического удаления",
+   "exprs": [
+    {
+     "var": "endoscopic_resection_radical",
+     "op": "is_false",
+     "value": null
+    }
+   ]
+  },
+  "C102": {
+   "text": "категория eCura A (риск метастазирования в лимфоузлы очень низкий)",
+   "exprs": [
+    {
+     "var": "ecura_category",
+     "op": "==",
+     "value": "a"
+    }
+   ]
+  },
+  "C103": {
+   "text": "категория eCura В (риск метастазирования в лимфоузлы минимальный)",
+   "exprs": [
+    {
+     "var": "ecura_category",
+     "op": "==",
+     "value": "b"
+    }
+   ]
+  },
+  "C104": {
+   "text": "категория eCura C1 (категории eCura А или eCura В, но не удаленные единым блоком или с позитивным горизонтальным краем)",
+   "exprs": [
+    {
+     "var": "ecura_category",
+     "op": "==",
+     "value": "c1"
+    }
+   ]
+  },
+  "C105": {
+   "text": "категория eCura C2 (высокий риск метастазирования в лимфоузлы)",
+   "exprs": [
+    {
+     "var": "ecura_category",
+     "op": "==",
+     "value": "c2"
+    }
+   ]
+  },
+  "C106": {
+   "text": "«ранний» РЖ (cTis-T1N0M0)",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ctis",
+      "ct1",
+      "ct1a",
+      "ct1b"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    }
+   ]
+  },
+  "C107": {
+   "text": "не соответствие критериям отбора для эндоскопического лечения или отсутствие технических возможностей для выполнения эндоскопической резекции слизистой оболочки или нерадикальная эндоскопическая резекция",
+   "exprs": [
+    {
+     "var": "endoscopic_treatment_not_feasible_or_nonradical",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C108": {
+   "text": "не соответствие критериям отбора для эндоскопического лечения",
+   "exprs": [
+    {
+     "var": "emr_esd_selection_criteria_met",
+     "op": "is_false",
+     "value": null
+    }
+   ]
+  },
+  "C109": {
+   "text": "обеспечение адекватного доступа",
+   "exprs": [
+    {
+     "var": "adequate_access",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C110": {
+   "text": "опухоль T1",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct1",
+      "ct1a",
+      "ct1b"
+     ]
+    }
+   ]
+  },
+  "C111": {
+   "text": "РЖ T1b-4N любое M0",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct1b",
+      "ct2",
+      "ct3",
+      "ct4",
+      "ct4a"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    }
+   ]
+  },
+  "C112": {
+   "text": "диссеминация",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "peritoneal_confirmed"
+    }
+   ]
+  },
+  "C113": {
+   "text": "осложненное течение опухолевого процесса (перфорация, кровотечение, стеноз)",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": [
+      "perforation",
+      "acute_bleeding",
+      "ongoing_bleeding",
+      "recurrent_bleeding",
+      "tumor_stenosis"
+     ]
+    }
+   ]
+  },
+  "C114": {
+   "text": "диссеминация с осложненным течением опухолевого процесса (перфорация, кровотечение, стеноз), операция по витальным показаниям",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "peritoneal_confirmed"
+    },
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": [
+      "perforation",
+      "acute_bleeding",
+      "ongoing_bleeding",
+      "recurrent_bleeding",
+      "tumor_stenosis"
+     ]
+    },
+    {
+     "var": "vital_indication_surgery",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C115": {
+   "text": "олигометастатическая болезнь",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "oligometastatic_disease"
+    }
+   ]
+  },
+  "C116": {
+   "text": "тщательно отобранные пациенты",
+   "exprs": [
+    {
+     "var": "carefully_selected_patients",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C117": {
+   "text": "хороший ответ на лекарственную терапию",
+   "exprs": [
+    {
+     "var": "good_response_to_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C118": {
+   "text": "возможность достижения статуса R0 после хирургического вмешательства",
+   "exprs": [
+    {
+     "var": "resectability",
+     "op": "==",
+     "value": "resectable"
+    }
+   ]
+  },
+  "C119": {
+   "text": "прогрессирование заболевания в виде изолированного метастатического поражения яичников",
+   "exprs": [
+    {
+     "var": "response_status",
+     "op": "==",
+     "value": "progression"
+    },
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "ovarian_metastasis"
+    },
+    {
+     "var": "metastatic_status",
+     "op": "not_contains",
+     "value": [
+      "distant_metastases",
+      "bone_metastases",
+      "peritoneal_suspected",
+      "peritoneal_confirmed",
+      "positive_peritoneal_washings",
+      "ascites",
+      "oligometastatic_disease"
+     ]
+    }
+   ]
+  },
+  "C120": {
+   "text": "пациентки",
+   "exprs": [
+    {
+     "var": "sex",
+     "op": "==",
+     "value": "female"
+    }
+   ]
+  },
+  "C121": {
+   "text": "непосредственное распространение опухоли на соседние органы и анатомические структуры (печень, поджелудочную железу, ободочную кишку, диафрагму)",
+   "exprs": [
+    {
+     "var": "direct_tumor_extension_organs",
+     "op": "contains",
+     "value": [
+      "liver",
+      "pancreas",
+      "colon",
+      "diaphragm"
+     ]
+    }
+   ]
+  },
+  "C122": {
+   "text": "резекционное вмешательство из открытого доступа",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "in",
+     "value": [
+      "gastrectomy",
+      "distal_subtotal_resection",
+      "proximal_subtotal_resection",
+      "pylorus_preserving_resection"
+     ]
+    },
+    {
+     "var": "surgery_access",
+     "op": "==",
+     "value": "open"
+    }
+   ]
+  },
+  "C123": {
+   "text": "уровень поражения пищевода",
+   "exprs": []
+  },
+  "C124": {
+   "text": "открытая операция",
+   "exprs": [
+    {
+     "var": "surgery_access",
+     "op": "==",
+     "value": "open"
+    }
+   ]
+  },
+  "C125": {
+   "text": "ограниченные опухоли",
+   "exprs": [
+    {
+     "var": "limited_tumor",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C126": {
+   "text": "вовлечение розетки кардии",
+   "exprs": [
+    {
+     "var": "cardia_rosette_involvement",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C127": {
+   "text": "переход на дистальный отдел пищевода",
+   "exprs": [
+    {
+     "var": "tumor_extends_to_distal_esophagus",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C128": {
+   "text": "рак с тотальным поражением желудка и переходом на пищевод или рак тела и верхней трети желудка с распространением на пищевод в пределах 3 см от кардиоэзофагеального перехода",
+   "exprs": [
+    {
+     "var": "total_or_upper_gastric_esophageal_extension_leq3cm",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C129": {
+   "text": "распространение опухоли более чем на 3 см проксимальнее кардиоэзофагеального перехода",
+   "exprs": [
+    {
+     "var": "tumor_extension_proximal_to_gej_cm",
+     "op": ">",
+     "value": 3
+    }
+   ]
+  },
+  "C130": {
+   "text": "необходимость высокого пересечения пищевода",
+   "exprs": [
+    {
+     "var": "need_high_esophageal_transection",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C131": {
+   "text": "РЖ без вовлечения кардиоэзофагеального перехода и пищевода",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "gej_involvement",
+     "op": "is_false",
+     "value": null
+    },
+    {
+     "var": "esophageal_involvement_level",
+     "op": "==",
+     "value": "none"
+    }
+   ]
+  },
+  "C132": {
+   "text": "невозможно выполнение EMR/ESD",
+   "exprs": [
+    {
+     "var": "care_context_factors",
+     "op": "not_contains",
+     "value": "endoscopic_resection_feasible"
+    }
+   ]
+  },
+  "C133": {
+   "text": "«ранний» или местно-распространенный (сТ2-4aN + M0) рак желудка",
+   "exprs": [
+    {
+     "var": "disease_extent",
+     "op": "in",
+     "value": [
+      "early",
+      "locally_advanced"
+     ]
+    }
+   ]
+  },
+  "C134": {
+   "text": "дистальная локализация",
+   "exprs": [
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "lower_third"
+    }
+   ]
+  },
+  "C135": {
+   "text": "местно-распространенный РЖ, в том числе после неоадъювантной химиотерапии",
+   "exprs": [
+    {
+     "var": "disease_extent",
+     "op": "==",
+     "value": "locally_advanced"
+    }
+   ]
+  },
+  "C136": {
+   "text": "стадия ≥cT1b",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct1b",
+      "ct2",
+      "ct3",
+      "ct4",
+      "ct4a"
+     ]
+    }
+   ]
+  },
+  "C137": {
+   "text": "рак нижней и/или средней трети желудка",
+   "exprs": [
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": [
+      "lower_third",
+      "middle_third"
+     ]
+    }
+   ]
+  },
+  "C138": {
+   "text": "опухоль T1b",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "ct1b"
+    }
+   ]
+  },
+  "C139": {
+   "text": "T2-T4 с экспансивным ростом (I и II типы по классификации Borrmann)",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct2",
+      "ct3",
+      "ct4",
+      "ct4a"
+     ]
+    },
+    {
+     "var": "borrmann_type",
+     "op": "in",
+     "value": [
+      "type_i",
+      "type_ii"
+     ]
+    }
+   ]
+  },
+  "C140": {
+   "text": "T2-T4 с инфильтративным ростом (III и IV типы по классификации Borrmann)",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct2",
+      "ct3",
+      "ct4",
+      "ct4a"
+     ]
+    },
+    {
+     "var": "borrmann_type",
+     "op": "in",
+     "value": [
+      "type_iii",
+      "type_iv"
+     ]
+    }
+   ]
+  },
+  "C141": {
+   "text": "при распространении опухоли на двенадцатиперстную кишку",
+   "exprs": [
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "duodenum"
+    }
+   ]
+  },
+  "C142": {
+   "text": "истинный рак кардиоэзофагеального перехода (Nishi, Siewert II) <4 см в максимальном измерении",
+   "exprs": [
+    {
+     "var": "siewert_type",
+     "op": "==",
+     "value": "ii"
+    },
+    {
+     "var": "tumor_size_mm",
+     "op": "<",
+     "value": 40
+    }
+   ]
+  },
+  "C143": {
+   "text": "опухоль верхней трети желудка T1N0",
+   "exprs": [
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "upper_third"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct1",
+      "ct1a",
+      "ct1b"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    }
+   ]
+  },
+  "C144": {
+   "text": "возможность сохранения не менее ½ желудка",
+   "exprs": [
+    {
+     "var": "can_preserve_half_stomach",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C145": {
+   "text": "опухоль средней трети желудка",
+   "exprs": [
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "middle_third"
+    }
+   ]
+  },
+  "C146": {
+   "text": "cT1N0",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct1",
+      "ct1a",
+      "ct1b"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    }
+   ]
+  },
+  "C147": {
+   "text": "дистальная граница опухоли более 4 см от привратника",
+   "exprs": [
+    {
+     "var": "distal_tumor_margin_from_pylorus_cm",
+     "op": ">",
+     "value": 4
+    }
+   ]
+  },
+  "C148": {
+   "text": "опухоль с локализацией или распространением на верхнюю треть желудка",
+   "exprs": [
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "upper_third"
+    }
+   ]
+  },
+  "C149": {
+   "text": "невозможность обеспечить отступ в проксимальном направлении при опухолях нижней и/или средней трети",
+   "exprs": [
+    {
+     "var": "adequate_proximal_margin",
+     "op": "is_false",
+     "value": null
+    },
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": [
+      "lower_third",
+      "middle_third"
+     ]
+    }
+   ]
+  },
+  "C150": {
+   "text": "резектабельный рак желудка типа linitis plastica, недифференцированные формы рака, синдром наследственного диффузного рака желудка",
+   "exprs": [
+    {
+     "var": "resectability",
+     "op": "==",
+     "value": "resectable"
+    },
+    {
+     "var": "high_risk_gastric_cancer_type",
+     "op": "contains",
+     "value": [
+      "linitis_plastica",
+      "undifferentiated_adenocarcinoma",
+      "hereditary_diffuse_gastric_cancer"
+     ]
+    }
+   ]
+  },
+  "C151": {
+   "text": "при опухолях с распространением на пищевод не более 3 см",
+   "exprs": [
+    {
+     "var": "esophageal_invasion_length_cm",
+     "op": "<=",
+     "value": 3
+    }
+   ]
+  },
+  "C152": {
+   "text": "при пересечении пищевода",
+   "exprs": [
+    {
+     "var": "esophagus_transected",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C153": {
+   "text": "при опухолях T1N0M0 дифференцированного типа <1,5 см",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct1",
+      "ct1a",
+      "ct1b"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    },
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "differentiated_adenocarcinoma"
+    },
+    {
+     "var": "tumor_size_mm",
+     "op": "<",
+     "value": 15
+    }
+   ]
+  },
+  "C154": {
+   "text": "для дистальной резекции",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "distal_subtotal_resection"
+    }
+   ]
+  },
+  "C155": {
+   "text": "для пилоросохраняющей резекции",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "pylorus_preserving_resection"
+    }
+   ]
+  },
+  "C156": {
+   "text": "для гастрэктомии",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "gastrectomy"
+    }
+   ]
+  },
+  "C157": {
+   "text": "для проксимальной резекции",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "proximal_subtotal_resection"
+    }
+   ]
+  },
+  "C158": {
+   "text": "опухоли T1bN0M0, не подходящие под вышеуказанные критерии",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "ct1b"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    },
+    {
+     "var": "not_meeting_above_criteria",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C159": {
+   "text": "дистальная субтотальная или пилоросохраняющая резекция желудка",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "in",
+     "value": [
+      "distal_subtotal_resection",
+      "pylorus_preserving_resection"
+     ]
+    }
+   ]
+  },
+  "C160": {
+   "text": "гастрэктомия и проксимальная резекция желудка",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "in",
+     "value": [
+      "gastrectomy",
+      "proximal_subtotal_resection"
+     ]
+    }
+   ]
+  },
+  "C161": {
+   "text": "хирургическое лечение опухолей cT2-T4a или cN+, вне зависимости от глубины инвазии опухоли",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct2",
+      "ct3",
+      "ct4",
+      "ct4a",
+      "cn_positive"
+     ]
+    },
+    {
+     "var": "surgery_type",
+     "op": "!=",
+     "value": "none"
+    }
+   ]
+  },
+  "C162": {
+   "text": "при резекции желудка дистальной субтотальной",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "distal_subtotal_resection"
+    }
+   ]
+  },
+  "C163": {
+   "text": "опухоли T3-T4",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct3",
+      "ct4",
+      "ct4a"
+     ]
+    }
+   ]
+  },
+  "C164": {
+   "text": "локализация в средней и нижней трети желудка",
+   "exprs": [
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "middle_third"
+    },
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "lower_third"
+    }
+   ]
+  },
+  "C165": {
+   "text": "подозрение на метастатическое поражение 6-й группы (инфрапилорические) лимфатических узлов",
+   "exprs": [
+    {
+     "var": "suspected_ln_group6_metastasis",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C166": {
+   "text": "опухоли нижней трети желудка",
+   "exprs": [
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "lower_third"
+    }
+   ]
+  },
+  "C167": {
+   "text": "распространение на двенадцатиперстную кишку",
+   "exprs": [
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "duodenum"
+    }
+   ]
+  },
+  "C168": {
+   "text": "опухоли нижней трети желудка с распространением на двенадцатиперстную кишку",
+   "exprs": [
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "lower_third"
+    },
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "duodenum"
+    }
+   ]
+  },
+  "C169": {
+   "text": "высокий риск R1-резекции",
+   "exprs": [
+    {
+     "var": "high_r1_resection_risk",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C170": {
+   "text": "при гастрэктомии",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "gastrectomy"
+    }
+   ]
+  },
+  "C171": {
+   "text": "при опухолях с распространением на нижнюю треть пищевода",
+   "exprs": [
+    {
+     "var": "esophageal_involvement_level",
+     "op": "==",
+     "value": "lower"
+    }
+   ]
+  },
+  "C172": {
+   "text": "при резекции желудка проксимальной субтотальной",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "proximal_subtotal_resection"
+    }
+   ]
+  },
+  "C173": {
+   "text": "местнораспространенные опухоли, локализующиеся в верхней и/или средней трети желудка по большой кривизне",
+   "exprs": [
+    {
+     "var": "disease_extent",
+     "op": "==",
+     "value": "locally_advanced"
+    },
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": [
+      "upper_third",
+      "middle_third"
+     ]
+    },
+    {
+     "var": "greater_curvature_involvement",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C174": {
+   "text": "непосредственное распространение опухоли на селезенку или интраоперационная травма селезенки",
+   "exprs": [
+    {
+     "var": "spleen_involvement_or_injury",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C175": {
+   "text": "планируется удаление лимфоузлов 10-й группы",
+   "exprs": [
+    {
+     "var": "planned_ln_group10_dissection",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C176": {
+   "text": "рак желудка при стадии ≥cT1b",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct1b",
+      "ct2",
+      "ct3",
+      "ct4",
+      "ct4a"
+     ]
+    }
+   ]
+  },
+  "C177": {
+   "text": "отсутствие распространения опухоли за пределы серозной оболочки желудка",
+   "exprs": [
+    {
+     "var": "serosal_invasion",
+     "op": "is_false",
+     "value": null
+    }
+   ]
+  },
+  "C178": {
+   "text": "больные с опухолями cT3-4",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct3",
+      "ct4",
+      "ct4a"
+     ]
+    }
+   ]
+  },
+  "C179": {
+   "text": "резекционные вмешательства по поводу рака желудка",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "surgery_type",
+     "op": "in",
+     "value": [
+      "gastrectomy",
+      "distal_subtotal_resection",
+      "proximal_subtotal_resection",
+      "pylorus_preserving_resection"
+     ]
+    }
+   ]
+  },
+  "C180": {
+   "text": "гастрэктомия",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "gastrectomy"
+    }
+   ]
+  },
+  "C181": {
+   "text": "резектабельный рак желудка при стадии ≥cT1b",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "resectability",
+     "op": "==",
+     "value": "resectable"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct1b",
+      "ct2",
+      "ct3",
+      "ct4",
+      "ct4a"
+     ]
+    }
+   ]
+  },
+  "C182": {
+   "text": "выполняется гастрэктомия",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "gastrectomy"
+    }
+   ]
+  },
+  "C183": {
+   "text": "в высокопотоковых специализированных центрах",
+   "exprs": [
+    {
+     "var": "care_context_factors",
+     "op": "contains",
+     "value": "high_volume_center"
+    }
+   ]
+  },
+  "C184": {
+   "text": "дистальная субтотальная резекция желудка",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "distal_subtotal_resection"
+    }
+   ]
+  },
+  "C185": {
+   "text": "«ранний» рак средней трети желудка",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "tumor_location",
+     "op": "contains",
+     "value": "middle_third"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ctis",
+      "ct1",
+      "ct1a",
+      "ct1b"
+     ]
+    }
+   ]
+  },
+  "C186": {
+   "text": "резекция желудка проксимальная субтотальная",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "==",
+     "value": "proximal_subtotal_resection"
+    }
+   ]
+  },
+  "C187": {
+   "text": "высокопотоковый специализированный центр",
+   "exprs": [
+    {
+     "var": "care_context_factors",
+     "op": "contains",
+     "value": "high_volume_center"
+    }
+   ]
+  },
+  "C188": {
+   "text": "операбельный рак желудка",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "resectability",
+     "op": "==",
+     "value": "resectable"
+    }
+   ]
+  },
+  "C189": {
+   "text": "cT≥2 Nлюбое M0 или cTлюбое N≥1 M0",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct2",
+      "ct3",
+      "ct4",
+      "ct4a",
+      "cn_positive"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    }
+   ]
+  },
+  "C190": {
+   "text": "cT2N0M0",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "ct2"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn0"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    }
+   ]
+  },
+  "C191": {
+   "text": "после оперативного лечения",
+   "exprs": [
+    {
+     "var": "prior_treatment",
+     "op": "contains",
+     "value": "surgery"
+    }
+   ]
+  },
+  "C192": {
+   "text": "начало лечения с R0 оперативного вмешательства",
+   "exprs": [
+    {
+     "var": "surgery_radicality",
+     "op": "==",
+     "value": "r0"
+    },
+    {
+     "var": "surgery_timing",
+     "op": "==",
+     "value": "performed"
+    }
+   ]
+  },
+  "C193": {
+   "text": "pT любое N1-3M0, pT4N0M0 или pT3N0M0",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "pn1_3",
+      "pt4",
+      "pt3"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "pm0"
+    }
+   ]
+  },
+  "C194": {
+   "text": "после хирургического пособия в объеме R1 и/или неадекватном объеме лимфодиссекции",
+   "exprs": [
+    {
+     "var": "prior_treatment",
+     "op": "contains",
+     "value": "surgery"
+    },
+    {
+     "var": "r1_or_inadequate_lymphodissection",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C195": {
+   "text": "невозможность достижения радикального объема путем реоперации",
+   "exprs": [
+    {
+     "var": "radical_reoperation_impossible",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C196": {
+   "text": "сT≥2 N любое M0 или сT любое N≥1 M0",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ct2",
+      "ct3",
+      "ct4",
+      "ct4a",
+      "cn_positive"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    }
+   ]
+  },
+  "C197": {
+   "text": "периоперационная терапия РЖ/КЭП",
+   "exprs": [
+    {
+     "var": "perioperative_therapy",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "gastric_or_gej_cancer",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C198": {
+   "text": "наличие противопоказаний к применению режима FLOT (возраст, ослабленное состояние)",
+   "exprs": [
+    {
+     "var": "flot_contraindications",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C199": {
+   "text": "после окончания предоперационного этапа химиотерапии",
+   "exprs": [
+    {
+     "var": "preoperative_chemotherapy_completed",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C200": {
+   "text": "после операции",
+   "exprs": [
+    {
+     "var": "prior_treatment",
+     "op": "contains",
+     "value": "surgery"
+    }
+   ]
+  },
+  "C201": {
+   "text": "функциональный статус по шкале ECOG 0-1",
+   "exprs": [
+    {
+     "var": "ecog_status",
+     "op": "in",
+     "value": [
+      "0",
+      "1"
+     ]
+    }
+   ]
+  },
+  "C202": {
+   "text": "стадия cTлюбоеN+M0",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cn_positive"
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "cm0"
+    }
+   ]
+  },
+  "C203": {
+   "text": "HER2-негативный РЖ/КЭП",
+   "exprs": [
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "negative"
+    },
+    {
+     "var": "gastric_or_gej_cancer",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C204": {
+   "text": "экспрессия PD-L1 CPS≥10",
+   "exprs": [
+    {
+     "var": "pd_l1_cps",
+     "op": ">=",
+     "value": 10
+    }
+   ]
+  },
+  "C205": {
+   "text": "хорошая переносимость",
+   "exprs": [
+    {
+     "var": "good_tolerance",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C206": {
+   "text": "положительная динамика",
+   "exprs": [
+    {
+     "var": "response_status",
+     "op": "in",
+     "value": [
+      "complete_response",
+      "partial_response"
+     ]
+    }
+   ]
+  },
+  "C207": {
+   "text": "после хирургического вмешательства",
+   "exprs": [
+    {
+     "var": "prior_treatment",
+     "op": "contains",
+     "value": "surgery"
+    }
+   ]
+  },
+  "C208": {
+   "text": "по решению онкоконсилиума",
+   "exprs": []
+  },
+  "C209": {
+   "text": "РЖ/КЭП без отдалённых метастазов",
+   "exprs": [
+    {
+     "var": "gastric_or_gej_cancer",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "metastatic_status",
+     "op": "not_contains",
+     "value": "distant_metastases"
+    }
+   ]
+  },
+  "C210": {
+   "text": "отсутствие тяжелых осложнений",
+   "exprs": [
+    {
+     "var": "severe_complications",
+     "op": "is_false",
+     "value": null
+    }
+   ]
+  },
+  "C211": {
+   "text": "нормализация клинико-лабораторных показателей",
+   "exprs": [
+    {
+     "var": "lab_parameters_normalized",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C212": {
+   "text": "начало в течение 4 недель (максимально допустимый срок – 6 недель) после операции",
+   "exprs": [
+    {
+     "var": "prior_treatment",
+     "op": "contains",
+     "value": "surgery"
+    },
+    {
+     "var": "weeks_after_surgery",
+     "op": "<=",
+     "value": 6
+    }
+   ]
+  },
+  "C213": {
+   "text": "наличие микросателлитной нестабильности в опухоли",
+   "exprs": [
+    {
+     "var": "msi_status",
+     "op": "==",
+     "value": "msi_dmmr"
+    }
+   ]
+  },
+  "C214": {
+   "text": "наличие микросателлитной нестабильности (MSI) или дефекта системы репарации ошибочно спаренных оснований (dMMR) в опухоли",
+   "exprs": [
+    {
+     "var": "msi_status",
+     "op": "==",
+     "value": "msi_dmmr"
+    }
+   ]
+  },
+  "C215": {
+   "text": "радикальное хирургическое лечение без неоадъювантной химиотерапии",
+   "exprs": [
+    {
+     "var": "surgery_radicality",
+     "op": "==",
+     "value": "r0"
+    },
+    {
+     "var": "neoadjuvant_chemotherapy",
+     "op": "is_false",
+     "value": null
+    }
+   ]
+  },
+  "C216": {
+   "text": "нерадикальное хирургическое вмешательство (R1/2, D1 лимфодиссекция)",
+   "exprs": [
+    {
+     "var": "nonradical_surgery_r1_r2_or_d1",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C217": {
+   "text": "диффузный подтип по классификации Лаурена",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "diffuse_lauren"
+    }
+   ]
+  },
+  "C218": {
+   "text": "изолированные местные рецидивы или олигометастатическая болезнь",
+   "exprs": [
+    {
+     "var": "isolated_local_recurrence_or_oligometastatic",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C219": {
+   "text": "нерадикальное (R1/2, D1 лимфодиссекция) хирургическое вмешательство",
+   "exprs": [
+    {
+     "var": "nonradical_surgery_r1_r2_or_d1",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C220": {
+   "text": "местно-распространенная нерезектабельная и диссеминированная аденокарцинома желудка или ПЖП",
+   "exprs": [
+    {
+     "var": "gastric_or_gej_cancer",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "adenocarcinoma"
+    },
+    {
+     "var": "resectability",
+     "op": "==",
+     "value": "unresectable"
+    },
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "distant_metastases"
+    }
+   ]
+  },
+  "C221": {
+   "text": "первая линия лекарственной терапии местно-распространённой нерезектабельной и диссеминированной аденокарциномы желудка/КЭП",
+   "exprs": [
+    {
+     "var": "treatment_line",
+     "op": "==",
+     "value": "first"
+    },
+    {
+     "var": "gastric_or_gej_cancer",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "adenocarcinoma"
+    },
+    {
+     "var": "resectability",
+     "op": "==",
+     "value": "unresectable"
+    },
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "distant_metastases"
+    }
+   ]
+  },
+  "C222": {
+   "text": "HER2+",
+   "exprs": [
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "positive"
+    }
+   ]
+  },
+  "C223": {
+   "text": "PD-L1 CPS≥1",
+   "exprs": [
+    {
+     "var": "pd_l1_cps",
+     "op": ">=",
+     "value": 1
+    }
+   ]
+  },
+  "C224": {
+   "text": "экспрессия PD-L1 CPS ≥ 10 или MSI",
+   "exprs": [
+    {
+     "var": "pd_l1_cps_ge_10_or_msi",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C225": {
+   "text": "PD-L1 CPS≥10 или MSI",
+   "exprs": [
+    {
+     "var": "pd_l1_cps_ge_10_or_msi",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C226": {
+   "text": "первая линия лекарственной терапии",
+   "exprs": [
+    {
+     "var": "treatment_line",
+     "op": "==",
+     "value": "first"
+    }
+   ]
+  },
+  "C227": {
+   "text": "пожилой возраст или функциональный статус по шкале ECOG 2 балла и/или сопутствующие заболевания средней степени тяжести",
+   "exprs": [
+    {
+     "var": "elderly_or_ecog2_or_moderate_comorbidity",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C228": {
+   "text": "выбрана монохимиотерапия (менее предпочтительный вариант)",
+   "exprs": [
+    {
+     "var": "monochemotherapy_selected",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C229": {
+   "text": "выбрана монохимиотерапия",
+   "exprs": [
+    {
+     "var": "monochemotherapy_selected",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C230": {
+   "text": "улучшение общего состояния после монохимиотерапии",
+   "exprs": [
+    {
+     "var": "general_condition_improved_after_monochemotherapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C231": {
+   "text": "HER2-негативный MSS диссеминированный РЖ/КЭП",
+   "exprs": [
+    {
+     "var": "gastric_or_gej_cancer",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "negative"
+    },
+    {
+     "var": "msi_status",
+     "op": "==",
+     "value": "mss"
+    },
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "distant_metastases"
+    }
+   ]
+  },
+  "C232": {
+   "text": "PD-L1 CPS <10",
+   "exprs": [
+    {
+     "var": "pd_l1_cps",
+     "op": "<",
+     "value": 10
+    }
+   ]
+  },
+  "C233": {
+   "text": "общее удовлетворительное состояние (ECOG 0-1 балл)",
+   "exprs": [
+    {
+     "var": "ecog_status",
+     "op": "in",
+     "value": [
+      "0",
+      "1"
+     ]
+    }
+   ]
+  },
+  "C234": {
+   "text": "отсутствие сопутствующих заболеваний, обременяющих состояние",
+   "exprs": [
+    {
+     "var": "comorbidity_burden",
+     "op": "==",
+     "value": "none"
+    }
+   ]
+  },
+  "C235": {
+   "text": "отсутствие нарушения функции внутренних органов",
+   "exprs": [
+    {
+     "var": "organ_function_impairment",
+     "op": "==",
+     "value": "none"
+    }
+   ]
+  },
+  "C236": {
+   "text": "необходимость достижения быстрого и максимального эффекта",
+   "exprs": [
+    {
+     "var": "rapid_max_effect_needed",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C237": {
+   "text": "возможность еженедельного мониторинга побочных эффектов и своевременного назначения сопроводительной терапии",
+   "exprs": [
+    {
+     "var": "weekly_monitoring_possible",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C238": {
+   "text": "диссеминированная или метастатическая HER2-негативная аденокарцинома желудка/КЭП",
+   "exprs": [
+    {
+     "var": "gastric_or_gej_cancer",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "negative"
+    },
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "adenocarcinoma"
+    },
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "distant_metastases"
+    }
+   ]
+  },
+  "C239": {
+   "text": "наличие в опухоли MSI/dMMR или PD-L1 CPS≥10",
+   "exprs": [
+    {
+     "var": "pd_l1_cps_ge_10_or_msi",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C240": {
+   "text": "лечение ниволумабом в комбинации с ХТ",
+   "exprs": [
+    {
+     "var": "nivolumab_chemotherapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C241": {
+   "text": "неприемлемая токсичность требует прекращения только химиотерапии",
+   "exprs": [
+    {
+     "var": "unacceptable_toxicity_requires_chemo_discontinuation_only",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C242": {
+   "text": "лечение пембролизумабом + XELOX (CAPOX)",
+   "exprs": [
+    {
+     "var": "pembrolizumab_xelox_regimen",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C243": {
+   "text": "общее состояние ECOG 3-4 балла или наличие тяжелых сопутствующих заболеваний",
+   "exprs": [
+    {
+     "var": "ecog_3_4_or_severe_comorbidity",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C244": {
+   "text": "HER2-негативный диссеминированный рак желудка",
+   "exprs": [
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "negative"
+    },
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "distant_metastases"
+    },
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C245": {
+   "text": "отсутствие прогрессирования заболевания",
+   "exprs": [
+    {
+     "var": "progression_timing",
+     "op": "==",
+     "value": "none"
+    }
+   ]
+  },
+  "C246": {
+   "text": "после индукционной ХТ 1-й линии",
+   "exprs": [
+    {
+     "var": "after_induction_first_line_chemo",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C247": {
+   "text": "прогрессирование болезни на фоне проведения адъювантной ХТ или в первые 6 месяцев после её окончания",
+   "exprs": [
+    {
+     "var": "progression_timing",
+     "op": "==",
+     "value": "on_adjuvant_or_within_6_months"
+    }
+   ]
+  },
+  "C248": {
+   "text": "прогрессирование болезни через 6 и более месяцев после окончания адъювантной ХТ",
+   "exprs": [
+    {
+     "var": "progression_timing",
+     "op": "==",
+     "value": "after_6_months_adjuvant"
+    }
+   ]
+  },
+  "C249": {
+   "text": "диссеминированный MSS HER2+ рак желудка",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "distant_metastases"
+    },
+    {
+     "var": "msi_status",
+     "op": "==",
+     "value": "mss"
+    },
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "positive"
+    },
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C250": {
+   "text": "гиперэкспрессия/амплификация HER2",
+   "exprs": [
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "positive"
+    }
+   ]
+  },
+  "C251": {
+   "text": "PD-L1 CPS ≥1",
+   "exprs": [
+    {
+     "var": "pd_l1_cps",
+     "op": ">=",
+     "value": 1
+    }
+   ]
+  },
+  "C252": {
+   "text": "отсутствие прогрессирования заболевания в течение и после завершения 18-недельного курса ХТ или прекращение ХТ вследствие токсичности",
+   "exprs": [
+    {
+     "var": "no_progression_or_chemo_stopped_toxicity_after_18w",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C253": {
+   "text": "диссеминированный/метастатический HER2 позитивный РЖ/КЭП",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "distant_metastases"
+    },
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "positive"
+    },
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "adenocarcinoma"
+    }
+   ]
+  },
+  "C254": {
+   "text": "экспрессия PD-L1 CPS ≥1",
+   "exprs": [
+    {
+     "var": "pd_l1_cps",
+     "op": ">=",
+     "value": 1
+    }
+   ]
+  },
+  "C255": {
+   "text": "диссеминированный/метастатический РЖ/КЭП, первая линия лекарственной терапии",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "distant_metastases"
+    },
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "adenocarcinoma"
+    },
+    {
+     "var": "treatment_line",
+     "op": "==",
+     "value": "first"
+    }
+   ]
+  },
+  "C256": {
+   "text": "HER2 позитивный РЖ/КЭП",
+   "exprs": [
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "positive"
+    },
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "adenocarcinoma"
+    }
+   ]
+  },
+  "C257": {
+   "text": "экспрессия PD-L1 CPS ≥10 или MSI",
+   "exprs": [
+    {
+     "var": "pdl1_cps_ge10_or_msi",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C258": {
+   "text": "прогрессирование болезни на фоне или в течение 4 месяцев после окончания ХТ первой линии",
+   "exprs": [
+    {
+     "var": "progression_timing",
+     "op": "==",
+     "value": "within_4_months_first_line"
+    }
+   ]
+  },
+  "C259": {
+   "text": "удовлетворительное общее состояние",
+   "exprs": [
+    {
+     "var": "ecog_status",
+     "op": "in",
+     "value": [
+      "0",
+      "1",
+      "2"
+     ]
+    }
+   ]
+  },
+  "C260": {
+   "text": "отсутствие анти-PD-1 препаратов в предыдущих линиях",
+   "exprs": [
+    {
+     "var": "prior_treatment",
+     "op": "not_contains",
+     "value": "anti_pd1"
+    }
+   ]
+  },
+  "C261": {
+   "text": "уровень PD-L1 CPS ≥10 или MSI",
+   "exprs": [
+    {
+     "var": "pdl1_cps_ge10_or_msi",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C262": {
+   "text": "отсутствие анти-PD-1 препаратов (ингибиторы PD-1/PDL-1) в предыдущих линиях",
+   "exprs": [
+    {
+     "var": "prior_treatment",
+     "op": "not_contains",
+     "value": "anti_pd1"
+    }
+   ]
+  },
+  "C263": {
+   "text": "аденокарцинома желудка/КЭП",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "adenocarcinoma"
+    }
+   ]
+  },
+  "C264": {
+   "text": "удовлетворительное общее состояние пациента",
+   "exprs": [
+    {
+     "var": "ecog_status",
+     "op": "in",
+     "value": [
+      "0",
+      "1",
+      "2"
+     ]
+    }
+   ]
+  },
+  "C265": {
+   "text": "длительность интервала от момента окончания последнего курса ХТ до регистрации прогрессирования болезни более 4 месяцев",
+   "exprs": [
+    {
+     "var": "interval_last_chemo_to_progression_months",
+     "op": ">",
+     "value": 4
+    }
+   ]
+  },
+  "C266": {
+   "text": "еженедельная терапия паклитакселом",
+   "exprs": [
+    {
+     "var": "weekly_paclitaxel_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C267": {
+   "text": "наличие симптомов клинически значимой нейротоксичности",
+   "exprs": [
+    {
+     "var": "clinically_significant_neurotoxicity",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C268": {
+   "text": "наличие MSI в опухоли или PD-L1 CPS ≥10",
+   "exprs": [
+    {
+     "var": "pdl1_cps_ge10_or_msi",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C269": {
+   "text": "иммунотерапию не применяли в первой линии лечения",
+   "exprs": [
+    {
+     "var": "no_immunotherapy_in_first_line",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C270": {
+   "text": "в качестве 2-й или 3-й линии лечения",
+   "exprs": [
+    {
+     "var": "second_or_third_line",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C271": {
+   "text": "при проведении терапии второй и последующих линий",
+   "exprs": [
+    {
+     "var": "treatment_line",
+     "op": "in",
+     "value": [
+      "second",
+      "third_or_later"
+     ]
+    }
+   ]
+  },
+  "C272": {
+   "text": "HER2-позитивный процесс",
+   "exprs": [
+    {
+     "var": "her2_status",
+     "op": "==",
+     "value": "positive"
+    }
+   ]
+  },
+  "C273": {
+   "text": "вторая линия лечения",
+   "exprs": [
+    {
+     "var": "treatment_line",
+     "op": "==",
+     "value": "second"
+    }
+   ]
+  },
+  "C274": {
+   "text": "удовлетворительное общее состояние (ECOG 0–2)",
+   "exprs": [
+    {
+     "var": "ecog_status",
+     "op": "in",
+     "value": [
+      "0",
+      "1",
+      "2"
+     ]
+    }
+   ]
+  },
+  "C275": {
+   "text": "отсутствие тяжелых нарушений функций внутренних органов",
+   "exprs": [
+    {
+     "var": "organ_function_impairment",
+     "op": "!=",
+     "value": "severe"
+    }
+   ]
+  },
+  "C276": {
+   "text": "после обсуждения эффективности и токсичности лечения с пациентом",
+   "exprs": [
+    {
+     "var": "discussed_efficacy_toxicity_with_patient",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C277": {
+   "text": "местно-распространённая нерезектабельная или диссеминированная аденокарцинома желудка/КЭП",
+   "exprs": [
+    {
+     "var": "locally_advanced_unresectable_or_disseminated_adenocarcinoma",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C278": {
+   "text": "статус по шкале ECOG 0-1",
+   "exprs": [
+    {
+     "var": "ecog_status",
+     "op": "in",
+     "value": [
+      "0",
+      "1"
+     ]
+    }
+   ]
+  },
+  "C279": {
+   "text": "третья и последующие линии системной противоопухолевой терапии",
+   "exprs": [
+    {
+     "var": "treatment_line",
+     "op": "==",
+     "value": "third_or_later"
+    }
+   ]
+  },
+  "C280": {
+   "text": "симптомное течение РЖ",
+   "exprs": [
+    {
+     "var": "symptomatic_gastric_cancer",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C281": {
+   "text": "симптомы острого кровотечения",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": "acute_bleeding"
+    }
+   ]
+  },
+  "C282": {
+   "text": "признаки продолжающегося или состоявшегося кровотечения или высокой контактной кровоточивости опухоли",
+   "exprs": [
+    {
+     "var": "ongoing_or_high_contact_bleeding",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C283": {
+   "text": "невозможность/неэффективность эндоскопического гемостаза",
+   "exprs": [
+    {
+     "var": "endoscopic_hemostasis_impossible_or_ineffective",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C284": {
+   "text": "рецидивирующие опухолевые кровотечения при диссеминированном процессе",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": "recurrent_bleeding"
+    },
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "distant_metastases"
+    }
+   ]
+  },
+  "C285": {
+   "text": "признаки опухолевого стеноза",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": "tumor_stenosis"
+    }
+   ]
+  },
+  "C286": {
+   "text": "невозможность выполнения гастродуоденального стентирования",
+   "exprs": [
+    {
+     "var": "gastroduodenal_stenting_impossible",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C287": {
+   "text": "отдельные пациенты",
+   "exprs": []
+  },
+  "C288": {
+   "text": "дисфагия",
+   "exprs": [
+    {
+     "var": "dysphagia_any",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C289": {
+   "text": "стеноз на уровне средней или нижней трети желудка",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": "tumor_stenosis"
+    }
+   ]
+  },
+  "C290": {
+   "text": "опухолевый стеноз",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": "tumor_stenosis"
+    }
+   ]
+  },
+  "C291": {
+   "text": "в ближайшее время будет начато эффективное лечение (ХТ, хирургическое лечение)",
+   "exprs": [
+    {
+     "var": "effective_treatment_planned_soon",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C292": {
+   "text": "онкологический пациент",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C293": {
+   "text": "различные виды нарушений питания у пациента",
+   "exprs": [
+    {
+     "var": "nutritional_disorders",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C294": {
+   "text": "опухолевой стеноз",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": "tumor_stenosis"
+    }
+   ]
+  },
+  "C295": {
+   "text": "проведение противоопухолевой лекарственной терапии с эметогенным побочным эффектом",
+   "exprs": [
+    {
+     "var": "emetogenic_antitumor_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C296": {
+   "text": "проведение противоопухолевой лекарственной терапии",
+   "exprs": [
+    {
+     "var": "antitumor_drug_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C297": {
+   "text": "проведение цитотоксической химиотерапии",
+   "exprs": [
+    {
+     "var": "cytotoxic_chemotherapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C298": {
+   "text": "анемия, возникшая как симптом злокачественного новообразования или как нежелательное явление противоопухолевой лекарственной терапии",
+   "exprs": [
+    {
+     "var": "anemia_due_to_cancer_or_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C299": {
+   "text": "при проведении противоопухолевой лекарственной терапии",
+   "exprs": [
+    {
+     "var": "antitumor_drug_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C300": {
+   "text": "при проведении противоопухолевой лекарственной терапии у пациентов с РЖ",
+   "exprs": [
+    {
+     "var": "antitumor_drug_therapy",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C301": {
+   "text": "пациенты с РЖ, получающие противоопухолевую лекарственную терапию",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "receiving_antitumor_drug_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C302": {
+   "text": "пациенты с РЖ",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C303": {
+   "text": "метастатическое поражение костей",
+   "exprs": [
+    {
+     "var": "metastatic_status",
+     "op": "contains",
+     "value": "bone_metastases"
+    }
+   ]
+  },
+  "C304": {
+   "text": "синдром анорексии-кахексии",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": "anorexia_cachexia"
+    }
+   ]
+  },
+  "C305": {
+   "text": "цикловая противоопухолевая лекарственная терапия с включением непрерывных длительных (свыше 6 часов) инфузий противоопухолевых препаратов (фторурацила, доксорубицина и т.д.) или неудовлетворительное состояние периферических вен",
+   "exprs": [
+    {
+     "var": "long_infusion_or_poor_peripheral_veins",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C306": {
+   "text": "длительные (свыше 3 месяцев) курсы терапии",
+   "exprs": [
+    {
+     "var": "therapy_duration_months",
+     "op": ">",
+     "value": 3
+    }
+   ]
+  },
+  "C307": {
+   "text": "при меньших сроках курса терапии",
+   "exprs": [
+    {
+     "var": "therapy_duration_months",
+     "op": "<=",
+     "value": 3
+    }
+   ]
+  },
+  "C308": {
+   "text": "сопутствующий хронический вирусный гепатит",
+   "exprs": [
+    {
+     "var": "chronic_viral_hepatitis",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C309": {
+   "text": "проведение терапии",
+   "exprs": [
+    {
+     "var": "receiving_antitumor_drug_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C310": {
+   "text": "планирование противоопухолевой лекарственной терапии",
+   "exprs": [
+    {
+     "var": "planned_antitumor_drug_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C311": {
+   "text": "пациенты старших возрастных групп",
+   "exprs": [
+    {
+     "var": "elderly_patient",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C312": {
+   "text": "хронический болевой синдром",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": "chronic_pain"
+    }
+   ]
+  },
+  "C313": {
+   "text": "первичный неосложненный нерезектабельный местно-распространенный или диссеминированный/метастатический РЖ",
+   "exprs": [
+    {
+     "var": "primary_uncomplicated_unresectable_or_metastatic_gc",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C314": {
+   "text": "жизнеугрожающие осложнения опухолевого процесса, не купируемые консервативно (перфорация желудка, повторные кровотечения, опухолевые стенозы и т.д.)",
+   "exprs": [
+    {
+     "var": "life_threatening_complication_not_conservatively_controlled",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C315": {
+   "text": "у отдельных пациентов",
+   "exprs": []
+  },
+  "C316": {
+   "text": "исходно диссеминированный или исходно нерезектабельный местно-распространенный процесс",
+   "exprs": [
+    {
+     "var": "initially_disseminated_or_unresectable_locally_advanced",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C317": {
+   "text": "переход процесса в операбельное состояние в результате эффекта лекарственной терапии",
+   "exprs": [
+    {
+     "var": "converted_to_operable_after_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C318": {
+   "text": "возможность выполнения операции R0",
+   "exprs": [
+    {
+     "var": "r0_resection_possible",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C319": {
+   "text": "отсутствие прогрессирования на фоне лекарственной терапии",
+   "exprs": [
+    {
+     "var": "progression_timing",
+     "op": "==",
+     "value": "none"
+    }
+   ]
+  },
+  "C320": {
+   "text": "вне рамок клинических исследований",
+   "exprs": [
+    {
+     "var": "outside_clinical_trial",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C321": {
+   "text": "перстневидно-клеточный РЖ",
+   "exprs": [
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "signet_ring_cell"
+    }
+   ]
+  },
+  "C322": {
+   "text": "первый этап медицинской реабилитации",
+   "exprs": [
+    {
+     "var": "rehabilitation_stage",
+     "op": "==",
+     "value": "first"
+    }
+   ]
+  },
+  "C323": {
+   "text": "обширное вмешательство на органах брюшной полости",
+   "exprs": [
+    {
+     "var": "extensive_abdominal_surgery",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C324": {
+   "text": "наличие хотя бы одного из факторов: непреднамеренное снижение массы тела за последние 2 месяца на 5% и более, за последние 3 месяца на 15% и более, ИМТ менее 18,5-20,5 кг/м2, ухудшение возможности приема пищи за последнюю неделю, поступление менее 60% от энергетических потребностей в течение 1-2 недель",
+   "exprs": [
+    {
+     "var": "nutritional_risk_at_least_one_factor",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C325": {
+   "text": "сумма баллов по шкале NRS-2002 3 и более",
+   "exprs": [
+    {
+     "var": "nrs_2002_score",
+     "op": ">=",
+     "value": 3
+    }
+   ]
+  },
+  "C326": {
+   "text": "назначена нутритивная поддержка",
+   "exprs": [
+    {
+     "var": "nutrition_support_prescribed",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C327": {
+   "text": "сохранение возможности перорального приема пищи",
+   "exprs": [
+    {
+     "var": "nutrition_support_status",
+     "op": "contains",
+     "value": "oral_intake_possible"
+    }
+   ]
+  },
+  "C328": {
+   "text": "неэффективность диетического консультирования",
+   "exprs": [
+    {
+     "var": "dietary_counseling_ineffective",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C329": {
+   "text": "выраженная нутритивная недостаточность: ИМТ <18,5, или потеря массы тела более 5% за месяц, или более 15% за 3 месяца, или потребление менее 25% от должной нутритивной потребности, или дисфагия III степени и выше",
+   "exprs": [
+    {
+     "var": "severe_nutritional_insufficiency_with_dysphagia",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C330": {
+   "text": "выраженная нутритивная недостаточность: ИМТ <18,5, или потеря массы тела более 5% за месяц, или более 15% за 3 месяца, или потребление менее 25% от должной нутритивной потребности",
+   "exprs": [
+    {
+     "var": "severe_nutritional_insufficiency",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C331": {
+   "text": "дисфагия от III степени и выше",
+   "exprs": [
+    {
+     "var": "symptoms",
+     "op": "contains",
+     "value": "dysphagia_iii_or_higher"
+    }
+   ]
+  },
+  "C332": {
+   "text": "предреабилитация",
+   "exprs": [
+    {
+     "var": "rehabilitation_stage",
+     "op": "==",
+     "value": "prehabilitation"
+    }
+   ]
+  },
+  "C333": {
+   "text": "оптимально за 2 месяца до операции",
+   "exprs": [
+    {
+     "var": "prehabilitation_lead_time_months",
+     "op": "==",
+     "value": 2
+    }
+   ]
+  },
+  "C334": {
+   "text": "при планировании и проведении хирургического лечения",
+   "exprs": [
+    {
+     "var": "surgery_timing",
+     "op": "in",
+     "value": [
+      "planned",
+      "performed"
+     ]
+    }
+   ]
+  },
+  "C335": {
+   "text": "ранний послеоперационный период (первый этап реабилитации)",
+   "exprs": [
+    {
+     "var": "rehabilitation_stage",
+     "op": "==",
+     "value": "first"
+    }
+   ]
+  },
+  "C336": {
+   "text": "ранний послеоперационный период",
+   "exprs": [
+    {
+     "var": "early_postoperative_period",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C337": {
+   "text": "невозможность перорального питания",
+   "exprs": [
+    {
+     "var": "oral_feeding_impossible",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C338": {
+   "text": "необходимость искусственного питания",
+   "exprs": [
+    {
+     "var": "nutrition_support_status",
+     "op": "contains",
+     "value": "enteral_nutrition_needed"
+    }
+   ]
+  },
+  "C339": {
+   "text": "второй этап реабилитации",
+   "exprs": [
+    {
+     "var": "rehabilitation_stage",
+     "op": "==",
+     "value": "second"
+    }
+   ]
+  },
+  "C340": {
+   "text": "после проведения радикального хирургического лечения по поводу рака желудка",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "surgery_radicality",
+     "op": "==",
+     "value": "r0"
+    },
+    {
+     "var": "surgery_timing",
+     "op": "==",
+     "value": "performed"
+    }
+   ]
+  },
+  "C341": {
+   "text": "РЖ в ремиссии",
+   "exprs": [
+    {
+     "var": "gastric_cancer_remission",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C342": {
+   "text": "третий этап реабилитации",
+   "exprs": [
+    {
+     "var": "rehabilitation_stage",
+     "op": "==",
+     "value": "third"
+    }
+   ]
+  },
+  "C343": {
+   "text": "хроническое недостаточное потребление пищи",
+   "exprs": [
+    {
+     "var": "chronic_insufficient_food_intake",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C344": {
+   "text": "неконтролируемая мальабсорбция",
+   "exprs": [
+    {
+     "var": "uncontrolled_malabsorption",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C345": {
+   "text": "сохраняющееся неадекватное естественное питание",
+   "exprs": [
+    {
+     "var": "persistent_inadequate_natural_nutrition",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C346": {
+   "text": "второй этап медицинской реабилитации",
+   "exprs": [
+    {
+     "var": "rehabilitation_stage",
+     "op": "==",
+     "value": "second"
+    }
+   ]
+  },
+  "C347": {
+   "text": "при оказании специализированной, в том числе высокотехнологичной, медицинской помощи",
+   "exprs": [
+    {
+     "var": "specialized_high_tech_care",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C348": {
+   "text": "третий этап медицинской реабилитации",
+   "exprs": [
+    {
+     "var": "rehabilitation_stage",
+     "op": "==",
+     "value": "third"
+    }
+   ]
+  },
+  "C349": {
+   "text": "пациент с РЖ получает неоадъювантную и адъювантную химиотерапию",
+   "exprs": [
+    {
+     "var": "neoadjuvant_and_adjuvant_chemotherapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C350": {
+   "text": "симптомы периферической полинейропатии, индуцированной химиотерапией",
+   "exprs": [
+    {
+     "var": "chemotherapy_induced_peripheral_polyneuropathy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C351": {
+   "text": "полинейропатия",
+   "exprs": [
+    {
+     "var": "polyneuropathy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C352": {
+   "text": "периферическая полинейропатия на фоне химиотерапии",
+   "exprs": [
+    {
+     "var": "peripheral_polyneuropathy_during_chemotherapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C353": {
+   "text": "полинейропатия нижних конечностей, ассоциированная с применением препаратов платины",
+   "exprs": [
+    {
+     "var": "platinum_associated_lower_limb_polyneuropathy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C354": {
+   "text": "явления полинейропатии после окончания химиотерапии",
+   "exprs": [
+    {
+     "var": "post_chemotherapy_polyneuropathy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C355": {
+   "text": "при проведении химиотерапии",
+   "exprs": [
+    {
+     "var": "chemotherapy_ongoing",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C356": {
+   "text": "проведены консультации диетолога",
+   "exprs": [
+    {
+     "var": "nutrition_support_status",
+     "op": "contains",
+     "value": "dietitian_consulted"
+    }
+   ]
+  },
+  "C357": {
+   "text": "назначен сипинг",
+   "exprs": [
+    {
+     "var": "nutrition_support_status",
+     "op": "contains",
+     "value": "sip_feed_used"
+    }
+   ]
+  },
+  "C358": {
+   "text": "обычное питание не адекватно",
+   "exprs": [
+    {
+     "var": "usual_nutrition_inadequate",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C359": {
+   "text": "энтеральное питание недостаточно или невозможно",
+   "exprs": [
+    {
+     "var": "enteral_nutrition_insufficient_or_impossible",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C360": {
+   "text": "обычное питание не адекватно, несмотря на консультации диетолога и назначение сипинга",
+   "exprs": [
+    {
+     "var": "usual_nutrition_inadequate_despite_dietitian_and_sip",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C361": {
+   "text": "доказанный дефицит микронутриентов",
+   "exprs": [
+    {
+     "var": "micronutrient_deficiency_confirmed",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C362": {
+   "text": "лица с факторами риска или пациенты после эндоскопического лечения",
+   "exprs": [
+    {
+     "var": "risk_factors_or_post_endoscopic_treatment",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C363": {
+   "text": "наличие инфекции H. Pylori",
+   "exprs": [
+    {
+     "var": "h_pylori_infection",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C364": {
+   "text": "наличие противопоказаний",
+   "exprs": [
+    {
+     "var": "contraindications_present",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C365": {
+   "text": "перенесли эндоскопическую резекцию аденомы или раннего рака желудка",
+   "exprs": [
+    {
+     "var": "prior_endoscopic_resection_adenoma_or_early_cancer",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C366": {
+   "text": "проводится эрадикационная терапия H. pylori",
+   "exprs": [
+    {
+     "var": "h_pylori_eradication_therapy_ongoing",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C367": {
+   "text": "подозрение на функциональную диспепсию, гастрит или дуоденит",
+   "exprs": [
+    {
+     "var": "suspected_functional_dyspepsia_gastritis_duodenitis",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C368": {
+   "text": "взрослые с H. pylori",
+   "exprs": [
+    {
+     "var": "age_years",
+     "op": ">=",
+     "value": 18
+    },
+    {
+     "var": "h_pylori_infection",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C369": {
+   "text": "выявление инфицирования H. pylori",
+   "exprs": [
+    {
+     "var": "h_pylori_infection",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C370": {
+   "text": "кровные родственники 1-2 степени родства",
+   "exprs": [
+    {
+     "var": "blood_relative_1_2_degree",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C371": {
+   "text": "два и более случаев рака желудка у родственников независимо от возраста, из которых по крайней мере 1 являлся диффузным перстневидноклеточным по данным морфологического исследования",
+   "exprs": [
+    {
+     "var": "hereditary_risk_criteria",
+     "op": "contains",
+     "value": "family_history_gastric_cancer"
+    },
+    {
+     "var": "at_least_one_relative_diffuse_signet_ring_gastric_cancer",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C372": {
+   "text": "более 1 случая долькового рака молочной железы в любом возрасте и 1 случай и более долькового рака молочной железы в возрасте моложе 70 лет у разных членов семьи",
+   "exprs": [
+    {
+     "var": "family_history_lobular_breast_cancer_multiple_and_under_70",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C373": {
+   "text": "два и более случаев долькового рака молочной железы у родственников в возрасте моложе 50 лет",
+   "exprs": [
+    {
+     "var": "two_or_more_relatives_lobular_breast_cancer_under_50",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C374": {
+   "text": "выявление диффузного рака желудка в возрасте моложе 50 лет",
+   "exprs": [
+    {
+     "var": "hereditary_risk_criteria",
+     "op": "contains",
+     "value": "early_onset_diffuse_gastric_cancer"
+    }
+   ]
+  },
+  "C375": {
+   "text": "выявление диффузного рака желудка в любом возрасте у лиц этнической принадлежности маори",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "diffuse"
+    },
+    {
+     "var": "hereditary_risk_criteria",
+     "op": "contains",
+     "value": "maori_ethnicity"
+    }
+   ]
+  },
+  "C376": {
+   "text": "выявление диффузного рака желудка в любом возрасте у лиц с наличием у них или их близких родственников 1 степени родства заячьей губы/неба",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "gastric_lesion_type",
+     "op": "contains",
+     "value": "diffuse"
+    },
+    {
+     "var": "hereditary_risk_criteria",
+     "op": "contains",
+     "value": "cleft_lip_palate_family_history"
+    }
+   ]
+  },
+  "C377": {
+   "text": "наличие в анамнезе диффузного рака желудка и долькового рака молочной железы, диагностированных в возрасте моложе 70 лет",
+   "exprs": [
+    {
+     "var": "history_diffuse_gastric_and_lobular_breast_cancer_under_70",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C378": {
+   "text": "двусторонний дольковый рак молочной железы, диагностированный в возрасте до 70 лет",
+   "exprs": [
+    {
+     "var": "hereditary_risk_criteria",
+     "op": "contains",
+     "value": "bilateral_lobular_breast_cancer"
+    }
+   ]
+  },
+  "C379": {
+   "text": "наличие в биоптатах слизистой оболочки стенок желудка перстневидных клеток in situ и/или восходящего (педжетоидного) распространения перстневидных клеток у лиц моложе 50 лет",
+   "exprs": [
+    {
+     "var": "hereditary_risk_criteria",
+     "op": "contains",
+     "value": "signet_ring_cells_in_situ"
+    },
+    {
+     "var": "age_years",
+     "op": "<",
+     "value": 50
+    }
+   ]
+  },
+  "C380": {
+   "text": "наличие одного из вышеперечисленных критериев",
+   "exprs": [
+    {
+     "var": "hereditary_risk_criteria",
+     "op": "contains",
+     "value": [
+      "family_history_gastric_cancer",
+      "family_history_lobular_breast_cancer",
+      "early_onset_diffuse_gastric_cancer",
+      "maori_ethnicity",
+      "cleft_lip_palate_family_history",
+      "signet_ring_cells_in_situ",
+      "bilateral_lobular_breast_cancer",
+      "multiple_cancers",
+      "genetic_testing_criteria_met"
+     ]
+    }
+   ]
+  },
+  "C381": {
+   "text": "подтверждение диагноза рака",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C382": {
+   "text": "наличие 2 и более видов рака",
+   "exprs": [
+    {
+     "var": "hereditary_risk_criteria",
+     "op": "contains",
+     "value": "multiple_cancers"
+    }
+   ]
+  },
+  "C383": {
+   "text": "удовлетворение критериям генетического тестирования",
+   "exprs": [
+    {
+     "var": "hereditary_risk_criteria",
+     "op": "contains",
+     "value": "genetic_testing_criteria_met"
+    }
+   ]
+  },
+  "C384": {
+   "text": "отрицательный результат на вариант CDH1",
+   "exprs": [
+    {
+     "var": "cdh1_status",
+     "op": "==",
+     "value": "negative"
+    }
+   ]
+  },
+  "C385": {
+   "text": "выявлена герминальная мутация в гене CDH1",
+   "exprs": [
+    {
+     "var": "cdh1_status",
+     "op": "==",
+     "value": "positive"
+    }
+   ]
+  },
+  "C386": {
+   "text": "возраст старше 18 лет",
+   "exprs": [
+    {
+     "var": "age_years",
+     "op": ">",
+     "value": 18
+    }
+   ]
+  },
+  "C387": {
+   "text": "женщины-носители мутации гена CDH1",
+   "exprs": [
+    {
+     "var": "sex",
+     "op": "==",
+     "value": "female"
+    },
+    {
+     "var": "cdh1_status",
+     "op": "==",
+     "value": "positive"
+    }
+   ]
+  },
+  "C388": {
+   "text": "после завершения радикального лечения по поводу резектабельного РЖ",
+   "exprs": [
+    {
+     "var": "resectability",
+     "op": "==",
+     "value": "resectable"
+    },
+    {
+     "var": "surgery_timing",
+     "op": "==",
+     "value": "performed"
+    },
+    {
+     "var": "surgery_radicality",
+     "op": "==",
+     "value": "r0"
+    }
+   ]
+  },
+  "C389": {
+   "text": "после завершения лечения",
+   "exprs": [
+    {
+     "var": "treatment_completed",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C390": {
+   "text": "через 5 лет после завершения лечения",
+   "exprs": [
+    {
+     "var": "years_since_treatment_completion",
+     "op": ">=",
+     "value": 5
+    }
+   ]
+  },
+  "C391": {
+   "text": "наличие факторов риска развития прогрессирования болезни и коморбидности",
+   "exprs": [
+    {
+     "var": "risk_factors_for_progression_and_comorbidity",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C392": {
+   "text": "пациенты, перенесшие эндоскопическое, хирургическое или комбинированное лечение, а также лекарственную терапию по поводу метастатического рака желудка или рецидива",
+   "exprs": [
+    {
+     "var": "prior_treatment_for_metastatic_or_recurrent_gastric_cancer",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C393": {
+   "text": "стадия Tis, pT1a",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "ctis",
+      "pt1a"
+     ]
+    }
+   ]
+  },
+  "C394": {
+   "text": "после радикального эндоскопического лечения",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "in",
+     "value": [
+      "emr",
+      "esd"
+     ]
+    },
+    {
+     "var": "endoscopic_resection_radical",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "surgery_timing",
+     "op": "==",
+     "value": "performed"
+    }
+   ]
+  },
+  "C395": {
+   "text": "стадия I (p T1a, T1b, N0)",
+   "exprs": [
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": [
+      "pt1a",
+      "pt1b"
+     ]
+    },
+    {
+     "var": "tnm_categories",
+     "op": "contains",
+     "value": "pn0"
+    }
+   ]
+  },
+  "C396": {
+   "text": "после резекции желудка",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "in",
+     "value": [
+      "distal_subtotal_resection",
+      "proximal_subtotal_resection",
+      "pylorus_preserving_resection"
+     ]
+    },
+    {
+     "var": "surgery_timing",
+     "op": "==",
+     "value": "performed"
+    }
+   ]
+  },
+  "C397": {
+   "text": "после субтотальной резекции желудка или гастрэктомии",
+   "exprs": [
+    {
+     "var": "surgery_type",
+     "op": "in",
+     "value": [
+      "distal_subtotal_resection",
+      "proximal_subtotal_resection",
+      "pylorus_preserving_resection",
+      "gastrectomy"
+     ]
+    },
+    {
+     "var": "surgery_timing",
+     "op": "==",
+     "value": "performed"
+    }
+   ]
+  },
+  "C398": {
+   "text": "стадия p II/III или yp I-III",
+   "exprs": [
+    {
+     "var": "stage_p_ii_iii_or_yp_i_iii",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C399": {
+   "text": "проведение неоадъювантной ± адъювантной терапии",
+   "exprs": [
+    {
+     "var": "neoadjuvant_plus_adjuvant_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C400": {
+   "text": "стадия c IV или рецидив после ранее проведенного хирургического или комбинированного лечения",
+   "exprs": [
+    {
+     "var": "stage_c_iv_or_recurrence_after_surgery",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C401": {
+   "text": "ремиссия после проведения паллиативной лекарственной терапии",
+   "exprs": [
+    {
+     "var": "remission_after_palliative_drug_therapy",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C402": {
+   "text": "подозрение или выявление у пациента онкологического заболевания",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "in",
+     "value": [
+      "suspected",
+      "confirmed"
+     ]
+    }
+   ]
+  },
+  "C403": {
+   "text": "пациент с подозрением или выявленным онкологическим заболеванием",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "in",
+     "value": [
+      "suspected",
+      "confirmed"
+     ]
+    }
+   ]
+  },
+  "C404": {
+   "text": "невозможность взятия в медицинской организации, в составе которой организован центр амбулаторной онкологической помощи (первичный онкологический кабинет), биопсийного (операционного) материала или проведения иных диагностических исследований",
+   "exprs": [
+    {
+     "var": "impossible_biopsy_or_diagnostics_in_primary_cancer_center",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C405": {
+   "text": "невозможность взятия биопсийного и (или) пункционного материала",
+   "exprs": [
+    {
+     "var": "impossible_biopsy_or_aspiration",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C406": {
+   "text": "невозможность установления диагноза, включая распространенность онкологического процесса и стадию заболевания",
+   "exprs": [
+    {
+     "var": "impossible_diagnosis_staging",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C407": {
+   "text": "наличие медицинских показаний для оказания специализированной, в том числе высокотехнологичной, медицинской помощи",
+   "exprs": [
+    {
+     "var": "indications_for_specialized_high_tech_care",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C408": {
+   "text": "сложные клинические случаи для уточнения диагноза при невозможности установления диагноза, включая распространенность онкологического процесса и стадию заболевания",
+   "exprs": [
+    {
+     "var": "complex_case_for_diagnosis_confirmation",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C409": {
+   "text": "выявленное онкологическое заболевание",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C410": {
+   "text": "впервые выявленный случай онкологического заболевания",
+   "exprs": [
+    {
+     "var": "newly_diagnosed_cancer",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C411": {
+   "text": "подтверждение у пациента наличия онкологического заболевания",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C412": {
+   "text": "медицинские показания, предусмотренные положением об организации оказания специализированной, в том числе высокотехнологичной, медицинской помощи",
+   "exprs": []
+  },
+  "C413": {
+   "text": "медицинские показания, предусмотренные порядком направления пациентов в медицинские организации, подведомственные федеральным органам исполнительной власти, для оказания специализированной (за исключением высокотехнологичной) медицинской помощи",
+   "exprs": []
+  },
+  "C414": {
+   "text": "участие нескольких федеральных медицинских организаций в реализации Программы",
+   "exprs": []
+  },
+  "C415": {
+   "text": "ожидание оказания специализированной (за исключением высокотехнологичной) медицинской помощи",
+   "exprs": []
+  },
+  "C416": {
+   "text": "онкологическое заболевание и медицинские показания для проведения медицинской реабилитации",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "indications_for_medical_rehabilitation",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C417": {
+   "text": "онкологическое заболевание и медицинские показания к санаторно-курортному лечению",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    },
+    {
+     "var": "indications_for_spa_treatment",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C418": {
+   "text": "консультация в центре амбулаторной онкологической помощи либо в первичном онкологическом кабинете, поликлиническом отделении онкологического диспансера (онкологической больницы)",
+   "exprs": [
+    {
+     "var": "consultation_in_primary_cancer_center",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C419": {
+   "text": "патологоанатомические исследования, необходимые для гистологической верификации злокачественных новообразований",
+   "exprs": [
+    {
+     "var": "histological_verification_performed",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C420": {
+   "text": "подозрение на онкологическое заболевание",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "suspected"
+    }
+   ]
+  },
+  "C421": {
+   "text": "онкологическое заболевание",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "==",
+     "value": "confirmed"
+    }
+   ]
+  },
+  "C422": {
+   "text": "подозрение и (или) выявление онкологического заболевания в ходе оказания скорой медицинской помощи",
+   "exprs": [
+    {
+     "var": "gastric_cancer_status",
+     "op": "in",
+     "value": [
+      "suspected",
+      "confirmed"
+     ]
+    }
+   ]
+  },
+  "C423": {
+   "text": "наличие осложнений онкологического заболевания, требующих оказания специализированной медицинской помощи в экстренной и неотложной форме",
+   "exprs": [
+    {
+     "var": "oncological_complication_requiring_emergency_care",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C424": {
+   "text": "наличие осложнений лечения онкологического заболевания (хирургическое вмешательство, ЛТ, лекарственная терапия и т.д.), требующих оказания специализированной медицинской помощи в экстренной и неотложной форме",
+   "exprs": [
+    {
+     "var": "treatment_complication_requiring_emergency_care",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C425": {
+   "text": "необходимость выполнения сложных интервенционных диагностических медицинских вмешательств, а также проведение эндоскопических исследований при невозможности выполнить их амбулаторно",
+   "exprs": [
+    {
+     "var": "complex_interventional_or_endoscopic_diagnostics_required_inpatient",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C426": {
+   "text": "наличие показаний к специализированному противоопухолевому лечению (хирургическое вмешательство, ЛТ, в том числе контактная, ДЛТ и другие виды ЛТ, лекарственная терапия и др.), требующему наблюдения в условиях круглосуточного или дневного стационара",
+   "exprs": [
+    {
+     "var": "specialized_antitumor_treatment_indication_inpatient",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C427": {
+   "text": "завершение курса лечения или одного из этапов оказания специализированной, в том числе высокотехнологичной, медицинской помощи в условиях круглосуточного или дневного стационара при отсутствии осложнений лечения, требующих медикаментозной коррекции и/или медицинских вмешательств в стационарных условиях",
+   "exprs": [
+    {
+     "var": "treatment_course_or_stage_completed",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "no_complications_requiring_inpatient_care",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C428": {
+   "text": "отказ пациента или его законного представителя от специализированной, в том числе высокотехнологичной, медицинской помощи в условиях круглосуточного или дневного стационара, установленной консилиумом медицинской организации, оказывающей онкологическую помощь",
+   "exprs": [
+    {
+     "var": "patient_refused_specialized_care",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C429": {
+   "text": "несоблюдение пациентом предписаний или правил внутреннего распорядка лечебно-профилактического учреждения, если это не угрожает жизни пациента и здоровью окружающих",
+   "exprs": [
+    {
+     "var": "patient_noncompliance_not_life_threatening",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C430": {
+   "text": "необходимость перевода пациента в другую медицинскую организацию по соответствующему профилю оказания медицинской помощи",
+   "exprs": [
+    {
+     "var": "transfer_to_other_medical_organization_needed",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C431": {
+   "text": "планируется перевод пациента в профильную медицинскую организацию",
+   "exprs": [
+    {
+     "var": "planned_transfer_to_profile_medical_organization",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C432": {
+   "text": "наличие MSI/dMMR в опухоли",
+   "exprs": [
+    {
+     "var": "msi_status",
+     "op": "==",
+     "value": "msi_dmmr"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,2084 @@
+{
+ "atoms": 180,
+ "variables": 81,
+ "unmapped": [],
+ "invalid_exprs": [],
+ "atom_table": {
+  "C001": {
+   "text": "жалоба на головную боль",
+   "exprs": [
+    {
+     "var": "headache_complaint",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C002": {
+   "text": "головная или лицевая боль, в том числе формы мигрени",
+   "exprs": [
+    {
+     "var": "head_or_facial_pain",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C003": {
+   "text": "осложнения мигрени или эпизодические синдромы, которые могут сочетаться с мигренью",
+   "exprs": [
+    {
+     "var": "migraine_complications_or_episodic_syndromes",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C004": {
+   "text": "по меньшей мере 5 приступов, отвечающих критериям B-D",
+   "exprs": [
+    {
+     "var": "migraine_attacks_count",
+     "op": ">=",
+     "value": 5
+    }
+   ]
+  },
+  "C005": {
+   "text": "продолжительность приступов 4 - 72 часа (без лечения или при отсутствии эффекта от лечения)",
+   "exprs": [
+    {
+     "var": "attack_duration_hours",
+     "op": ">=",
+     "value": 4
+    },
+    {
+     "var": "attack_duration_hours",
+     "op": "<=",
+     "value": 72
+    }
+   ]
+  },
+  "C006": {
+   "text": "ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
+   "exprs": [
+    {
+     "var": "headache_characteristics_at_least_2",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C007": {
+   "text": "ГБ сопровождается как минимум одним из следующих симптомов: тошнота и/или рвота; фотофобия и фонофобия",
+   "exprs": [
+    {
+     "var": "associated_symptoms_criterion_met",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C008": {
+   "text": "ГБ не соответствует в большей степени другому диагнозу из МКГБ-3",
+   "exprs": [
+    {
+     "var": "no_better_alternative_diagnosis",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C009": {
+   "text": "выявление мигренозной ауры",
+   "exprs": [
+    {
+     "var": "migraine_aura_present",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C010": {
+   "text": "по меньшей мере 2 приступа, отвечающих критериям В и С",
+   "exprs": [
+    {
+     "var": "aura_attack_count",
+     "op": ">=",
+     "value": 2
+    }
+   ]
+  },
+  "C011": {
+   "text": "один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные)",
+   "exprs": [
+    {
+     "var": "aura_characteristics",
+     "op": "contains",
+     "value": [
+      "visual",
+      "sensory",
+      "speech_language",
+      "motor",
+      "brainstem",
+      "retinal"
+     ]
+    },
+    {
+     "var": "aura_characteristics",
+     "op": "contains",
+     "value": "fully_reversible"
+    }
+   ]
+  },
+  "C012": {
+   "text": "по меньшей мере три из шести характеристик ауры",
+   "exprs": [
+    {
+     "var": "aura_characteristics_count",
+     "op": ">=",
+     "value": 3
+    }
+   ]
+  },
+  "C013": {
+   "text": "частые приступы мигрени (15 и более дней с ГБ в месяц)",
+   "exprs": [
+    {
+     "var": "headache_days_per_month",
+     "op": ">=",
+     "value": 15
+    }
+   ]
+  },
+  "C014": {
+   "text": "ГБ (мигренеподобная ГБ и/или ГБ по типу головной боли напряжения) ≥ 15 дней в месяц на протяжении ≥ 3 месяцев",
+   "exprs": [
+    {
+     "var": "headache_days_per_month",
+     "op": ">=",
+     "value": 15
+    },
+    {
+     "var": "headache_days_duration_months",
+     "op": ">=",
+     "value": 3
+    }
+   ]
+  },
+  "C015": {
+   "text": "в анамнезе не менее 5 приступов, удовлетворяющих критериям B - D 1.1 М без ауры и/или критериям B - С 1.2 М с аурой",
+   "exprs": [
+    {
+     "var": "migraine_attacks_count",
+     "op": ">=",
+     "value": 5
+    }
+   ]
+  },
+  "C016": {
+   "text": "ГБ ≥ 8 дней в месяц в течение 3 месяцев, соответствующая любому из критериев: М без ауры; М с аурой; по мнению пациента имелся приступ М, купированный или облегчаемый приёмом триптанов или препаратов, содержащих эрготамин",
+   "exprs": [
+    {
+     "var": "headache_days_per_month",
+     "op": ">=",
+     "value": 8
+    },
+    {
+     "var": "headache_days_duration_months",
+     "op": ">=",
+     "value": 3
+    },
+    {
+     "var": "migraine_diagnosis",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C017": {
+   "text": "ГБ, возникающая > 15 дней в месяц у пациента, исходно имеющего первичную ГБ",
+   "exprs": [
+    {
+     "var": "headache_days_per_month",
+     "op": ">",
+     "value": 15
+    },
+    {
+     "var": "primary_headache",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C018": {
+   "text": "регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+   "exprs": [
+    {
+     "var": "medication_overuse",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "medication_overuse_duration_months",
+     "op": ">",
+     "value": 3
+    }
+   ]
+  },
+  "C019": {
+   "text": "частая эпизодическая мигрень (более 10 дней с ГБ в месяц) или хроническая мигрень (15 и более дней с ГБ в месяц)",
+   "exprs": [
+    {
+     "var": "headache_days_per_month",
+     "op": ">",
+     "value": 10
+    },
+    {
+     "var": "migraine_diagnosis",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C020": {
+   "text": "диагностика ЛИГБ, требуется уточнение числа, кратности приема и типа обезболивающих препаратов",
+   "exprs": [
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C021": {
+   "text": "диагностика ЛИГБ",
+   "exprs": [
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C022": {
+   "text": "хроническая мигрень с клиническими признаками ЛИГБ",
+   "exprs": [
+    {
+     "var": "chronic_migraine",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C023": {
+   "text": "регулярный прием препаратов, содержащих эрготамин, ≥ 10 дней в месяц на протяжении 3 и более месяцев",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "ergotamine_10d"
+    }
+   ]
+  },
+  "C024": {
+   "text": "прием одного или более триптанов ≥ 10 дней в месяц на протяжении 3 и более месяцев",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "triptan_10d"
+    }
+   ]
+  },
+  "C025": {
+   "text": "прием парацетамола ≥ 15 дней в месяц на протяжении 3 и более месяцев",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "paracetamol_15d"
+    }
+   ]
+  },
+  "C026": {
+   "text": "прием одного или нескольких НПВП ≥ 15 дней в месяц на протяжении 3 и более месяцев",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "nsaid_15d"
+    }
+   ]
+  },
+  "C027": {
+   "text": "прием ацетилсалициловой кислоты ≥ 15 дней в месяц на протяжении 3 и более месяцев",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "aspirin_15d"
+    }
+   ]
+  },
+  "C028": {
+   "text": "прием одного или более анальгетиков и антипиретиков ≥ 15 дней в месяц на протяжении 3 и более месяцев",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "analgesic_antipyretic_15d"
+    }
+   ]
+  },
+  "C029": {
+   "text": "прием одного или более опиоидов ≥ 10 дней в месяц на протяжении 3 и более месяцев",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "opioid_10d"
+    }
+   ]
+  },
+  "C030": {
+   "text": "прием одного или более анальгетиков, содержащих компоненты из разных классов, ≥ 10 дней в месяц на протяжении 3 и более месяцев",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "combination_analgesic_10d"
+    }
+   ]
+  },
+  "C031": {
+   "text": "прием любых комбинаций эрготамина, триптанов, анальгетиков и НПВП ≥ 10 дней в месяц без четкого злоупотребления отдельным средством или классом",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "mixed_combination_10d"
+    }
+   ]
+  },
+  "C032": {
+   "text": "прием любых комбинаций эрготамина, триптанов, анальгетиков и НПВП ≥ 10 дней в месяц при невозможности точно установить средство, количество и кратность приема",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "mixed_combination_10d"
+    }
+   ]
+  },
+  "C033": {
+   "text": "прием ≥ 10 дней в месяц любых других лекарственных средств, не обозначенных выше",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "other_10d"
+    }
+   ]
+  },
+  "C034": {
+   "text": "повторяющиеся приступы односторонней пульсирующей ГБ в лобно-височной или теменной области",
+   "exprs": [
+    {
+     "var": "headache_characteristics",
+     "op": "contains",
+     "value": "unilateral"
+    },
+    {
+     "var": "headache_characteristics",
+     "op": "contains",
+     "value": "pulsating"
+    }
+   ]
+  },
+  "C035": {
+   "text": "средняя или выраженная интенсивность (более 7 баллов по ВАШ)",
+   "exprs": [
+    {
+     "var": "pain_vas_score",
+     "op": ">",
+     "value": 7
+    }
+   ]
+  },
+  "C036": {
+   "text": "продолжительность 4 – 72 часа",
+   "exprs": [
+    {
+     "var": "attack_duration_hours",
+     "op": ">=",
+     "value": 4
+    },
+    {
+     "var": "attack_duration_hours",
+     "op": "<=",
+     "value": 72
+    }
+   ]
+  },
+  "C037": {
+   "text": "ухудшение от обычной физической активности",
+   "exprs": [
+    {
+     "var": "headache_characteristics",
+     "op": "contains",
+     "value": "activity_aggravation"
+    }
+   ]
+  },
+  "C038": {
+   "text": "сопровождение тошнотой и/или рвотой",
+   "exprs": [
+    {
+     "var": "associated_symptoms",
+     "op": "contains",
+     "value": [
+      "nausea",
+      "vomiting"
+     ]
+    }
+   ]
+  },
+  "C039": {
+   "text": "повышенная чувствительность к свету и звукам",
+   "exprs": [
+    {
+     "var": "associated_symptoms",
+     "op": "contains",
+     "value": "photophobia"
+    },
+    {
+     "var": "associated_symptoms",
+     "op": "contains",
+     "value": "phonophobia"
+    }
+   ]
+  },
+  "C040": {
+   "text": "зрительные, чувствительные, речевые, реже двигательные нарушения",
+   "exprs": [
+    {
+     "var": "aura_characteristics",
+     "op": "contains",
+     "value": [
+      "visual",
+      "sensory",
+      "speech_language",
+      "motor"
+     ]
+    }
+   ]
+  },
+  "C041": {
+   "text": "постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ",
+   "exprs": [
+    {
+     "var": "aura_characteristics",
+     "op": "contains",
+     "value": "gradual_5_20_min"
+    }
+   ]
+  },
+  "C042": {
+   "text": "длительность обычно не более 60 минут (двигательные нарушения до 72 часов)",
+   "exprs": [
+    {
+     "var": "aura_characteristics",
+     "op": "contains",
+     "value": "duration_le_60_min"
+    }
+   ]
+  },
+  "C043": {
+   "text": "далее полностью исчезают",
+   "exprs": [
+    {
+     "var": "aura_characteristics",
+     "op": "contains",
+     "value": "fully_reversible"
+    }
+   ]
+  },
+  "C044": {
+   "text": "приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+   "exprs": [
+    {
+     "var": "migraine_triggers",
+     "op": "contains",
+     "value": [
+      "stress",
+      "relaxation_after_stress",
+      "sleep_deficit",
+      "sleep_excess",
+      "weather_change",
+      "menstruation",
+      "hunger",
+      "stuffiness",
+      "bright_flickering_light",
+      "noise",
+      "physical_exertion",
+      "alcohol",
+      "caffeine"
+     ]
+    }
+   ]
+  },
+  "C045": {
+   "text": "возникновение первых приступов в молодом возрасте, до 20 лет",
+   "exprs": [
+    {
+     "var": "onset_before_20",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C046": {
+   "text": "наличие аналогичных ГБ у родственников (наследственный анамнез)",
+   "exprs": [
+    {
+     "var": "family_history_migraine",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C047": {
+   "text": "беременность или менопауза",
+   "exprs": [
+    {
+     "var": "reproductive_factors",
+     "op": "contains",
+     "value": [
+      "pregnancy",
+      "menopause"
+     ]
+    }
+   ]
+  },
+  "C048": {
+   "text": "эмоциональный стресс, депрессия и/или тревога",
+   "exprs": [
+    {
+     "var": "emotional_stress_depression_anxiety",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C049": {
+   "text": "избыточный приём лекарственных препаратов с обезболивающим действием",
+   "exprs": [
+    {
+     "var": "medication_overuse",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C050": {
+   "text": "применение гормональных пероральных контрацептивов",
+   "exprs": [
+    {
+     "var": "reproductive_factors",
+     "op": "contains",
+     "value": "oral_contraceptives"
+    }
+   ]
+  },
+  "C051": {
+   "text": "период преклимакса у женщин",
+   "exprs": [
+    {
+     "var": "reproductive_factors",
+     "op": "contains",
+     "value": "premenopause"
+    }
+   ]
+  },
+  "C052": {
+   "text": "любая форма мигрени",
+   "exprs": [
+    {
+     "var": "migraine_diagnosis",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C053": {
+   "text": "выявлена органическая симптоматика в неврологическом статусе (менингеальные, общемозговые и/или очаговые неврологические знаки)",
+   "exprs": [
+    {
+     "var": "neurological_organic_signs",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C054": {
+   "text": "типичная клиническая картина мигрени",
+   "exprs": [
+    {
+     "var": "atypical_migraine_course",
+     "op": "is_false",
+     "value": null
+    }
+   ]
+  },
+  "C055": {
+   "text": "нормальные данные неврологического осмотра",
+   "exprs": [
+    {
+     "var": "neurological_exam_normal",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C056": {
+   "text": "атипичная клиническая картина мигрени",
+   "exprs": [
+    {
+     "var": "atypical_migraine_course",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C057": {
+   "text": "наличие хотя бы одного настораживающего симптома, указывающего на другое заболевание, которое может быть причиной головной боли и/или осложнений мигрени (симптомы опасности)",
+   "exprs": [
+    {
+     "var": "red_flags_present",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C058": {
+   "text": "нормальные данные неврологического осмотра пациента",
+   "exprs": [
+    {
+     "var": "neurological_exam_normal",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C059": {
+   "text": "редкие формы мигрени с аурой или осложнения мигрени",
+   "exprs": [
+    {
+     "var": "migraine_complications_or_episodic_syndromes",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C060": {
+   "text": "отсутствие технической возможности или наличие медицинских противопоказаний для проведения МРТ",
+   "exprs": [
+    {
+     "var": "mri_contraindicated_or_unavailable",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C061": {
+   "text": "нетипичное течение мигрени или наличие хотя бы одного настораживающего симптома, указывающего на наличие другого заболевания, которое может быть причиной головной боли",
+   "exprs": [
+    {
+     "var": "atypical_migraine_or_red_flags",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C062": {
+   "text": "при необходимости консультации смежного специалиста",
+   "exprs": [
+    {
+     "var": "other_specialist_consultation_needed",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C063": {
+   "text": "подозрение на мигрень",
+   "exprs": [
+    {
+     "var": "suspected_migraine",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C064": {
+   "text": "при проведении дифференциального диагноза",
+   "exprs": [
+    {
+     "var": "differential_diagnosis",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C065": {
+   "text": "у пациента мигрень сочетается с другими цефалгиями",
+   "exprs": [
+    {
+     "var": "other_cephalalgia_present",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C066": {
+   "text": "мигрень без ауры",
+   "exprs": [
+    {
+     "var": "migraine_subtypes",
+     "op": "contains",
+     "value": "without_aura"
+    }
+   ]
+  },
+  "C067": {
+   "text": "мигрень с аурой (МА)",
+   "exprs": [
+    {
+     "var": "migraine_subtypes",
+     "op": "contains",
+     "value": "with_aura"
+    }
+   ]
+  },
+  "C068": {
+   "text": "схожесть клинической картины с ТИА",
+   "exprs": [
+    {
+     "var": "tia_like_clinical_picture",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C069": {
+   "text": "хроническая мигрень (ХМ)",
+   "exprs": [
+    {
+     "var": "chronic_migraine",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C070": {
+   "text": "дифференциальная диагностика ХМ и ХГБН",
+   "exprs": [
+    {
+     "var": "differential_diagnosis_chronic_migraine_ctth",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C071": {
+   "text": "наличие лекарственного абузуса",
+   "exprs": [
+    {
+     "var": "medication_overuse",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C072": {
+   "text": "первичный прием (осмотр, консультация) врача-невролога",
+   "exprs": [
+    {
+     "var": "visit_type",
+     "op": "==",
+     "value": "primary"
+    }
+   ]
+  },
+  "C073": {
+   "text": "повторный прием (осмотр, консультация) врача-невролога",
+   "exprs": [
+    {
+     "var": "visit_type",
+     "op": "==",
+     "value": "repeat"
+    }
+   ]
+  },
+  "C074": {
+   "text": "подозрение на симптоматический характер М",
+   "exprs": [
+    {
+     "var": "suspected_symptomatic_migraine",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C075": {
+   "text": "злоупотребление лекарственными препаратами с обезболивающим действием",
+   "exprs": [
+    {
+     "var": "medication_overuse",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C076": {
+   "text": "приступ мигрени",
+   "exprs": [
+    {
+     "var": "migraine_attack_present",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C077": {
+   "text": "острый приступ мигрени",
+   "exprs": [
+    {
+     "var": "migraine_attack_present",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C078": {
+   "text": "приступ мигрени лёгкой или средней тяжести",
+   "exprs": [
+    {
+     "var": "migraine_attack_present",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "attack_severity",
+     "op": "in",
+     "value": [
+      "mild",
+      "moderate"
+     ]
+    }
+   ]
+  },
+  "C079": {
+   "text": "приступ мигрени лёгкой и средней тяжести",
+   "exprs": [
+    {
+     "var": "migraine_attack_present",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "attack_severity",
+     "op": "in",
+     "value": [
+      "mild",
+      "moderate"
+     ]
+    }
+   ]
+  },
+  "C080": {
+   "text": "тошнота и/или рвота",
+   "exprs": [
+    {
+     "var": "associated_symptoms",
+     "op": "contains",
+     "value": [
+      "nausea",
+      "vomiting"
+     ]
+    }
+   ]
+  },
+  "C081": {
+   "text": "тошнота",
+   "exprs": [
+    {
+     "var": "associated_symptoms",
+     "op": "contains",
+     "value": "nausea"
+    }
+   ]
+  },
+  "C082": {
+   "text": "тяжёлый приступ мигрени",
+   "exprs": [
+    {
+     "var": "migraine_attack_present",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "attack_severity",
+     "op": "==",
+     "value": "severe"
+    }
+   ]
+  },
+  "C083": {
+   "text": "неэффективность других анальгетиков, антипиретиков и НПВП",
+   "exprs": [
+    {
+     "var": "acute_treatment_history",
+     "op": "contains",
+     "value": "other_analgesics_ineffective"
+    }
+   ]
+  },
+  "C084": {
+   "text": "ишемическая болезнь сердца",
+   "exprs": [
+    {
+     "var": "cardiovascular_comorbidities",
+     "op": "contains",
+     "value": "ischemic_heart_disease"
+    }
+   ]
+  },
+  "C085": {
+   "text": "окклюзионные заболевания периферических сосудов",
+   "exprs": [
+    {
+     "var": "cardiovascular_comorbidities",
+     "op": "contains",
+     "value": "peripheral_arterial_occlusive_disease"
+    }
+   ]
+  },
+  "C086": {
+   "text": "неконтролируемая артериальная гипертензия",
+   "exprs": [
+    {
+     "var": "cardiovascular_comorbidities",
+     "op": "contains",
+     "value": "uncontrolled_arterial_hypertension"
+    }
+   ]
+  },
+  "C087": {
+   "text": "мигрень со стволовой аурой",
+   "exprs": [
+    {
+     "var": "migraine_subtypes",
+     "op": "contains",
+     "value": "brainstem_aura"
+    }
+   ]
+  },
+  "C088": {
+   "text": "приступ мигрени средней тяжести",
+   "exprs": [
+    {
+     "var": "migraine_attack_present",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "attack_severity",
+     "op": "==",
+     "value": "moderate"
+    }
+   ]
+  },
+  "C089": {
+   "text": "мигрень с аурой, фаза ауры",
+   "exprs": [
+    {
+     "var": "migraine_subtypes",
+     "op": "contains",
+     "value": "with_aura"
+    },
+    {
+     "var": "aura_phase",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C090": {
+   "text": "мигрень с аурой, головная боль возникает одновременно с аурой или в конце ауры",
+   "exprs": [
+    {
+     "var": "migraine_subtypes",
+     "op": "contains",
+     "value": "with_aura"
+    },
+    {
+     "var": "headache_with_aura_timing",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C091": {
+   "text": "использование триптанов более 10 дней в месяц",
+   "exprs": [
+    {
+     "var": "overuse_criteria_met",
+     "op": "contains",
+     "value": "triptan_10d"
+    }
+   ]
+  },
+  "C092": {
+   "text": "сохранение приступа после приёма первой дозы триптана",
+   "exprs": [
+    {
+     "var": "triptan_use_issues",
+     "op": "contains",
+     "value": "persists_after_first_dose"
+    }
+   ]
+  },
+  "C093": {
+   "text": "применение более 2 доз триптана в сутки",
+   "exprs": [
+    {
+     "var": "triptan_use_issues",
+     "op": "contains",
+     "value": "more_than_2_doses_per_day"
+    }
+   ]
+  },
+  "C094": {
+   "text": "неэффективность одного селективного агониста серотониновых 5HT1-рецепторов",
+   "exprs": [
+    {
+     "var": "acute_treatment_history",
+     "op": "contains",
+     "value": "triptan_ineffective"
+    }
+   ]
+  },
+  "C095": {
+   "text": "плохая переносимость одного триптана",
+   "exprs": [
+    {
+     "var": "acute_treatment_history",
+     "op": "contains",
+     "value": "triptan_intolerance"
+    }
+   ]
+  },
+  "C096": {
+   "text": "возможный риск сердечно-сосудистых заболеваний",
+   "exprs": [
+    {
+     "var": "cardiovascular_comorbidities",
+     "op": "contains",
+     "value": "cardiovascular_risk"
+    }
+   ]
+  },
+  "C097": {
+   "text": "необходимость быстрого эффекта препарата или выраженная тошнота и рвота",
+   "exprs": [
+    {
+     "var": "acute_treatment_need",
+     "op": "contains",
+     "value": [
+      "rapid_effect",
+      "severe_nausea_vomiting"
+     ]
+    }
+   ]
+  },
+  "C098": {
+   "text": "выраженная тошнота и рвота",
+   "exprs": [
+    {
+     "var": "acute_treatment_need",
+     "op": "contains",
+     "value": "severe_nausea_vomiting"
+    }
+   ]
+  },
+  "C099": {
+   "text": "мигренозный статус",
+   "exprs": [
+    {
+     "var": "migraine_status",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C100": {
+   "text": "ранее не принимал триптаны для купирования приступа мигрени",
+   "exprs": [
+    {
+     "var": "acute_treatment_history",
+     "op": "contains",
+     "value": "triptan_naive"
+    }
+   ]
+  },
+  "C101": {
+   "text": "статус мигренозной ауры у пациентов с мигренью с аурой",
+   "exprs": [
+    {
+     "var": "migraine_aura_status",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "migraine_subtypes",
+     "op": "contains",
+     "value": "with_aura"
+    }
+   ]
+  },
+  "C102": {
+   "text": "женщины детородного возраста",
+   "exprs": [
+    {
+     "var": "reproductive_factors",
+     "op": "contains",
+     "value": "childbearing_age"
+    }
+   ]
+  },
+  "C103": {
+   "text": "условия стационара",
+   "exprs": [
+    {
+     "var": "care_setting",
+     "op": "==",
+     "value": "inpatient"
+    }
+   ]
+  },
+  "C104": {
+   "text": "у женщин детородного возраста",
+   "exprs": [
+    {
+     "var": "reproductive_factors",
+     "op": "contains",
+     "value": "childbearing_age"
+    }
+   ]
+  },
+  "C105": {
+   "text": "мигренозный статус, лечение в условиях стационара",
+   "exprs": [
+    {
+     "var": "migraine_status",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "care_setting",
+     "op": "==",
+     "value": "inpatient"
+    }
+   ]
+  },
+  "C106": {
+   "text": "госпитализация пациента с мигренозным статусом",
+   "exprs": [
+    {
+     "var": "migraine_status",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "care_setting",
+     "op": "==",
+     "value": "inpatient"
+    }
+   ]
+  },
+  "C107": {
+   "text": "мигренозный статус (МС)",
+   "exprs": [
+    {
+     "var": "migraine_status",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C108": {
+   "text": "назначение антипсихотических средств",
+   "exprs": [
+    {
+     "var": "medication_context",
+     "op": "contains",
+     "value": "antipsychotic_use"
+    }
+   ]
+  },
+  "C109": {
+   "text": "удлиненный интервал QT",
+   "exprs": [
+    {
+     "var": "cardiovascular_comorbidities",
+     "op": "contains",
+     "value": "prolonged_qt"
+    }
+   ]
+  },
+  "C110": {
+   "text": "повторная рвота и дегидратация при МС",
+   "exprs": [
+    {
+     "var": "repeated_vomiting_dehydration",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "migraine_status",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C111": {
+   "text": "мигренозный статус с дискомфортом при воздействии света и звуков",
+   "exprs": [
+    {
+     "var": "migraine_status",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "associated_symptoms",
+     "op": "contains",
+     "value": "photophobia"
+    },
+    {
+     "var": "associated_symptoms",
+     "op": "contains",
+     "value": "phonophobia"
+    }
+   ]
+  },
+  "C112": {
+   "text": "3 и более тяжёлых дезадаптирующих приступа ГБ в месяц при адекватном купировании приступов М или ≥ 8 дней с ГБ в месяц, или пролонгированная аура даже при небольшой частоте приступов",
+   "exprs": [
+    {
+     "var": "prophylaxis_criteria_met",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C113": {
+   "text": "неэффективность или плохая переносимость препаратов для купирования приступов М",
+   "exprs": [
+    {
+     "var": "acute_treatment_history",
+     "op": "contains",
+     "value": [
+      "other_analgesics_ineffective",
+      "triptan_ineffective",
+      "triptan_intolerance"
+     ]
+    }
+   ]
+  },
+  "C114": {
+   "text": "хроническая мигрень",
+   "exprs": [
+    {
+     "var": "chronic_migraine",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C115": {
+   "text": "лекарственный абузус, ЛИГБ",
+   "exprs": [
+    {
+     "var": "medication_overuse",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C116": {
+   "text": "подтипы М, представляющие риск в отношении повреждения мозга (инсульта): мигренозный инфаркт или мигренозный статус в анамнезе, М со стволовой аурой, гемиплегическая М",
+   "exprs": [
+    {
+     "var": "high_risk_migraine_subtype",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C117": {
+   "text": "тяжелые коморбидные нарушения (в первую очередь, психические – депрессия, тревога, фобии, диссомния)",
+   "exprs": [
+    {
+     "var": "mental_comorbidities",
+     "op": "contains",
+     "value": [
+      "depression",
+      "anxiety",
+      "phobia",
+      "dyssomnia"
+     ]
+    }
+   ]
+  },
+  "C118": {
+   "text": "пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "patient_prefers"
+    }
+   ]
+  },
+  "C119": {
+   "text": "отсутствие эффекта профилактической терапии в течение 3 месяцев",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "ineffective_3_months"
+    }
+   ]
+  },
+  "C120": {
+   "text": "проводится профилактическая терапия ботулиническим токсином типа А",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "botulinum_toxin"
+    }
+   ]
+  },
+  "C121": {
+   "text": "достигнут эффект профилактической терапии",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "effect_achieved"
+    }
+   ]
+  },
+  "C122": {
+   "text": "достигнут эффект профилактической терапии и выполнено продолжительное использование препарата",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "effect_and_long_use"
+    }
+   ]
+  },
+  "C123": {
+   "text": "недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза)",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "insufficient_due_wrong_drug_or_dose"
+    }
+   ]
+  },
+  "C124": {
+   "text": "эпизодическая мигрень",
+   "exprs": [
+    {
+     "var": "episodic_migraine",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C125": {
+   "text": "4 и более дней с мигренью в месяц",
+   "exprs": [
+    {
+     "var": "headache_days_per_month",
+     "op": ">=",
+     "value": 4
+    }
+   ]
+  },
+  "C126": {
+   "text": "частые или дезадаптирующие приступы мигрени (профилактическая терапия)",
+   "exprs": [
+    {
+     "var": "frequent_or_disabling_attacks",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C127": {
+   "text": "артериальная гипотензия",
+   "exprs": [
+    {
+     "var": "cardiovascular_comorbidities",
+     "op": "contains",
+     "value": "arterial_hypotension"
+    }
+   ]
+  },
+  "C128": {
+   "text": "частые или дезадаптирующие приступы мигрени",
+   "exprs": [
+    {
+     "var": "frequent_or_disabling_attacks",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C129": {
+   "text": "профилактическая терапия ботулиническим токсином типа А при хронической мигрени",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "botulinum_toxin"
+    },
+    {
+     "var": "chronic_migraine",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C130": {
+   "text": "хроническая мигрень, сочетающаяся с лекарственно-индуцированной головной болью",
+   "exprs": [
+    {
+     "var": "chronic_migraine",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C131": {
+   "text": "число дней с головной болью 4 и более в месяц",
+   "exprs": [
+    {
+     "var": "headache_days_per_month",
+     "op": ">=",
+     "value": 4
+    }
+   ]
+  },
+  "C132": {
+   "text": "проведение профилактической терапии фреманезумабом или эренумабом",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "cgrp_mab"
+    }
+   ]
+  },
+  "C133": {
+   "text": "профилактика мигрени, средство первого выбора",
+   "exprs": [
+    {
+     "var": "prophylaxis_line",
+     "op": "==",
+     "value": "first_choice"
+    }
+   ]
+  },
+  "C134": {
+   "text": "профилактика мигрени, средство второго выбора",
+   "exprs": [
+    {
+     "var": "prophylaxis_line",
+     "op": "==",
+     "value": "second_choice"
+    }
+   ]
+  },
+  "C135": {
+   "text": "профилактика мигрени",
+   "exprs": [
+    {
+     "var": "prophylaxis_therapy_indicated",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C136": {
+   "text": "коморбидные нарушения (депрессия, тревожные расстройства, диссомния)",
+   "exprs": [
+    {
+     "var": "mental_comorbidities",
+     "op": "contains",
+     "value": [
+      "depression",
+      "anxiety",
+      "dyssomnia"
+     ]
+    }
+   ]
+  },
+  "C137": {
+   "text": "женщины с детородным потенциалом",
+   "exprs": [
+    {
+     "var": "reproductive_factors",
+     "op": "contains",
+     "value": "childbearing_age"
+    }
+   ]
+  },
+  "C138": {
+   "text": "4 и более дней с М в месяц",
+   "exprs": [
+    {
+     "var": "headache_days_per_month",
+     "op": ">=",
+     "value": 4
+    }
+   ]
+  },
+  "C139": {
+   "text": "частая эпизодическая мигрень",
+   "exprs": [
+    {
+     "var": "frequent_episodic_migraine",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C140": {
+   "text": "пациенты группы риска по развитию ЛИГБ",
+   "exprs": [
+    {
+     "var": "ligb_risk_group",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C141": {
+   "text": "злоупотребление препаратами для купирования приступов мигрени",
+   "exprs": [
+    {
+     "var": "medication_overuse",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C142": {
+   "text": "злоупотребление другими анальгетиками и антипиретиками и/или селективными агонистами серотониновых 5HT1-рецепторов (триптанами)",
+   "exprs": [
+    {
+     "var": "overused_drug_classes",
+     "op": "contains",
+     "value": [
+      "analgesic_antipyretic",
+      "triptan"
+     ]
+    }
+   ]
+  },
+  "C143": {
+   "text": "коморбидные психические нарушения (депрессия, тревога), злоупотребление опиоидами, анксиолитиками, барбитуратами или несколькими классами лекарственных препаратов с обезболивающим действием одновременно, неудачные попытки отмены препаратов злоупотребления в анамнезе",
+   "exprs": [
+    {
+     "var": "mental_comorbidities",
+     "op": "contains",
+     "value": [
+      "depression",
+      "anxiety"
+     ]
+    },
+    {
+     "var": "overused_drug_classes",
+     "op": "contains",
+     "value": [
+      "opioid",
+      "benzodiazepine",
+      "barbiturate"
+     ]
+    },
+    {
+     "var": "multiple_analgesic_classes_overuse",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "failed_withdrawal_attempts",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C144": {
+   "text": "ЛИГБ, вызванная лекарственным препаратом(ами) с обезболивающим действием",
+   "exprs": [
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C145": {
+   "text": "ЛИГБ",
+   "exprs": [
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C146": {
+   "text": "период отмены препарата(ов) злоупотребления",
+   "exprs": [
+    {
+     "var": "medication_withdrawal_period",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C147": {
+   "text": "лечение головной боли отмены у пациентов с лекарственно-индуцированной головной болью",
+   "exprs": [
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "withdrawal_symptoms",
+     "op": "contains",
+     "value": "headache"
+    }
+   ]
+  },
+  "C148": {
+   "text": "при рвоте",
+   "exprs": [
+    {
+     "var": "associated_symptoms",
+     "op": "contains",
+     "value": "vomiting"
+    }
+   ]
+  },
+  "C149": {
+   "text": "лечение ГБ и других симптомов отмены (детоксикация) у пациентов с ЛИГБ",
+   "exprs": [
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "withdrawal_symptoms",
+     "op": "contains",
+     "value": [
+      "headache",
+      "other_symptoms"
+     ]
+    }
+   ]
+  },
+  "C150": {
+   "text": "частая эпизодическая или хроническая мигрень и ЛИГБ, связанная со злоупотреблением лекарственными препаратами, содержащими компоненты из разных классов, обладающих обезболивающим действием",
+   "exprs": [
+    {
+     "var": "frequent_episodic_migraine",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "chronic_migraine",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "overused_drug_classes",
+     "op": "contains",
+     "value": "combination_analgesic"
+    }
+   ]
+  },
+  "C151": {
+   "text": "период отмены обезболивающих препаратов",
+   "exprs": [
+    {
+     "var": "medication_withdrawal_period",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C152": {
+   "text": "пациент ранее не злоупотреблял целекоксибом",
+   "exprs": [
+    {
+     "var": "medication_context",
+     "op": "contains",
+     "value": "celecoxib_naive"
+    }
+   ]
+  },
+  "C153": {
+   "text": "пациент ранее не злоупотреблял напроксеном",
+   "exprs": [
+    {
+     "var": "medication_context",
+     "op": "contains",
+     "value": "naproxen_naive"
+    }
+   ]
+  },
+  "C154": {
+   "text": "назначение кортикостероидов системного действия или НПВП",
+   "exprs": [
+    {
+     "var": "medication_context",
+     "op": "contains",
+     "value": "systemic_corticosteroid_or_nsaid_use"
+    }
+   ]
+  },
+  "C155": {
+   "text": "злоупотребление опиоидами, производными бензодиазепина, барбитуратами",
+   "exprs": [
+    {
+     "var": "overused_drug_classes",
+     "op": "contains",
+     "value": [
+      "opioid",
+      "benzodiazepine",
+      "barbiturate"
+     ]
+    }
+   ]
+  },
+  "C156": {
+   "text": "частая эпизодическая или хроническая мигрень, сочетающаяся с лекарственно-индуцированной головной болью",
+   "exprs": [
+    {
+     "var": "frequent_episodic_migraine",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "chronic_migraine",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C157": {
+   "text": "рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "refractory_3_4_classes"
+    }
+   ]
+  },
+  "C158": {
+   "text": "резистентность к фармакологическому лечению",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "pharmacotherapy_resistant"
+    }
+   ]
+  },
+  "C159": {
+   "text": "сопутствующие психические (тревожно-депрессивные и соматоформные) расстройства",
+   "exprs": [
+    {
+     "var": "mental_comorbidities",
+     "op": "contains",
+     "value": [
+      "depression",
+      "anxiety",
+      "somatoform"
+     ]
+    }
+   ]
+  },
+  "C160": {
+   "text": "выраженная дисфункция перикраниальных мышц (мышечно-тонический синдром)",
+   "exprs": [
+    {
+     "var": "pericranial_muscle_dysfunction",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C161": {
+   "text": "мигрень, в том числе хроническая мигрень",
+   "exprs": [
+    {
+     "var": "migraine_diagnosis",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C162": {
+   "text": "рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии)",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "refractory_chronic_migraine"
+    }
+   ]
+  },
+  "C163": {
+   "text": "получает профилактическую терапию",
+   "exprs": [
+    {
+     "var": "prophylaxis_history",
+     "op": "contains",
+     "value": "ongoing"
+    }
+   ]
+  },
+  "C164": {
+   "text": "головная боль, сопровождающаяся изменением сознания",
+   "exprs": [
+    {
+     "var": "red_flag_symptoms",
+     "op": "contains",
+     "value": "altered_consciousness"
+    }
+   ]
+  },
+  "C165": {
+   "text": "головная боль, сопровождающаяся лихорадкой и менингеальными симптомами",
+   "exprs": [
+    {
+     "var": "red_flag_symptoms",
+     "op": "contains",
+     "value": "fever_meningeal_signs"
+    }
+   ]
+  },
+  "C166": {
+   "text": "головная боль с нарастающей очаговой неврологической симптоматикой",
+   "exprs": [
+    {
+     "var": "red_flag_symptoms",
+     "op": "contains",
+     "value": "progressive_focal_neuro_deficit"
+    }
+   ]
+  },
+  "C167": {
+   "text": "головная боль с нарастающей общемозговой симптоматикой",
+   "exprs": [
+    {
+     "var": "red_flag_symptoms",
+     "op": "contains",
+     "value": "progressive_general_cerebral_symptoms"
+    }
+   ]
+  },
+  "C168": {
+   "text": "«громоподобная» головная боль",
+   "exprs": [
+    {
+     "var": "red_flag_symptoms",
+     "op": "contains",
+     "value": "thunderclap"
+    }
+   ]
+  },
+  "C169": {
+   "text": "прогрессирующая головная боль",
+   "exprs": [
+    {
+     "var": "red_flag_symptoms",
+     "op": "contains",
+     "value": "progressive_headache"
+    }
+   ]
+  },
+  "C170": {
+   "text": "некупируемая головная боль",
+   "exprs": [
+    {
+     "var": "red_flag_symptoms",
+     "op": "contains",
+     "value": "intractable_headache"
+    }
+   ]
+  },
+  "C171": {
+   "text": "тяжелая ЛИГБ, связанная с избыточным употреблением опиоидов, спазмолитиков, психотропных препаратов и анальгетиков в комбинации",
+   "exprs": [
+    {
+     "var": "medication_induced_headache",
+     "op": "is_true",
+     "value": null
+    },
+    {
+     "var": "overused_drug_classes",
+     "op": "contains",
+     "value": [
+      "opioid",
+      "combination_analgesic"
+     ]
+    },
+    {
+     "var": "multiple_analgesic_classes_overuse",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C172": {
+   "text": "атипичная аура, длящаяся более 1 часа",
+   "exprs": [
+    {
+     "var": "red_flag_symptoms",
+     "op": "contains",
+     "value": "atypical_aura_over_1_hour"
+    }
+   ]
+  },
+  "C173": {
+   "text": "купирование головной боли",
+   "exprs": [
+    {
+     "var": "headache_relieved",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C174": {
+   "text": "уменьшение головной боли до 3 - 4 баллов по визуальной аналоговой шкале",
+   "exprs": [
+    {
+     "var": "pain_vas_score",
+     "op": "<=",
+     "value": 4
+    }
+   ]
+  },
+  "C175": {
+   "text": "успешная замена препарата злоупотребления на адекватную обезболивающую лекарственную терапию",
+   "exprs": [
+    {
+     "var": "overused_drug_replaced_with_adequate_analgesia",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C176": {
+   "text": "через 3 месяца терапии число дней с ГБ сокращается на 50% и более от исходного",
+   "exprs": [
+    {
+     "var": "headache_days_reduction_percent",
+     "op": ">=",
+     "value": 50
+    }
+   ]
+  },
+  "C177": {
+   "text": "при оценке эффективности профилактической терапии мигрени",
+   "exprs": [
+    {
+     "var": "prophylaxis_efficacy_assessment",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C178": {
+   "text": "через 3 месяца профилактической терапии мигрени",
+   "exprs": [
+    {
+     "var": "prophylaxis_efficacy_assessment",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C179": {
+   "text": "оценка эффективности профилактической терапии мигрени",
+   "exprs": [
+    {
+     "var": "prophylaxis_efficacy_assessment",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  },
+  "C180": {
+   "text": "не было достигнуто улучшение состояния или тяжелое течение мигрени (хроническая мигрень, множественные коморбидные нарушения, сопутствующая лекарственно-индуцированная головная боль)",
+   "exprs": [
+    {
+     "var": "no_improvement_or_severe_migraine",
+     "op": "is_true",
+     "value": null
+    }
+   ]
+  }
+ }
+}

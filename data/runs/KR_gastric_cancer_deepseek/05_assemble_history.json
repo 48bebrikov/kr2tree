@@ -1,0 +1,83 @@
+{
+ "diagnosis": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "surgical_treatment": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "combined_treatment": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "drug_therapy_advanced": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "palliative_care": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "rehabilitation": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "prophylaxis": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "organization": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ],
+ "__router__": [
+  {
+   "iteration": 0,
+   "mode": "deterministic",
+   "errors": 0,
+   "warnings": 0,
+   "node_calls": 0
+  }
+ ]
+}

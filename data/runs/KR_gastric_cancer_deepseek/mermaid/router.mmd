@@ -1,0 +1,30 @@
+flowchart TD
+    n1[["→ Диагностика и установление диагноза"]]:::ref
+    click n1 href "#diagnosis" "Открыть"
+    n2[["→ Комбинированное лечение при отсутствии отдалённых метастазов"]]:::ref
+    click n2 href "#combined_treatment" "Открыть"
+    n3[["→ Лекарственное лечение местно-распространённой нерезектабельной и диссеминированной аденокарциномы"]]:::ref
+    click n3 href "#drug_therapy_advanced" "Открыть"
+    n4[["→ Паллиативная помощь и сопроводительная терапия"]]:::ref
+    click n4 href "#palliative_care" "Открыть"
+    n5[["→ Хирургическое и эндоскопическое лечение"]]:::ref
+    click n5 href "#surgical_treatment" "Открыть"
+    n6[["→ Реабилитация"]]:::ref
+    click n6 href "#rehabilitation" "Открыть"
+    n7[["→ Профилактика"]]:::ref
+    click n7 href "#prophylaxis" "Открыть"
+    n8[["→ Организация оказания медицинской помощи"]]:::ref
+    click n8 href "#organization" "Открыть"
+    n7 --> n8
+    n6 --> n7
+    n5 --> n6
+    n4 --> n5
+    n3 --> n4
+    n2 --> n3
+    n1 --> n2
+    classDef leaf fill:#e8f5e9,stroke:#2e7d32
+    classDef action fill:#e3f2fd,stroke:#1565c0
+    classDef ref fill:#fff8e1,stroke:#f9a825
+    classDef gap fill:#ffebee,stroke:#c62828,stroke-dasharray:4
+    classDef general fill:#f3e5f5,stroke:#6a1b9a
+    classDef constraint fill:#fbe9e7,stroke:#bf360c

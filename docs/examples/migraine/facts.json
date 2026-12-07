@@ -1,0 +1,13 @@
+{
+  "duration_hours": {"value": 4, "unit": "http://qudt.org/vocab/unit/HR"},
+  "unilateral": true,
+  "pulsating": true,
+  "pain_intensity": "mild",
+  "activity_aggravates": false,
+  "activity_avoided": false,
+  "nausea": false,
+  "vomiting": false,
+  "photophobia": true,
+  "phonophobia": true,
+  "better_explained_by_other_diagnosis": false
+}

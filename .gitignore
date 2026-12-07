@@ -1,0 +1,51 @@
+# Режим белого списка: по умолчанию игнорируется всё,
+# в репозиторий попадают только явно разрешённые файлы ниже.
+*
+
+!.gitignore
+!.env.example
+!README.md
+!pyproject.toml
+
+!configs/
+!configs/*.yaml
+
+!prompts/
+!prompts/*.md
+
+!src/
+!src/kr2tree/
+!src/kr2tree/*.py
+!src/kr2tree/profiles/
+!src/kr2tree/profiles/*.py
+
+!tests/
+!tests/*.py
+
+!docs/
+!docs/examples/
+!docs/examples/migraine/
+!docs/examples/migraine/*
+
+!scripts/
+!scripts/build_mis_demo.py
+!scripts/check_rdf_uris.ps1
+!scripts/html_kr_to_md.py
+
+# Готовые артефакты двух сквозных прогонов (КР «Мигрень» и КР «Рак желудка»)
+!data/
+!data/runs/
+!data/runs/KR295_4_deepseek_v4_1_flash/
+!data/runs/KR295_4_deepseek_v4_1_flash/*
+!data/runs/KR295_4_deepseek_v4_1_flash/mermaid/
+!data/runs/KR295_4_deepseek_v4_1_flash/mermaid/*.mmd
+!data/runs/KR_gastric_cancer_deepseek/
+!data/runs/KR_gastric_cancer_deepseek/*
+!data/runs/KR_gastric_cancer_deepseek/mermaid/
+!data/runs/KR_gastric_cancer_deepseek/mermaid/*.mmd
+
+# кэши и сырые журналы вызовов API внутри разрешённых директорий
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.jsonl

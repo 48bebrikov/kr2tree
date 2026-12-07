@@ -1,0 +1,19 @@
+{
+  "variables": [
+    {"name": "duration_hours", "label": "Длительность без эффективного лечения", "type": "number", "unit": "ч", "unit_uri": "http://qudt.org/vocab/unit/HR"},
+    {"name": "unilateral", "label": "Односторонняя боль", "type": "bool", "ontology_uri": "http://snomed.info/id/162300006"},
+    {"name": "pulsating", "label": "Пульсирующая головная боль", "type": "bool", "ontology_uri": "http://snomed.info/id/162308004"},
+    {"name": "pain_intensity", "label": "Интенсивность боли", "type": "enum", "values": [
+      {"code": "mild", "label": "Лёгкая", "ontology_uri": "http://snomed.info/id/255604002"},
+      {"code": "moderate", "label": "Средняя", "ontology_uri": "http://snomed.info/id/6736007"},
+      {"code": "severe", "label": "Выраженная", "ontology_uri": "http://snomed.info/id/24484000"}
+    ]},
+    {"name": "activity_aggravates", "label": "Обычная активность усиливает боль", "type": "bool"},
+    {"name": "activity_avoided", "label": "Из-за боли пациент избегает обычной активности", "type": "bool"},
+    {"name": "nausea", "label": "Тошнота во время боли", "type": "bool", "ontology_uri": "http://snomed.info/id/422587007"},
+    {"name": "vomiting", "label": "Рвота во время боли", "type": "bool", "ontology_uri": "http://snomed.info/id/249497008"},
+    {"name": "photophobia", "label": "Фотофобия во время боли", "type": "bool", "ontology_uri": "http://snomed.info/id/409668002"},
+    {"name": "phonophobia", "label": "Фонофобия во время боли", "type": "bool", "ontology_uri": "http://snomed.info/id/313387002"},
+    {"name": "better_explained_by_other_diagnosis", "label": "Другой диагноз МКГБ-3 лучше объясняет случай", "type": "bool"}
+  ]
+}

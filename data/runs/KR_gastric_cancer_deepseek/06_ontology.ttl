@@ -1,0 +1,80 @@
+@prefix cr: <https://example.org/cr/vocab#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cr:And a owl:Class .
+
+cr:AtLeast a owl:Class .
+
+cr:AttackEpisode a owl:Class .
+
+cr:AuraObservation a owl:Class .
+
+cr:Branch a owl:Class .
+
+cr:Criterion a owl:Class .
+
+cr:DecisionStatement a owl:Class .
+
+cr:DiaryMonth a owl:Class .
+
+cr:Filter a owl:Class .
+
+cr:HeadacheDay a owl:Class .
+
+cr:MedicationUse a owl:Class .
+
+cr:Node a owl:Class .
+
+cr:Not a owl:Class .
+
+cr:ObservationCount a owl:Class .
+
+cr:ObservationRecord a owl:Class .
+
+cr:Or a owl:Class .
+
+cr:TriplePattern a owl:Class .
+
+cr:attackSeverity a owl:ObjectProperty .
+
+cr:avoidAction a owl:ObjectProperty .
+
+cr:avoidDrug a owl:ObjectProperty ;
+    rdfs:domain cr:Patient .
+
+cr:contraindicatedCondition a owl:ObjectProperty ;
+    rdfs:domain cr:Rule .
+
+cr:contraindicatedDrug a owl:ObjectProperty ;
+    rdfs:domain cr:Patient .
+
+cr:hasCondition a owl:ObjectProperty ;
+    rdfs:domain cr:Patient .
+
+cr:hasDiagnosis a owl:ObjectProperty ;
+    rdfs:domain cr:Patient .
+
+cr:hasFinding a owl:ObjectProperty .
+
+cr:hasSymptom a owl:ObjectProperty .
+
+cr:painIntensity a owl:ObjectProperty .
+
+cr:prescribedDrug a owl:ObjectProperty ;
+    rdfs:domain cr:Patient .
+
+cr:priorTreatmentResult a owl:ObjectProperty .
+
+cr:recommendsAction a owl:ObjectProperty .
+
+<https://example.org/cr/vocab#var/attack> a cr:TemplateVariable .
+
+<https://example.org/cr/vocab#var/patient> a cr:TemplateVariable .
+
+<https://example.org/cr/vocab#var/value> a cr:TemplateVariable .
+
+cr:Rule a owl:Class .
+
+cr:Patient a owl:Class .
+

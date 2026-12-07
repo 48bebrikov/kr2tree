@@ -1,0 +1,39 @@
+llm:
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY
+  temperature: 0
+  max_tokens: 64000
+  workers: 16
+  reasoning:
+    effort: low
+  max_cost_usd: 15
+
+# Модели по этапам
+models:
+  scenarios: deepseek/deepseek-v4-pro-0813
+  extract: deepseek/deepseek-v4-pro-0813
+  vocab_induce: deepseek/deepseek-v4-pro-0813
+  vocab_map: deepseek/deepseek-v4-pro-0813
+  assemble: deepseek/deepseek-v4-pro-0813
+  qc_map: deepseek/deepseek-v4-pro-0813
+
+blocks:
+  max_chars: 10000
+  narrative_min_chars: 300
+
+extract:
+  quote_threshold: 85
+
+vocab:
+  batch_size: 60
+
+grounding:
+  endpoint: https://tx.fhir.org/r4
+  version: http://snomed.info/sct/900000000000207008/version/20260701
+  workers: 4
+  use_model: true
+
+assemble:
+  mode: deterministic
+  repair_iterations: 2
+  workers: 16

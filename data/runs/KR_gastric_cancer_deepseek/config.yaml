@@ -1,0 +1,34 @@
+assemble:
+  mode: deterministic
+  repair_iterations: 2
+  workers: 8
+blocks:
+  max_chars: 10000
+  narrative_min_chars: 300
+extract:
+  quote_threshold: 85
+grounding:
+  endpoint: https://tx.fhir.org/r4
+  use_model: true
+  version: http://snomed.info/sct/900000000000207008/version/20260701
+  workers: 4
+llm:
+  api_key_env: OPENROUTER_API_KEY
+  base_url: https://openrouter.ai/api/v1
+  max_cost_usd: 15
+  max_tokens: 64000
+  reasoning:
+    effort: low
+  temperature: 0
+  workers: 8
+models:
+  assemble: deepseek/deepseek-v4.1-flash-1017
+  extract: deepseek/deepseek-v4.1-flash-1017
+  qc_map: deepseek/deepseek-v4.1-flash-1017
+  scenarios: deepseek/deepseek-v4.1-flash-1017
+  vocab_induce: deepseek/deepseek-v4.1-flash-1017
+  vocab_map: deepseek/deepseek-v4.1-flash-1017
+table_criteria:
+  enabled: true
+vocab:
+  batch_size: 60
