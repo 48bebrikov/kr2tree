@@ -1,1359 +1,1359 @@
 {
- "document": "КР295_4",
- "total": 148,
- "by_kind": {
-  "diagnosis": 2,
-  "value": 83,
-  "feature": 63
- },
- "terms": [
-  {
-   "key": "diagnosis/chronic_migraine",
-   "label": "Хроническая мигрень",
-   "context": "Диагностический исход chronic_migraine",
-   "kind": "diagnosis",
-   "status": "needs_review",
-   "current_uri": "https://example.org/cr/vocab#table_outcome/%D0%9A%D0%A0295_4%2F3%D0%B2%2Fchronic_migraine",
-   "candidate_uris": [
-    "http://snomed.info/id/427419006"
-   ]
-  },
-  {
-   "key": "value/attack_severity/moderate",
-   "label": "средней тяжести",
-   "context": "Тяжесть приступа",
-   "kind": "value",
-   "status": "needs_review",
-   "current_uri": "https://example.org/cr/vocab#value/attack_severity%2Fmoderate",
-   "candidate_uris": [
-    "http://snomed.info/id/6736007"
-   ]
-  },
-  {
-   "key": "value/migraine_subtypes/migraine_infarction",
-   "label": "мигренозный инфаркт",
-   "context": "Подтипы мигрени. мигрень без ауры; мигрень с аурой (МА); мигрень со стволовой аурой; гемиплегическая М; мигренозный инфаркт",
-   "kind": "value",
-   "status": "needs_review",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_subtypes%2Fmigraine_infarction",
-   "candidate_uris": [
-    "http://snomed.info/id/1263550001"
-   ]
-  },
-  {
-   "key": "value/migraine_triggers/alcohol",
-   "label": "прием алкоголя",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "needs_review",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Falcohol",
-   "candidate_uris": [
-    "http://snomed.info/id/365967005"
-   ]
-  },
-  {
-   "key": "value/migraine_triggers/caffeine",
-   "label": "кофеин-содержащие напитки",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "needs_review",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fcaffeine",
-   "candidate_uris": [
-    "http://snomed.info/id/792905007"
-   ]
-  },
-  {
-   "key": "value/migraine_triggers/hunger",
-   "label": "голод",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "needs_review",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fhunger",
-   "candidate_uris": [
-    "http://snomed.info/id/55350005"
-   ]
-  },
-  {
-   "key": "value/reproductive_factors/premenopause",
-   "label": "период преклимакса",
-   "context": "Репродуктивные факторы. беременность или менопауза; период преклимакса у женщин; женщины детородного возраста; применение гормональных пероральных контрацептивов",
-   "kind": "value",
-   "status": "needs_review",
-   "current_uri": "https://example.org/cr/vocab#value/reproductive_factors%2Fpremenopause",
-   "candidate_uris": [
-    "http://snomed.info/id/309606002"
-   ]
-  },
-  {
-   "key": "value/withdrawal_symptoms/headache",
-   "label": "головная боль отмены",
-   "context": "Симптомы отмены",
-   "kind": "value",
-   "status": "needs_review",
-   "current_uri": "https://example.org/cr/vocab#value/withdrawal_symptoms%2Fheadache",
-   "candidate_uris": [
-    "http://snomed.info/id/43242008"
-   ]
-  },
-  {
-   "key": "diagnosis/medication_induced_headache",
-   "label": "Лекарственно-индуцированная головная боль",
-   "context": "Диагностический исход medication_induced_headache",
-   "kind": "diagnosis",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#table_outcome/%D0%9A%D0%A0295_4%2F4%D0%B0%2Fmedication_induced_headache",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/associated_symptoms_criterion_met",
-   "label": "ГБ сопровождается как минимум одним из симптомов",
-   "context": "ГБ сопровождается как минимум одним из следующих симптомов: тошнота и/или рвота; фотофобия и фонофобия",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/associated_symptoms_criterion_met",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/attack_relieved_by_triptan_or_ergotamine",
-   "label": "По мнению пациента имелся приступ мигрени, купированный или облегчаемый приёмом триптанов или препаратов, содержащих эрготамин",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/attack_relieved_by_triptan_or_ergotamine",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/atypical_migraine_course",
-   "label": "Атипичная клиническая картина мигрени",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/atypical_migraine_course",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/atypical_migraine_or_red_flags",
-   "label": "Нетипичное течение мигрени или наличие настораживающих симптомов",
-   "context": "нетипичное течение мигрени или наличие хотя бы одного настораживающего симптома, указывающего на наличие другого заболевания, которое может быть причиной головной боли",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/atypical_migraine_or_red_flags",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_brainstem",
-   "label": "Стволовые симптомы ауры",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_brainstem",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_fully_reversible",
-   "label": "Полная обратимость симптомов ауры",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_fully_reversible",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_gradual_over_5_min",
-   "label": "Как минимум один симптом ауры постепенно нарастает в течение >5 минут",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_gradual_over_5_min",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_motor",
-   "label": "Двигательные симптомы ауры",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_motor",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_phase",
-   "label": "Фаза ауры при мигрени с аурой",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_phase",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_positive",
-   "label": "Как минимум один симптом ауры является позитивным",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_positive",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_retinal",
-   "label": "Ретинальные симптомы ауры",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_retinal",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_sensory",
-   "label": "Сенсорные симптомы ауры",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_sensory",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_speech_language",
-   "label": "Речевые и/или связанные с языком симптомы ауры",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_speech_language",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_symptom_duration_5_60_min",
-   "label": "Каждый отдельно взятый симптом ауры длится 5–60 минут",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_symptom_duration_5_60_min",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_symptoms_sequential",
-   "label": "Два или более симптома ауры возникают последовательно",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_symptoms_sequential",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_unilateral",
-   "label": "Как минимум один симптом ауры является односторонним",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_unilateral",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/aura_visual",
-   "label": "Зрительные симптомы ауры",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/aura_visual",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/chronic_migraine",
-   "label": "Хроническая мигрень",
-   "context": "ГБ, которая возникает >15 и более дней в месяц в течение >3 месяцев, при этом приступы ГБ имеют признаки М и наблюдаются не менее 8 дней в месяц",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/chronic_migraine",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/differential_diagnosis",
-   "label": "Проведение дифференциального диагноза",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/differential_diagnosis",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/differential_diagnosis_chronic_migraine_ctth",
-   "label": "Дифференциальная диагностика хронической мигрени и хронической головной боли напряжения",
-   "context": "дифференциальная диагностика хронической мигрени и хронической головной боли напряжения",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/differential_diagnosis_chronic_migraine_ctth",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/emotional_stress_depression_anxiety",
-   "label": "Эмоциональный стресс, депрессия и/или тревога",
-   "context": "Эмоциональный стресс, депрессия и/или тревога",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/emotional_stress_depression_anxiety",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/failed_withdrawal_attempts",
-   "label": "Неудачные попытки отмены препаратов злоупотребления в анамнезе",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/failed_withdrawal_attempts",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/family_history_migraine",
-   "label": "Наличие аналогичных головных болей у родственников",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/family_history_migraine",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/frequent_episodic_migraine",
-   "label": "Частая эпизодическая мигрень",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/frequent_episodic_migraine",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/frequent_or_disabling_attacks",
-   "label": "Частые или дезадаптирующие приступы мигрени",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/frequent_or_disabling_attacks",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/head_or_facial_pain",
-   "label": "Головная или лицевая боль",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/head_or_facial_pain",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/headache_characteristics_at_least_2",
-   "label": "ГБ имеет как минимум 2 из четырёх характеристик",
-   "context": "ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/headache_characteristics_at_least_2",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/headache_complaint",
-   "label": "Жалоба на головную боль",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/headache_complaint",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/headache_migrainous_or_tension_type",
-   "label": "Головная боль мигренеподобная и/или по типу головной боли напряжения",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/headache_migrainous_or_tension_type",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/headache_relieved",
-   "label": "Купирование головной боли",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/headache_relieved",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/headache_with_aura_timing",
-   "label": "Головная боль возникает одновременно с аурой или в конце ауры",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/headache_with_aura_timing",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/high_risk_migraine_subtype",
-   "label": "Подтип мигрени с риском повреждения мозга",
-   "context": "подтипы М, представляющие риск в отношении повреждения мозга (инсульта): мигренозный инфаркт или мигренозный статус в анамнезе, М со стволовой аурой, гемиплегическая М",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/high_risk_migraine_subtype",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/history_at_least_5_migraine_attacks_meeting_criteria",
-   "label": "В анамнезе не менее 5 приступов, удовлетворяющих критериям B–D 1.1 мигрени без ауры и/или критериям B–C 1.2 мигрени с аурой",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/history_at_least_5_migraine_attacks_meeting_criteria",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/ligb_risk_group",
-   "label": "Группа риска по развитию ЛИГБ",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/ligb_risk_group",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/medication_withdrawal_period",
-   "label": "Период отмены препарата(ов) злоупотребления",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/medication_withdrawal_period",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/migraine_attack_present",
-   "label": "Приступ мигрени",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/migraine_attack_present",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/migraine_aura_present",
-   "label": "Выявлена мигренозная аура",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/migraine_aura_present",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/migraine_aura_status",
-   "label": "Статус мигренозной ауры",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/migraine_aura_status",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/migraine_complications_or_episodic_syndromes",
-   "label": "Осложнения мигрени или эпизодические синдромы, сочетающиеся с мигренью",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/migraine_complications_or_episodic_syndromes",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/migraine_diagnosis",
-   "label": "Диагноз мигрени",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/migraine_diagnosis",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/migraine_with_aura_criteria_bc_met",
-   "label": "Головная боль соответствует критериям B и C мигрени с аурой (1.2)",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/migraine_with_aura_criteria_bc_met",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/migraine_without_aura_criteria_cd_met",
-   "label": "Головная боль соответствует критериям C и D мигрени без ауры (1.1)",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/migraine_without_aura_criteria_cd_met",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/mri_contraindicated_or_unavailable",
-   "label": "Отсутствие технической возможности или медицинские противопоказания для МРТ",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/mri_contraindicated_or_unavailable",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/multiple_analgesic_classes_overuse",
-   "label": "Злоупотребление несколькими классами обезболивающих препаратов одновременно",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/multiple_analgesic_classes_overuse",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/neurological_exam_normal",
-   "label": "Нормальные данные неврологического осмотра",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/neurological_exam_normal",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/neurological_organic_signs",
-   "label": "Органическая симптоматика в неврологическом статусе",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/neurological_organic_signs",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/no_better_alternative_diagnosis",
-   "label": "ГБ не соответствует в большей степени другому диагнозу из МКГБ-3",
-   "context": "ГБ не соответствует в большей степени другому диагнозу из МКГБ-3",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/no_better_alternative_diagnosis",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/no_improvement_or_severe_migraine",
-   "label": "Не достигнуто улучшение состояния или тяжёлое течение мигрени",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/no_improvement_or_severe_migraine",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/onset_before_20",
-   "label": "Возникновение первых приступов в возрасте до 20 лет",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/onset_before_20",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/other_cephalalgia_present",
-   "label": "Мигрень сочетается с другими цефалгиями",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/other_cephalalgia_present",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/other_specialist_consultation_needed",
-   "label": "Необходимость консультации смежного специалиста",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/other_specialist_consultation_needed",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/overused_drug_replaced_with_adequate_analgesia",
-   "label": "Успешная замена препарата злоупотребления на адекватную обезболивающую терапию",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/overused_drug_replaced_with_adequate_analgesia",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/pericranial_muscle_dysfunction",
-   "label": "Выраженная дисфункция перикраниальных мышц",
-   "context": "Дисфункция перикраниальных мышц (ДПМ) – болезненное напряжение мышц головы, лица и шеи",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/pericranial_muscle_dysfunction",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/primary_headache",
-   "label": "Исходно имеющаяся первичная головная боль",
-   "context": "Пациент исходно имеет первичную головную боль",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/primary_headache",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/prolonged_aura",
-   "label": "Пролонгированная аура",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/prolonged_aura",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/prophylaxis_criteria_met",
-   "label": "Критерии назначения профилактической терапии мигрени",
-   "context": "3 и более тяжёлых дезадаптирующих приступа ГБ в месяц при адекватном купировании приступов М или ≥ 8 дней с ГБ в месяц, или пролонгированная аура даже при небольшой частоте приступов",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/prophylaxis_criteria_met",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/prophylaxis_efficacy_assessment",
-   "label": "Оценка эффективности профилактической терапии мигрени",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/prophylaxis_efficacy_assessment",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/prophylaxis_therapy_indicated",
-   "label": "Показана профилактическая терапия мигрени",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/prophylaxis_therapy_indicated",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/red_flags_present",
-   "label": "Наличие настораживающих симптомов",
-   "context": "наличие хотя бы одного настораживающего симптома, указывающего на другое заболевание, которое может быть причиной головной боли и/или осложнений мигрени (симптомы опасности)",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/red_flags_present",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/repeated_vomiting_dehydration",
-   "label": "Повторная рвота и дегидратация при мигренозном статусе",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/repeated_vomiting_dehydration",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/suspected_migraine",
-   "label": "Подозрение на мигрень",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/suspected_migraine",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/suspected_symptomatic_migraine",
-   "label": "Подозрение на симптоматический характер мигрени",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/suspected_symptomatic_migraine",
-   "candidate_uris": []
-  },
-  {
-   "key": "feature/tia_like_clinical_picture",
-   "label": "Схожесть клинической картины с ТИА",
-   "context": "",
-   "kind": "feature",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#feature/tia_like_clinical_picture",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/acute_treatment_history/other_analgesics_ineffective",
-   "label": "неэффективность других анальгетиков, антипиретиков и НПВП",
-   "context": "История купирования приступов. неэффективность других анальгетиков, антипиретиков и НПВП; неэффективность одного селективного агониста серотониновых 5HT1-рецепторов; плохая переносимость одного триптана; ранее не принимал триптаны для купирования приступа мигрени",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/acute_treatment_history%2Fother_analgesics_ineffective",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/acute_treatment_history/triptan_ineffective",
-   "label": "неэффективность одного селективного агониста серотониновых 5HT1-рецепторов",
-   "context": "История купирования приступов. неэффективность других анальгетиков, антипиретиков и НПВП; неэффективность одного селективного агониста серотониновых 5HT1-рецепторов; плохая переносимость одного триптана; ранее не принимал триптаны для купирования приступа мигрени",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/acute_treatment_history%2Ftriptan_ineffective",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/acute_treatment_history/triptan_intolerance",
-   "label": "плохая переносимость одного триптана",
-   "context": "История купирования приступов. неэффективность других анальгетиков, антипиретиков и НПВП; неэффективность одного селективного агониста серотониновых 5HT1-рецепторов; плохая переносимость одного триптана; ранее не принимал триптаны для купирования приступа мигрени",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/acute_treatment_history%2Ftriptan_intolerance",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/acute_treatment_history/triptan_naive",
-   "label": "ранее не принимал триптаны для купирования приступа мигрени",
-   "context": "История купирования приступов. неэффективность других анальгетиков, антипиретиков и НПВП; неэффективность одного селективного агониста серотониновых 5HT1-рецепторов; плохая переносимость одного триптана; ранее не принимал триптаны для купирования приступа мигрени",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/acute_treatment_history%2Ftriptan_naive",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/acute_treatment_need/rapid_effect",
-   "label": "необходимость быстрого эффекта препарата",
-   "context": "Потребность в купировании приступа",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/acute_treatment_need%2Frapid_effect",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/acute_treatment_need/severe_nausea_vomiting",
-   "label": "выраженная тошнота и рвота",
-   "context": "Потребность в купировании приступа",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/acute_treatment_need%2Fsevere_nausea_vomiting",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/attack_severity/severe",
-   "label": "тяжёлый",
-   "context": "Тяжесть приступа",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/attack_severity%2Fsevere",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/aura_characteristics/brainstem",
-   "label": "стволовые симптомы",
-   "context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fbrainstem",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/aura_characteristics/duration_le_60_min",
-   "label": "длительность обычно не более 60 минут (двигательные нарушения до 72 часов)",
-   "context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fduration_le_60_min",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/aura_characteristics/fully_reversible",
-   "label": "полностью исчезают",
-   "context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Ffully_reversible",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/aura_characteristics/gradual_5_20_min",
-   "label": "постепенное нарастание в течение 5 - 20 минут",
-   "context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fgradual_5_20_min",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/aura_characteristics/motor",
-   "label": "двигательные симптомы",
-   "context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fmotor",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/aura_characteristics/retinal",
-   "label": "ретинальные симптомы",
-   "context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fretinal",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/aura_characteristics/speech_language",
-   "label": "речевые и/или связанные с языком симптомы",
-   "context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fspeech_language",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/cardiovascular_comorbidities/cardiovascular_risk",
-   "label": "возможный риск сердечно-сосудистых заболеваний",
-   "context": "Сердечно-сосудистые коморбидные состояния. ишемическая болезнь сердца; окклюзионные заболевания периферических сосудов; неконтролируемая артериальная гипертензия; артериальная гипотензия; удлиненный интервал QT; возможный риск сердечно-сосудистых заболеваний",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/cardiovascular_comorbidities%2Fcardiovascular_risk",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/cardiovascular_comorbidities/uncontrolled_arterial_hypertension",
-   "label": "неконтролируемая артериальная гипертензия",
-   "context": "Сердечно-сосудистые коморбидные состояния. ишемическая болезнь сердца; окклюзионные заболевания периферических сосудов; неконтролируемая артериальная гипертензия; артериальная гипотензия; удлиненный интервал QT; возможный риск сердечно-сосудистых заболеваний",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/cardiovascular_comorbidities%2Funcontrolled_arterial_hypertension",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/care_setting/outpatient",
-   "label": "амбулаторно",
-   "context": "Условия оказания помощи",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/care_setting%2Foutpatient",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/headache_characteristics/activity_aggravation",
-   "label": "усиление от обычной физической активности или требование прекращения обычной физической активности",
-   "context": "Характеристики головной боли. ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/headache_characteristics%2Factivity_aggravation",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/headache_characteristics/moderate_or_severe_intensity",
-   "label": "средняя или выраженная интенсивность боли",
-   "context": "Характеристики головной боли. ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/headache_characteristics%2Fmoderate_or_severe_intensity",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/headache_characteristics/pulsating",
-   "label": "пульсирующий характер",
-   "context": "Характеристики головной боли. ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/headache_characteristics%2Fpulsating",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/headache_characteristics/unilateral",
-   "label": "односторонняя локализация",
-   "context": "Характеристики головной боли. ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/headache_characteristics%2Funilateral",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/medication_context/antipsychotic_use",
-   "label": "назначение антипсихотических средств",
-   "context": "Лекарственный контекст",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/medication_context%2Fantipsychotic_use",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/medication_context/celecoxib_naive",
-   "label": "ранее не злоупотреблял целекоксибом",
-   "context": "Лекарственный контекст",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/medication_context%2Fcelecoxib_naive",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/medication_context/naproxen_naive",
-   "label": "ранее не злоупотреблял напроксеном",
-   "context": "Лекарственный контекст",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/medication_context%2Fnaproxen_naive",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/medication_context/systemic_corticosteroid_or_nsaid_use",
-   "label": "назначение кортикостероидов системного действия или НПВП",
-   "context": "Лекарственный контекст",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/medication_context%2Fsystemic_corticosteroid_or_nsaid_use",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/mental_comorbidities/depression",
-   "label": "депрессия",
-   "context": "Психические коморбидные нарушения. коморбидные нарушения (депрессия, тревожные расстройства, диссомния); сопутствующие психические (тревожно-депрессивные и соматоформные) расстройства",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/mental_comorbidities%2Fdepression",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/mental_comorbidities/somatoform",
-   "label": "соматоформные расстройства",
-   "context": "Психические коморбидные нарушения. коморбидные нарушения (депрессия, тревожные расстройства, диссомния); сопутствующие психические (тревожно-депрессивные и соматоформные) расстройства",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/mental_comorbidities%2Fsomatoform",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/migraine_triggers/bright_flickering_light",
-   "label": "яркий или мерцающий свет",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fbright_flickering_light",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/migraine_triggers/noise",
-   "label": "шум",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fnoise",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/migraine_triggers/physical_exertion",
-   "label": "физическая нагрузка",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fphysical_exertion",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/migraine_triggers/relaxation_after_stress",
-   "label": "расслабление после стресса",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Frelaxation_after_stress",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/migraine_triggers/sleep_deficit",
-   "label": "недостаток ночного сна",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fsleep_deficit",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/migraine_triggers/sleep_excess",
-   "label": "избыток ночного сна",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fsleep_excess",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/migraine_triggers/stuffiness",
-   "label": "духота",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fstuffiness",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/migraine_triggers/weather_change",
-   "label": "изменение погоды",
-   "context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fweather_change",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overuse_criteria_met/analgesic_antipyretic_15d",
-   "label": "анальгетики и антипиретики ≥ 15 дней в месяц",
-   "context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fanalgesic_antipyretic_15d",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overuse_criteria_met/aspirin_15d",
-   "label": "ацетилсалициловая кислота ≥ 15 дней в месяц",
-   "context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Faspirin_15d",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overuse_criteria_met/combination_analgesic_10d",
-   "label": "анальгетики, содержащие компоненты из разных классов, ≥ 10 дней в месяц",
-   "context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fcombination_analgesic_10d",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overuse_criteria_met/ergotamine_10d",
-   "label": "эрготамин ≥ 10 дней в месяц",
-   "context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fergotamine_10d",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overuse_criteria_met/mixed_combination_10d",
-   "label": "комбинации эрготамина, триптанов, анальгетиков и НПВП ≥ 10 дней в месяц",
-   "context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fmixed_combination_10d",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overuse_criteria_met/nsaid_15d",
-   "label": "НПВП ≥ 15 дней в месяц",
-   "context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fnsaid_15d",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overuse_criteria_met/opioid_10d",
-   "label": "опиоиды ≥ 10 дней в месяц",
-   "context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fopioid_10d",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overuse_criteria_met/other_10d",
-   "label": "другие лекарственные средства ≥ 10 дней в месяц",
-   "context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fother_10d",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overuse_criteria_met/paracetamol_15d",
-   "label": "парацетамол ≥ 15 дней в месяц",
-   "context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fparacetamol_15d",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overuse_criteria_met/triptan_10d",
-   "label": "триптаны ≥ 10 дней в месяц",
-   "context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Ftriptan_10d",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overused_drug_classes/analgesic_antipyretic",
-   "label": "анальгетики и антипиретики",
-   "context": "Классы препаратов злоупотребления. Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overused_drug_classes%2Fanalgesic_antipyretic",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overused_drug_classes/benzodiazepine",
-   "label": "производные бензодиазепина",
-   "context": "Классы препаратов злоупотребления. Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overused_drug_classes%2Fbenzodiazepine",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overused_drug_classes/combination_analgesic",
-   "label": "анальгетики, содержащие компоненты из разных классов",
-   "context": "Классы препаратов злоупотребления. Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overused_drug_classes%2Fcombination_analgesic",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overused_drug_classes/mixed_combination",
-   "label": "комбинации эрготамина, триптанов, анальгетиков и НПВП",
-   "context": "Классы препаратов злоупотребления. Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overused_drug_classes%2Fmixed_combination",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/overused_drug_classes/other",
-   "label": "другие лекарственные средства",
-   "context": "Классы препаратов злоупотребления. Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/overused_drug_classes%2Fother",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/botulinum_toxin",
-   "label": "проводится профилактическая терапия ботулиническим токсином типа А",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fbotulinum_toxin",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/cgrp_mab",
-   "label": "проведение профилактической терапии фреманезумабом или эренумабом",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fcgrp_mab",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/effect_achieved",
-   "label": "достигнут эффект профилактической терапии",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Feffect_achieved",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/effect_and_long_use",
-   "label": "достигнут эффект профилактической терапии и выполнено продолжительное использование препарата",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Feffect_and_long_use",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/ineffective_3_months",
-   "label": "отсутствие эффекта профилактической терапии в течение 3 месяцев",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fineffective_3_months",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/insufficient_due_wrong_drug_or_dose",
-   "label": "недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза)",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Finsufficient_due_wrong_drug_or_dose",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/ongoing",
-   "label": "получает профилактическую терапию",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fongoing",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/patient_prefers",
-   "label": "пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fpatient_prefers",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/pharmacotherapy_resistant",
-   "label": "резистентность к фармакологическому лечению",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fpharmacotherapy_resistant",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/refractory_3_4_classes",
-   "label": "рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Frefractory_3_4_classes",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_history/refractory_chronic_migraine",
-   "label": "рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии)",
-   "context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Frefractory_chronic_migraine",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_line/first_choice",
-   "label": "средство первого выбора",
-   "context": "Линия профилактической терапии",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_line%2Ffirst_choice",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/prophylaxis_line/second_choice",
-   "label": "средство второго выбора",
-   "context": "Линия профилактической терапии",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/prophylaxis_line%2Fsecond_choice",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/red_flag_symptoms/altered_consciousness",
-   "label": "головная боль, сопровождающаяся изменением сознания",
-   "context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Faltered_consciousness",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/red_flag_symptoms/atypical_aura_over_1_hour",
-   "label": "атипичная аура, длящаяся более 1 часа",
-   "context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Fatypical_aura_over_1_hour",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/red_flag_symptoms/fever_meningeal_signs",
-   "label": "головная боль, сопровождающаяся лихорадкой и менингеальными симптомами",
-   "context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Ffever_meningeal_signs",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/red_flag_symptoms/intractable_headache",
-   "label": "некупируемая головная боль",
-   "context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Fintractable_headache",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/red_flag_symptoms/progressive_focal_neuro_deficit",
-   "label": "головная боль с нарастающей очаговой неврологической симптоматикой",
-   "context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Fprogressive_focal_neuro_deficit",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/red_flag_symptoms/progressive_general_cerebral_symptoms",
-   "label": "головная боль с нарастающей общемозговой симптоматикой",
-   "context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Fprogressive_general_cerebral_symptoms",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/red_flag_symptoms/progressive_headache",
-   "label": "прогрессирующая головная боль",
-   "context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Fprogressive_headache",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/reproductive_factors/childbearing_age",
-   "label": "женщина детородного возраста",
-   "context": "Репродуктивные факторы. беременность или менопауза; период преклимакса у женщин; женщины детородного возраста; применение гормональных пероральных контрацептивов",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/reproductive_factors%2Fchildbearing_age",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/reproductive_factors/oral_contraceptives",
-   "label": "применение гормональных пероральных контрацептивов",
-   "context": "Репродуктивные факторы. беременность или менопауза; период преклимакса у женщин; женщины детородного возраста; применение гормональных пероральных контрацептивов",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/reproductive_factors%2Foral_contraceptives",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/triptan_use_issues/more_than_2_doses_per_day",
-   "label": "применение более 2 доз триптана в сутки",
-   "context": "Особенности использования триптанов",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/triptan_use_issues%2Fmore_than_2_doses_per_day",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/triptan_use_issues/persists_after_first_dose",
-   "label": "сохранение приступа после приёма первой дозы триптана",
-   "context": "Особенности использования триптанов",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/triptan_use_issues%2Fpersists_after_first_dose",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/visit_type/primary",
-   "label": "первичный приём",
-   "context": "Тип приёма врача-невролога",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/visit_type%2Fprimary",
-   "candidate_uris": []
-  },
-  {
-   "key": "value/withdrawal_symptoms/other_symptoms",
-   "label": "другие симптомы отмены",
-   "context": "Симптомы отмены",
-   "kind": "value",
-   "status": "no_exact_match",
-   "current_uri": "https://example.org/cr/vocab#value/withdrawal_symptoms%2Fother_symptoms",
-   "candidate_uris": []
-  }
- ]
+	"document": "КР295_4",
+	"total": 148,
+	"by_kind": {
+		"diagnosis": 2,
+		"value": 83,
+		"feature": 63
+	},
+	"terms": [
+		{
+			"key": "diagnosis/chronic_migraine",
+			"label": "Хроническая мигрень",
+			"context": "Диагностический исход chronic_migraine",
+			"kind": "diagnosis",
+			"status": "needs_review",
+			"current_uri": "https://example.org/cr/vocab#table_outcome/KR295_4%2F3%D0%B2%2Fchronic_migraine",
+			"candidate_uris": [
+				"http://snomed.info/id/427419006"
+			]
+		},
+		{
+			"key": "value/attack_severity/moderate",
+			"label": "средней тяжести",
+			"context": "Тяжесть приступа",
+			"kind": "value",
+			"status": "needs_review",
+			"current_uri": "https://example.org/cr/vocab#value/attack_severity%2Fmoderate",
+			"candidate_uris": [
+				"http://snomed.info/id/6736007"
+			]
+		},
+		{
+			"key": "value/migraine_subtypes/migraine_infarction",
+			"label": "мигренозный инфаркт",
+			"context": "Подтипы мигрени. мигрень без ауры; мигрень с аурой (МА); мигрень со стволовой аурой; гемиплегическая М; мигренозный инфаркт",
+			"kind": "value",
+			"status": "needs_review",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_subtypes%2Fmigraine_infarction",
+			"candidate_uris": [
+				"http://snomed.info/id/1263550001"
+			]
+		},
+		{
+			"key": "value/migraine_triggers/alcohol",
+			"label": "прием алкоголя",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "needs_review",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Falcohol",
+			"candidate_uris": [
+				"http://snomed.info/id/365967005"
+			]
+		},
+		{
+			"key": "value/migraine_triggers/caffeine",
+			"label": "кофеин-содержащие напитки",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "needs_review",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fcaffeine",
+			"candidate_uris": [
+				"http://snomed.info/id/792905007"
+			]
+		},
+		{
+			"key": "value/migraine_triggers/hunger",
+			"label": "голод",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "needs_review",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fhunger",
+			"candidate_uris": [
+				"http://snomed.info/id/55350005"
+			]
+		},
+		{
+			"key": "value/reproductive_factors/premenopause",
+			"label": "период преклимакса",
+			"context": "Репродуктивные факторы. беременность или менопауза; период преклимакса у женщин; женщины детородного возраста; применение гормональных пероральных контрацептивов",
+			"kind": "value",
+			"status": "needs_review",
+			"current_uri": "https://example.org/cr/vocab#value/reproductive_factors%2Fpremenopause",
+			"candidate_uris": [
+				"http://snomed.info/id/309606002"
+			]
+		},
+		{
+			"key": "value/withdrawal_symptoms/headache",
+			"label": "головная боль отмены",
+			"context": "Симптомы отмены",
+			"kind": "value",
+			"status": "needs_review",
+			"current_uri": "https://example.org/cr/vocab#value/withdrawal_symptoms%2Fheadache",
+			"candidate_uris": [
+				"http://snomed.info/id/43242008"
+			]
+		},
+		{
+			"key": "diagnosis/medication_induced_headache",
+			"label": "Лекарственно-индуцированная головная боль",
+			"context": "Диагностический исход medication_induced_headache",
+			"kind": "diagnosis",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#table_outcome/KR295_4%2F4%D0%B0%2Fmedication_induced_headache",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/associated_symptoms_criterion_met",
+			"label": "ГБ сопровождается как минимум одним из симптомов",
+			"context": "ГБ сопровождается как минимум одним из следующих симптомов: тошнота и/или рвота; фотофобия и фонофобия",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/associated_symptoms_criterion_met",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/attack_relieved_by_triptan_or_ergotamine",
+			"label": "По мнению пациента имелся приступ мигрени, купированный или облегчаемый приёмом триптанов или препаратов, содержащих эрготамин",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/attack_relieved_by_triptan_or_ergotamine",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/atypical_migraine_course",
+			"label": "Атипичная клиническая картина мигрени",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/atypical_migraine_course",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/atypical_migraine_or_red_flags",
+			"label": "Нетипичное течение мигрени или наличие настораживающих симптомов",
+			"context": "нетипичное течение мигрени или наличие хотя бы одного настораживающего симптома, указывающего на наличие другого заболевания, которое может быть причиной головной боли",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/atypical_migraine_or_red_flags",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_brainstem",
+			"label": "Стволовые симптомы ауры",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_brainstem",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_fully_reversible",
+			"label": "Полная обратимость симптомов ауры",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_fully_reversible",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_gradual_over_5_min",
+			"label": "Как минимум один симптом ауры постепенно нарастает в течение >5 минут",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_gradual_over_5_min",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_motor",
+			"label": "Двигательные симптомы ауры",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_motor",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_phase",
+			"label": "Фаза ауры при мигрени с аурой",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_phase",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_positive",
+			"label": "Как минимум один симптом ауры является позитивным",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_positive",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_retinal",
+			"label": "Ретинальные симптомы ауры",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_retinal",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_sensory",
+			"label": "Сенсорные симптомы ауры",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_sensory",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_speech_language",
+			"label": "Речевые и/или связанные с языком симптомы ауры",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_speech_language",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_symptom_duration_5_60_min",
+			"label": "Каждый отдельно взятый симптом ауры длится 5–60 минут",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_symptom_duration_5_60_min",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_symptoms_sequential",
+			"label": "Два или более симптома ауры возникают последовательно",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_symptoms_sequential",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_unilateral",
+			"label": "Как минимум один симптом ауры является односторонним",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_unilateral",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/aura_visual",
+			"label": "Зрительные симптомы ауры",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/aura_visual",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/chronic_migraine",
+			"label": "Хроническая мигрень",
+			"context": "ГБ, которая возникает >15 и более дней в месяц в течение >3 месяцев, при этом приступы ГБ имеют признаки М и наблюдаются не менее 8 дней в месяц",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/chronic_migraine",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/differential_diagnosis",
+			"label": "Проведение дифференциального диагноза",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/differential_diagnosis",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/differential_diagnosis_chronic_migraine_ctth",
+			"label": "Дифференциальная диагностика хронической мигрени и хронической головной боли напряжения",
+			"context": "дифференциальная диагностика хронической мигрени и хронической головной боли напряжения",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/differential_diagnosis_chronic_migraine_ctth",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/emotional_stress_depression_anxiety",
+			"label": "Эмоциональный стресс, депрессия и/или тревога",
+			"context": "Эмоциональный стресс, депрессия и/или тревога",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/emotional_stress_depression_anxiety",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/failed_withdrawal_attempts",
+			"label": "Неудачные попытки отмены препаратов злоупотребления в анамнезе",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/failed_withdrawal_attempts",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/family_history_migraine",
+			"label": "Наличие аналогичных головных болей у родственников",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/family_history_migraine",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/frequent_episodic_migraine",
+			"label": "Частая эпизодическая мигрень",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/frequent_episodic_migraine",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/frequent_or_disabling_attacks",
+			"label": "Частые или дезадаптирующие приступы мигрени",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/frequent_or_disabling_attacks",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/head_or_facial_pain",
+			"label": "Головная или лицевая боль",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/head_or_facial_pain",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/headache_characteristics_at_least_2",
+			"label": "ГБ имеет как минимум 2 из четырёх характеристик",
+			"context": "ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/headache_characteristics_at_least_2",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/headache_complaint",
+			"label": "Жалоба на головную боль",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/headache_complaint",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/headache_migrainous_or_tension_type",
+			"label": "Головная боль мигренеподобная и/или по типу головной боли напряжения",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/headache_migrainous_or_tension_type",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/headache_relieved",
+			"label": "Купирование головной боли",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/headache_relieved",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/headache_with_aura_timing",
+			"label": "Головная боль возникает одновременно с аурой или в конце ауры",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/headache_with_aura_timing",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/high_risk_migraine_subtype",
+			"label": "Подтип мигрени с риском повреждения мозга",
+			"context": "подтипы М, представляющие риск в отношении повреждения мозга (инсульта): мигренозный инфаркт или мигренозный статус в анамнезе, М со стволовой аурой, гемиплегическая М",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/high_risk_migraine_subtype",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/history_at_least_5_migraine_attacks_meeting_criteria",
+			"label": "В анамнезе не менее 5 приступов, удовлетворяющих критериям B–D 1.1 мигрени без ауры и/или критериям B–C 1.2 мигрени с аурой",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/history_at_least_5_migraine_attacks_meeting_criteria",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/ligb_risk_group",
+			"label": "Группа риска по развитию ЛИГБ",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/ligb_risk_group",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/medication_withdrawal_period",
+			"label": "Период отмены препарата(ов) злоупотребления",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/medication_withdrawal_period",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/migraine_attack_present",
+			"label": "Приступ мигрени",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/migraine_attack_present",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/migraine_aura_present",
+			"label": "Выявлена мигренозная аура",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/migraine_aura_present",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/migraine_aura_status",
+			"label": "Статус мигренозной ауры",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/migraine_aura_status",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/migraine_complications_or_episodic_syndromes",
+			"label": "Осложнения мигрени или эпизодические синдромы, сочетающиеся с мигренью",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/migraine_complications_or_episodic_syndromes",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/migraine_diagnosis",
+			"label": "Диагноз мигрени",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/migraine_diagnosis",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/migraine_with_aura_criteria_bc_met",
+			"label": "Головная боль соответствует критериям B и C мигрени с аурой (1.2)",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/migraine_with_aura_criteria_bc_met",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/migraine_without_aura_criteria_cd_met",
+			"label": "Головная боль соответствует критериям C и D мигрени без ауры (1.1)",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/migraine_without_aura_criteria_cd_met",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/mri_contraindicated_or_unavailable",
+			"label": "Отсутствие технической возможности или медицинские противопоказания для МРТ",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/mri_contraindicated_or_unavailable",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/multiple_analgesic_classes_overuse",
+			"label": "Злоупотребление несколькими классами обезболивающих препаратов одновременно",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/multiple_analgesic_classes_overuse",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/neurological_exam_normal",
+			"label": "Нормальные данные неврологического осмотра",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/neurological_exam_normal",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/neurological_organic_signs",
+			"label": "Органическая симптоматика в неврологическом статусе",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/neurological_organic_signs",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/no_better_alternative_diagnosis",
+			"label": "ГБ не соответствует в большей степени другому диагнозу из МКГБ-3",
+			"context": "ГБ не соответствует в большей степени другому диагнозу из МКГБ-3",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/no_better_alternative_diagnosis",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/no_improvement_or_severe_migraine",
+			"label": "Не достигнуто улучшение состояния или тяжёлое течение мигрени",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/no_improvement_or_severe_migraine",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/onset_before_20",
+			"label": "Возникновение первых приступов в возрасте до 20 лет",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/onset_before_20",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/other_cephalalgia_present",
+			"label": "Мигрень сочетается с другими цефалгиями",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/other_cephalalgia_present",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/other_specialist_consultation_needed",
+			"label": "Необходимость консультации смежного специалиста",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/other_specialist_consultation_needed",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/overused_drug_replaced_with_adequate_analgesia",
+			"label": "Успешная замена препарата злоупотребления на адекватную обезболивающую терапию",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/overused_drug_replaced_with_adequate_analgesia",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/pericranial_muscle_dysfunction",
+			"label": "Выраженная дисфункция перикраниальных мышц",
+			"context": "Дисфункция перикраниальных мышц (ДПМ) – болезненное напряжение мышц головы, лица и шеи",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/pericranial_muscle_dysfunction",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/primary_headache",
+			"label": "Исходно имеющаяся первичная головная боль",
+			"context": "Пациент исходно имеет первичную головную боль",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/primary_headache",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/prolonged_aura",
+			"label": "Пролонгированная аура",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/prolonged_aura",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/prophylaxis_criteria_met",
+			"label": "Критерии назначения профилактической терапии мигрени",
+			"context": "3 и более тяжёлых дезадаптирующих приступа ГБ в месяц при адекватном купировании приступов М или ≥ 8 дней с ГБ в месяц, или пролонгированная аура даже при небольшой частоте приступов",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/prophylaxis_criteria_met",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/prophylaxis_efficacy_assessment",
+			"label": "Оценка эффективности профилактической терапии мигрени",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/prophylaxis_efficacy_assessment",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/prophylaxis_therapy_indicated",
+			"label": "Показана профилактическая терапия мигрени",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/prophylaxis_therapy_indicated",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/red_flags_present",
+			"label": "Наличие настораживающих симптомов",
+			"context": "наличие хотя бы одного настораживающего симптома, указывающего на другое заболевание, которое может быть причиной головной боли и/или осложнений мигрени (симптомы опасности)",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/red_flags_present",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/repeated_vomiting_dehydration",
+			"label": "Повторная рвота и дегидратация при мигренозном статусе",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/repeated_vomiting_dehydration",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/suspected_migraine",
+			"label": "Подозрение на мигрень",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/suspected_migraine",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/suspected_symptomatic_migraine",
+			"label": "Подозрение на симптоматический характер мигрени",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/suspected_symptomatic_migraine",
+			"candidate_uris": []
+		},
+		{
+			"key": "feature/tia_like_clinical_picture",
+			"label": "Схожесть клинической картины с ТИА",
+			"context": "",
+			"kind": "feature",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#feature/tia_like_clinical_picture",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/acute_treatment_history/other_analgesics_ineffective",
+			"label": "неэффективность других анальгетиков, антипиретиков и НПВП",
+			"context": "История купирования приступов. неэффективность других анальгетиков, антипиретиков и НПВП; неэффективность одного селективного агониста серотониновых 5HT1-рецепторов; плохая переносимость одного триптана; ранее не принимал триптаны для купирования приступа мигрени",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/acute_treatment_history%2Fother_analgesics_ineffective",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/acute_treatment_history/triptan_ineffective",
+			"label": "неэффективность одного селективного агониста серотониновых 5HT1-рецепторов",
+			"context": "История купирования приступов. неэффективность других анальгетиков, антипиретиков и НПВП; неэффективность одного селективного агониста серотониновых 5HT1-рецепторов; плохая переносимость одного триптана; ранее не принимал триптаны для купирования приступа мигрени",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/acute_treatment_history%2Ftriptan_ineffective",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/acute_treatment_history/triptan_intolerance",
+			"label": "плохая переносимость одного триптана",
+			"context": "История купирования приступов. неэффективность других анальгетиков, антипиретиков и НПВП; неэффективность одного селективного агониста серотониновых 5HT1-рецепторов; плохая переносимость одного триптана; ранее не принимал триптаны для купирования приступа мигрени",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/acute_treatment_history%2Ftriptan_intolerance",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/acute_treatment_history/triptan_naive",
+			"label": "ранее не принимал триптаны для купирования приступа мигрени",
+			"context": "История купирования приступов. неэффективность других анальгетиков, антипиретиков и НПВП; неэффективность одного селективного агониста серотониновых 5HT1-рецепторов; плохая переносимость одного триптана; ранее не принимал триптаны для купирования приступа мигрени",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/acute_treatment_history%2Ftriptan_naive",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/acute_treatment_need/rapid_effect",
+			"label": "необходимость быстрого эффекта препарата",
+			"context": "Потребность в купировании приступа",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/acute_treatment_need%2Frapid_effect",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/acute_treatment_need/severe_nausea_vomiting",
+			"label": "выраженная тошнота и рвота",
+			"context": "Потребность в купировании приступа",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/acute_treatment_need%2Fsevere_nausea_vomiting",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/attack_severity/severe",
+			"label": "тяжёлый",
+			"context": "Тяжесть приступа",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/attack_severity%2Fsevere",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/aura_characteristics/brainstem",
+			"label": "стволовые симптомы",
+			"context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fbrainstem",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/aura_characteristics/duration_le_60_min",
+			"label": "длительность обычно не более 60 минут (двигательные нарушения до 72 часов)",
+			"context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fduration_le_60_min",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/aura_characteristics/fully_reversible",
+			"label": "полностью исчезают",
+			"context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Ffully_reversible",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/aura_characteristics/gradual_5_20_min",
+			"label": "постепенное нарастание в течение 5 - 20 минут",
+			"context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fgradual_5_20_min",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/aura_characteristics/motor",
+			"label": "двигательные симптомы",
+			"context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fmotor",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/aura_characteristics/retinal",
+			"label": "ретинальные симптомы",
+			"context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fretinal",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/aura_characteristics/speech_language",
+			"label": "речевые и/или связанные с языком симптомы",
+			"context": "Характеристики ауры. один или более полностью обратимых симптомов ауры (зрительные, сенсорные, речевые и/или связанные с языком, двигательные, стволовые, ретинальные); постепенное нарастание в течение 5 - 20 минут до начала или во время приступа ГБ; длительность обычно не более 60 минут (двигательные нарушения до 72 часов); далее полностью исчезают",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/aura_characteristics%2Fspeech_language",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/cardiovascular_comorbidities/cardiovascular_risk",
+			"label": "возможный риск сердечно-сосудистых заболеваний",
+			"context": "Сердечно-сосудистые коморбидные состояния. ишемическая болезнь сердца; окклюзионные заболевания периферических сосудов; неконтролируемая артериальная гипертензия; артериальная гипотензия; удлиненный интервал QT; возможный риск сердечно-сосудистых заболеваний",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/cardiovascular_comorbidities%2Fcardiovascular_risk",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/cardiovascular_comorbidities/uncontrolled_arterial_hypertension",
+			"label": "неконтролируемая артериальная гипертензия",
+			"context": "Сердечно-сосудистые коморбидные состояния. ишемическая болезнь сердца; окклюзионные заболевания периферических сосудов; неконтролируемая артериальная гипертензия; артериальная гипотензия; удлиненный интервал QT; возможный риск сердечно-сосудистых заболеваний",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/cardiovascular_comorbidities%2Funcontrolled_arterial_hypertension",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/care_setting/outpatient",
+			"label": "амбулаторно",
+			"context": "Условия оказания помощи",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/care_setting%2Foutpatient",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/headache_characteristics/activity_aggravation",
+			"label": "усиление от обычной физической активности или требование прекращения обычной физической активности",
+			"context": "Характеристики головной боли. ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/headache_characteristics%2Factivity_aggravation",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/headache_characteristics/moderate_or_severe_intensity",
+			"label": "средняя или выраженная интенсивность боли",
+			"context": "Характеристики головной боли. ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/headache_characteristics%2Fmoderate_or_severe_intensity",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/headache_characteristics/pulsating",
+			"label": "пульсирующий характер",
+			"context": "Характеристики головной боли. ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/headache_characteristics%2Fpulsating",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/headache_characteristics/unilateral",
+			"label": "односторонняя локализация",
+			"context": "Характеристики головной боли. ГБ имеет как минимум 2 из следующих четырёх характеристик: односторонняя локализация; пульсирующий характер; средняя или выраженная интенсивность боли; ГБ усиливается от обычной физической активности или требует прекращения обычной физической активности",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/headache_characteristics%2Funilateral",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/medication_context/antipsychotic_use",
+			"label": "назначение антипсихотических средств",
+			"context": "Лекарственный контекст",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/medication_context%2Fantipsychotic_use",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/medication_context/celecoxib_naive",
+			"label": "ранее не злоупотреблял целекоксибом",
+			"context": "Лекарственный контекст",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/medication_context%2Fcelecoxib_naive",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/medication_context/naproxen_naive",
+			"label": "ранее не злоупотреблял напроксеном",
+			"context": "Лекарственный контекст",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/medication_context%2Fnaproxen_naive",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/medication_context/systemic_corticosteroid_or_nsaid_use",
+			"label": "назначение кортикостероидов системного действия или НПВП",
+			"context": "Лекарственный контекст",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/medication_context%2Fsystemic_corticosteroid_or_nsaid_use",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/mental_comorbidities/depression",
+			"label": "депрессия",
+			"context": "Психические коморбидные нарушения. коморбидные нарушения (депрессия, тревожные расстройства, диссомния); сопутствующие психические (тревожно-депрессивные и соматоформные) расстройства",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/mental_comorbidities%2Fdepression",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/mental_comorbidities/somatoform",
+			"label": "соматоформные расстройства",
+			"context": "Психические коморбидные нарушения. коморбидные нарушения (депрессия, тревожные расстройства, диссомния); сопутствующие психические (тревожно-депрессивные и соматоформные) расстройства",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/mental_comorbidities%2Fsomatoform",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/migraine_triggers/bright_flickering_light",
+			"label": "яркий или мерцающий свет",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fbright_flickering_light",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/migraine_triggers/noise",
+			"label": "шум",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fnoise",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/migraine_triggers/physical_exertion",
+			"label": "физическая нагрузка",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fphysical_exertion",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/migraine_triggers/relaxation_after_stress",
+			"label": "расслабление после стресса",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Frelaxation_after_stress",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/migraine_triggers/sleep_deficit",
+			"label": "недостаток ночного сна",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fsleep_deficit",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/migraine_triggers/sleep_excess",
+			"label": "избыток ночного сна",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fsleep_excess",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/migraine_triggers/stuffiness",
+			"label": "духота",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fstuffiness",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/migraine_triggers/weather_change",
+			"label": "изменение погоды",
+			"context": "Триггеры приступа мигрени. приступы ГБ провоцируются стрессом или расслаблением после стресса, недостатком или избытком ночного сна, изменением погоды, менструацией, голодом, духотой, ярким или мерцающим светом, шумом, физической нагрузкой, приемом алкоголя или кофеин-содержащих напитков",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/migraine_triggers%2Fweather_change",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overuse_criteria_met/analgesic_antipyretic_15d",
+			"label": "анальгетики и антипиретики ≥ 15 дней в месяц",
+			"context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fanalgesic_antipyretic_15d",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overuse_criteria_met/aspirin_15d",
+			"label": "ацетилсалициловая кислота ≥ 15 дней в месяц",
+			"context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Faspirin_15d",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overuse_criteria_met/combination_analgesic_10d",
+			"label": "анальгетики, содержащие компоненты из разных классов, ≥ 10 дней в месяц",
+			"context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fcombination_analgesic_10d",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overuse_criteria_met/ergotamine_10d",
+			"label": "эрготамин ≥ 10 дней в месяц",
+			"context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fergotamine_10d",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overuse_criteria_met/mixed_combination_10d",
+			"label": "комбинации эрготамина, триптанов, анальгетиков и НПВП ≥ 10 дней в месяц",
+			"context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fmixed_combination_10d",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overuse_criteria_met/nsaid_15d",
+			"label": "НПВП ≥ 15 дней в месяц",
+			"context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fnsaid_15d",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overuse_criteria_met/opioid_10d",
+			"label": "опиоиды ≥ 10 дней в месяц",
+			"context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fopioid_10d",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overuse_criteria_met/other_10d",
+			"label": "другие лекарственные средства ≥ 10 дней в месяц",
+			"context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fother_10d",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overuse_criteria_met/paracetamol_15d",
+			"label": "парацетамол ≥ 15 дней в месяц",
+			"context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Fparacetamol_15d",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overuse_criteria_met/triptan_10d",
+			"label": "триптаны ≥ 10 дней в месяц",
+			"context": "Критерии злоупотребления препаратами. регулярное злоупотребление на протяжении более чем 3 месяцев одним или более препаратами для купирования острой боли и/или симптоматического лечения ГБ",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overuse_criteria_met%2Ftriptan_10d",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overused_drug_classes/analgesic_antipyretic",
+			"label": "анальгетики и антипиретики",
+			"context": "Классы препаратов злоупотребления. Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overused_drug_classes%2Fanalgesic_antipyretic",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overused_drug_classes/benzodiazepine",
+			"label": "производные бензодиазепина",
+			"context": "Классы препаратов злоупотребления. Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overused_drug_classes%2Fbenzodiazepine",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overused_drug_classes/combination_analgesic",
+			"label": "анальгетики, содержащие компоненты из разных классов",
+			"context": "Классы препаратов злоупотребления. Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overused_drug_classes%2Fcombination_analgesic",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overused_drug_classes/mixed_combination",
+			"label": "комбинации эрготамина, триптанов, анальгетиков и НПВП",
+			"context": "Классы препаратов злоупотребления. Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overused_drug_classes%2Fmixed_combination",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/overused_drug_classes/other",
+			"label": "другие лекарственные средства",
+			"context": "Классы препаратов злоупотребления. Виновные препараты (препараты, которыми злоупотребляют) – препараты, которые при избыточном приеме могут приводить к развитию ЛИГБ (все классы анальгетиков)",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/overused_drug_classes%2Fother",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/botulinum_toxin",
+			"label": "проводится профилактическая терапия ботулиническим токсином типа А",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fbotulinum_toxin",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/cgrp_mab",
+			"label": "проведение профилактической терапии фреманезумабом или эренумабом",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fcgrp_mab",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/effect_achieved",
+			"label": "достигнут эффект профилактической терапии",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Feffect_achieved",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/effect_and_long_use",
+			"label": "достигнут эффект профилактической терапии и выполнено продолжительное использование препарата",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Feffect_and_long_use",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/ineffective_3_months",
+			"label": "отсутствие эффекта профилактической терапии в течение 3 месяцев",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fineffective_3_months",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/insufficient_due_wrong_drug_or_dose",
+			"label": "недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза)",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Finsufficient_due_wrong_drug_or_dose",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/ongoing",
+			"label": "получает профилактическую терапию",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fongoing",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/patient_prefers",
+			"label": "пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fpatient_prefers",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/pharmacotherapy_resistant",
+			"label": "резистентность к фармакологическому лечению",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Fpharmacotherapy_resistant",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/refractory_3_4_classes",
+			"label": "рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Frefractory_3_4_classes",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_history/refractory_chronic_migraine",
+			"label": "рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии)",
+			"context": "История профилактической терапии. отсутствие эффекта профилактической терапии в течение 3 месяцев; недостаточно эффективная профилактика (неправильно подобранный препарат или недостаточная доза); достигнут эффект профилактической терапии; достигнут эффект профилактической терапии и выполнено продолжительное использование препарата; проводится профилактическая терапия ботулиническим токсином типа А; проведение профилактической терапии фреманезумабом или эренумабом; рефрактерная мигрень после ранее неудачных попыток назначения 3-4 классов препаратов для профилактической терапии; резистентность к фармакологическому лечению; рефрактерная хроническая мигрень (устойчивая к адекватной профилактической терапии); пациент сам предпочитает профилактическую терапию для облегчения течения М и улучшения качества жизни",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_history%2Frefractory_chronic_migraine",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_line/first_choice",
+			"label": "средство первого выбора",
+			"context": "Линия профилактической терапии",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_line%2Ffirst_choice",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/prophylaxis_line/second_choice",
+			"label": "средство второго выбора",
+			"context": "Линия профилактической терапии",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/prophylaxis_line%2Fsecond_choice",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/red_flag_symptoms/altered_consciousness",
+			"label": "головная боль, сопровождающаяся изменением сознания",
+			"context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Faltered_consciousness",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/red_flag_symptoms/atypical_aura_over_1_hour",
+			"label": "атипичная аура, длящаяся более 1 часа",
+			"context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Fatypical_aura_over_1_hour",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/red_flag_symptoms/fever_meningeal_signs",
+			"label": "головная боль, сопровождающаяся лихорадкой и менингеальными симптомами",
+			"context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Ffever_meningeal_signs",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/red_flag_symptoms/intractable_headache",
+			"label": "некупируемая головная боль",
+			"context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Fintractable_headache",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/red_flag_symptoms/progressive_focal_neuro_deficit",
+			"label": "головная боль с нарастающей очаговой неврологической симптоматикой",
+			"context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Fprogressive_focal_neuro_deficit",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/red_flag_symptoms/progressive_general_cerebral_symptoms",
+			"label": "головная боль с нарастающей общемозговой симптоматикой",
+			"context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Fprogressive_general_cerebral_symptoms",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/red_flag_symptoms/progressive_headache",
+			"label": "прогрессирующая головная боль",
+			"context": "Настораживающие симптомы. головная боль, сопровождающаяся изменением сознания; головная боль, сопровождающаяся лихорадкой и менингеальными симптомами; головная боль с нарастающей очаговой неврологической симптоматикой; головная боль с нарастающей общемозговой симптоматикой; «громоподобная» головная боль; прогрессирующая головная боль; некупируемая головная боль; атипичная аура, длящаяся более 1 часа",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/red_flag_symptoms%2Fprogressive_headache",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/reproductive_factors/childbearing_age",
+			"label": "женщина детородного возраста",
+			"context": "Репродуктивные факторы. беременность или менопауза; период преклимакса у женщин; женщины детородного возраста; применение гормональных пероральных контрацептивов",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/reproductive_factors%2Fchildbearing_age",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/reproductive_factors/oral_contraceptives",
+			"label": "применение гормональных пероральных контрацептивов",
+			"context": "Репродуктивные факторы. беременность или менопауза; период преклимакса у женщин; женщины детородного возраста; применение гормональных пероральных контрацептивов",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/reproductive_factors%2Foral_contraceptives",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/triptan_use_issues/more_than_2_doses_per_day",
+			"label": "применение более 2 доз триптана в сутки",
+			"context": "Особенности использования триптанов",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/triptan_use_issues%2Fmore_than_2_doses_per_day",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/triptan_use_issues/persists_after_first_dose",
+			"label": "сохранение приступа после приёма первой дозы триптана",
+			"context": "Особенности использования триптанов",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/triptan_use_issues%2Fpersists_after_first_dose",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/visit_type/primary",
+			"label": "первичный приём",
+			"context": "Тип приёма врача-невролога",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/visit_type%2Fprimary",
+			"candidate_uris": []
+		},
+		{
+			"key": "value/withdrawal_symptoms/other_symptoms",
+			"label": "другие симптомы отмены",
+			"context": "Симптомы отмены",
+			"kind": "value",
+			"status": "no_exact_match",
+			"current_uri": "https://example.org/cr/vocab#value/withdrawal_symptoms%2Fother_symptoms",
+			"candidate_uris": []
+		}
+	]
 }
